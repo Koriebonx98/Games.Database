@@ -18836,7 +18836,8 @@
           "description": "Mod client with multiplayer support.\n\nEnsure to make an account as you’ll need it to play"
         }
       ],
-      "steamAppId": "10090"
+      "steamAppId": "10090",
+      "Description": "Call of Duty is back, redefining war like you've never experienced before. Building on the Call of Duty 4®: Modern Warfare engine, Call of Duty: World at War immerses players into the most gritty and chaotic WWII combat ever experienced."
     },
     {
       "Title": "King's Quest Collection",
@@ -18848,7 +18849,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/10100/"
         }
-      ]
+      ],
+      "Description": "Seven classic games in one collection. Celebrate the golden age of adventure games all over again with the return of King's Quest.The bravest knight in all of Daventry, Sir Graham, is appointed by the dying king to embark on a Quest for the Crown."
     },
     {
       "Title": "Space Quest Collection",
@@ -723147,7 +723149,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008540/"
         }
-      ]
+      ],
+      "Description": "This is a fashion extension of Treasure of abyss, which is mainly used to reward authors. The contents of the expansion pack will not have any impact on the integrity of the game. The content includes four sets of fashions for each of Guangchen, Nancy, Miaolu and Ibalella, and the fashion does not carry any attribute bonus."
     },
     {
       "Title": "Overstep",
@@ -723159,7 +723162,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008580/"
         }
-      ]
+      ],
+      "Description": "Combine parkour with exciting combat in this action-packed, free to play arena shooter."
     },
     {
       "Title": "Twaddle Paddle",
@@ -723171,7 +723175,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008590/"
         }
-      ]
+      ],
+      "Description": "1 pixel brick breaker on steroids"
     },
     {
       "Title": "Shadowy Contracts",
@@ -723183,7 +723188,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008600/"
         }
-      ]
+      ],
+      "Description": "Shadowy Contracts is a stealth and RPG hybrid, where the player can go on contracts to kill targets for gold. The gold can be used to hire and lead mercenaries into battle, and/or use the gold to purchase weapons and potions."
     },
     {
       "Title": "The Trials of Olympus 2: Wrath of the Gods",
@@ -723195,7 +723201,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008610/"
         }
-      ]
+      ],
+      "Description": "Play the epic match-3 saga, that tells the tale of Angelo and help the outcast god from Olympus continue his quest and save his true love, princess Amara..."
     },
     {
       "Title": "Elf Epizode One",
@@ -723219,7 +723226,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008680/"
         }
-      ]
+      ],
+      "Description": "Football players from teams around the world have been hijacked to cancel the next World Cup!"
     },
     {
       "Title": "Lost Daughter",
@@ -723231,7 +723239,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008690/"
         }
-      ]
+      ],
+      "Description": "Lost Daughter is an open-world action game which tells the story of Sawyer trying to find his daughter."
     },
     {
       "Title": "Golf Pool VR",
@@ -723243,7 +723252,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008700/"
         }
-      ]
+      ],
+      "Description": "Experience a unique game that combines the challenge of Golf with the rules of 8-ball Pool (Blackball)! Set in various beautiful and physically realistic environments, Golf Pool VR is a competitive and fun game you can play by yourself vs AI or MP with friends."
     },
     {
       "Title": "Wet Girl",
@@ -723255,7 +723265,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008710/"
         }
-      ]
+      ],
+      "Description": "This is a unique first-person spraying game. Take a water gun and spray the hot dancing girls, and when you wet their clothes completely, you win. When you see their angry expressions or hear them panting, don't stop spraying just for the sake of your pity on them."
     },
     {
       "Title": "DEMON'S TILT Collector's Pack",
@@ -723267,7 +723278,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008730/"
         }
-      ]
+      ],
+      "Description": "The official DEMON'S TILT soundtrack, as well as an e-book, wallpapers, and social media avatars!"
     },
     {
       "Title": "Cube Mission",
@@ -723279,7 +723291,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008740/"
         }
-      ]
+      ],
+      "Description": "Roll through 36 challenging levels in this 3D puzzle-platformer! Solve clever puzzles, avoid deadly traps, use cranes and elevators, discover 25 hidden Relics, unlock cube skins, and take on a special bonus challenge."
     },
     {
       "Title": "Fantasy Grounds - Pathfinder RPG - Return of the Runelords AP 6: Rise of New Thassilon (PFRPG)",
@@ -723291,7 +723304,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008750/"
         }
-      ]
+      ],
+      "Description": "Pathfinder Adventure: \"Rise of New Thassilon\" - Level 17 characters face off against Runelord Alaznist in a desperate bid to repair the timeline and save Varisia. Includes bestiary, setting changes, and VTT optimized content for Fantasy Grounds."
     },
     {
       "Title": "Fantasy Grounds - Meanders Map Pack: Planetside (Map Pack)",
@@ -723303,7 +723317,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008760/"
         }
-      ]
+      ],
+      "Description": "Explore new planets with Meanders Map Pack: Planetside, featuring 24 sci-fi terrain maps, including hostile environments, crashed ships, and alien artifacts. Use the Visual Map Selection Panel or Random Roll Table to choose your destination. Compatible with Fantasy Grounds VTT software."
     },
     {
       "Title": "Fantasy Grounds - Meanders Map Pack: Area 51 (Map Pack)",
@@ -723315,7 +723330,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008770/"
         }
-      ]
+      ],
+      "Description": "Explore a mix of 24 maps for a full-scale alien invasion, with options to play as Aliens or Allied Forces. Features include Quantum Teleporter, Alien Transportal, armories, prisons, and more. Specially designed for Fantasy Grounds with convenient map selection and random roll table."
     },
     {
       "Title": "Shards of Infinity",
@@ -723327,7 +723343,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008800/"
         }
-      ]
+      ],
+      "Description": "Shards of Infinity is the follow-up to the award winning deckbuilding game, Ascension. Build your armies by recruiting allies and champions from four unique factions. Launch surprise attacks on your foes by instantly deploying mercenaries. Unlock limitless power by mastering the Shard of Infinity."
     },
     {
       "Title": "LOTUS Minigames: United Nations",
@@ -723339,7 +723356,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008820/"
         }
-      ]
+      ],
+      "Description": "A very basic implementation of a shedding-type card game. Play with your friends and be the best of you!"
     },
     {
       "Title": "孙悟空大战机器金刚 / Sun Wukong VS Robot",
@@ -723351,7 +723369,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008830/"
         }
-      ]
+      ],
+      "Description": "Sun Wukong VS Robot is a mini retro pixel metroidvania game."
     },
     {
       "Title": "Cannibal Lottery - Horror Visual Novel Demo",
@@ -723363,7 +723382,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008840/"
         }
-      ]
+      ],
+      "Description": "Govern a planetary settlement dependent carnivorous aliens for survival. Hold Cannibal Lotteries to decide who should die. Will you sacrifice the sick, the elderly, criminals--or should every life be at risk? Get it right or your people will revolt, and you'll be the one on the cannibals’ table."
     },
     {
       "Title": "Bounty Hunter",
@@ -723375,7 +723395,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008850/"
         }
-      ]
+      ],
+      "Description": "In the game, you are a bounty hunter, and your daily job is to take on all kinds of monster hunting tasks to earn commissions. Now the northern town of SnowField has been attacked by wolves. Many bounty hunters have been there and no return, and you have also received an invitation from the mayor."
     },
     {
       "Title": "Repella Fella",
@@ -723387,7 +723408,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008860/"
         }
-      ]
+      ],
+      "Description": "Repella Fella is an interactive, point and click, choose your own adventure. This cinematic tale is set in a post-apocalyptic, futuristic Australia. Alternate between 3 intertwining stories. Replay the game multiple times to attempt different solutions and achieve every possible ending."
     },
     {
       "Title": "Excive A-1000",
@@ -723399,7 +723421,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008870/"
         }
-      ]
+      ],
+      "Description": "Sometimes the robots set on a riot. Then you start turning them into the ground metal. That is just your job."
     },
     {
       "Title": "JetBall Arena",
@@ -723411,7 +723434,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008890/"
         }
-      ]
+      ],
+      "Description": "In this futuristic sports game you can use your jetpack to fly around and try to score points by scoring goals"
     },
     {
       "Title": "Taphouse 2: The Taphousening",
@@ -723435,7 +723459,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008910/"
         }
-      ]
+      ],
+      "Description": "Sadboy is a narrative video game...Telling a story about the sadboy's thoughts and challenges after his graduation. This is a game that could make you think about your life... Probably, you may have already been through what the sadboy was facing[/b]"
     },
     {
       "Title": "Photographs",
@@ -723447,7 +723472,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008920/"
         }
-      ]
+      ],
+      "Description": "Photographs is a Narrative Tragedy Puzzle Game? What the hell does that mean"
     },
     {
       "Title": "Armored Front",
@@ -723459,7 +723485,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008950/"
         }
-      ]
+      ],
+      "Description": "Immerse yourself in a fully interactive VR Tiger Tank game and lead your way across the treacherous deserts of North Africa in a Legendary Tank of World War 2."
     },
     {
       "Title": "Cavyrn",
@@ -723471,7 +723498,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008970/"
         }
-      ]
+      ],
+      "Description": "Take control of the hero of the lands and guide them through the dungeons of Cavyrn as they fight to clear the infestation that has taken root. Use swords, unique items and a cunning mind to gain victory"
     },
     {
       "Title": "Trinity Town Monastery | Martial Arts and Meditation",
@@ -723483,7 +723511,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1008990/"
         }
-      ]
+      ],
+      "Description": "You always wanted to train your martial arts skills in a perfect environment and practice with a virtual Bo or sword? Of course meditation belongs to the martial art. This brings strength for the ever new tasks you have to face every day. Transform your home into an incredible training arena and relaxing refuge."
     },
     {
       "Title": "Hello Emoji: Drawing to Solve Puzzles",
@@ -723495,7 +723524,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009030/"
         }
-      ]
+      ],
+      "Description": "“Hello Emoji: Drawing to Solve Puzzles” is an exciting mini game which will give you a smooth drawing experience.Draw a simple line to make the different balls scroll towards their own destinations. Levels with different difficulty challenge your logically and imagination."
     },
     {
       "Title": "Last Days Motel",
@@ -723507,7 +723537,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009040/"
         }
-      ]
+      ],
+      "Description": "In the doomsday Hotel, you can experience the hard life in the waste Land World. Stick to hope in motel-based doomsday shelters and fight survival challenges such as hunger, thirst and lack of energy. Risking their lives to collect supplies, develop and build hotel shelters. Do everything possible to survive the cataclysmic world."
     },
     {
       "Title": "DLC Birchian Flight Simulator - Music Pack",
@@ -723519,7 +723550,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009080/"
         }
-      ]
+      ],
+      "Description": "Music for Birchian Flight Simulator AlbirchusAlpha AlbirchusBravo Basic-Theme BirchianBeatboxII BirchianBeatbox Birchian-suspense-2 FUR-BFS KITTLES Lanai-Official My-Song-6 Official-Birch OPERATION SCRAM"
     },
     {
       "Title": "Zombie Killer - Type to Shoot!",
@@ -723531,7 +723563,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009100/"
         }
-      ]
+      ],
+      "Description": "This game is a typing game, not a shooting game. Type in a word or sentence in the chest of a zombie and defeat it. Get a high score and show off your typing skills."
     },
     {
       "Title": "She and the Light Bearer: Art Book",
@@ -723543,7 +723576,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009130/"
         }
-      ]
+      ],
+      "Description": "This 164-page artbook for She and the Light Bearer will invite you to reveal the secrets of The Forest and the creatures inside, discover never-before-seen artworks, and read the stories behind their creation. Featuring unique art style from our art director Brigitta Rena and also contribution from fellow Light Bearers around the world!"
     },
     {
       "Title": "Choconoa",
@@ -723555,7 +723589,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009150/"
         }
-      ]
+      ],
+      "Description": "Choconoa is a 3D Platformer in the world of pastries!"
     },
     {
       "Title": "Block of Rum",
@@ -723567,7 +723602,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009180/"
         }
-      ]
+      ],
+      "Description": "Block of Rum is a sandbox dedicated to building sailing ships and piracy."
     },
     {
       "Title": "“燃烧的彩虹：彩虹和你都会护住 之 姐姐中了老龄化病毒， 而没有看起来不太聪明的妹妹该如何对决拥有专属BGM的 『尸体·孙咲川』&『坦克·乔碧萝』&『鲲虚·菜菜子』呢？ 以上这些，作者也不知道，Burning Rainbow！",
@@ -723579,7 +723615,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009190/"
         }
-      ]
+      ],
+      "Description": "A group of girls are in danger at Rainbow Island. Can they successfully beat the bad girl to leave?"
     },
     {
       "Title": "Tanks on the Eastern Front",
@@ -723591,7 +723628,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009200/"
         }
-      ]
+      ],
+      "Description": "Tanks On The Eastern Front is an arcade-tactical game. Player moves his tank trying to hit enemy tanks. A hit on the side or rear armour gives best results. Campaign focuses on the biggest and most bloody battles of the German-Soviet war."
     },
     {
       "Title": "Esc-8-bit",
@@ -723603,7 +723641,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009220/"
         }
-      ]
+      ],
+      "Description": "You have been captured by a rival alien clan! They plan on enslaving your mind and body for their diabolical schemes. But they'll never take you alive! Can you escape?"
     },
     {
       "Title": "live Mince",
@@ -723615,7 +723654,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009230/"
         }
-      ]
+      ],
+      "Description": "Show who is in charge in this zombie saturated place! Destroy the crowds of the undead, constantly looking for a new victim. Destroy the source of infection to save humanity."
     },
     {
       "Title": "Again",
@@ -723627,7 +723667,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009240/"
         }
-      ]
+      ],
+      "Description": "Simple 3D platform jumping action game with beautiful audio tracks."
     },
     {
       "Title": "Trikumax Demo",
@@ -723639,7 +723680,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009250/"
         }
-      ]
+      ],
+      "Description": "Trikumax ™ is a free running boss rush game, following Gaea, the protector of the mysterious: \"Fauna Island\"! Help her defeat the sinister Captain Dr.Surriv, along with his mechanized army and free the island from his grasp!"
     },
     {
       "Title": "Grottonnia",
@@ -723651,7 +723693,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009260/"
         }
-      ]
+      ],
+      "Description": "A collection of minigames that engage and utilize your 3D play space in fun and unique ways."
     },
     {
       "Title": "REPTOMOM Demo",
@@ -723663,7 +723706,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009280/"
         }
-      ]
+      ],
+      "Description": "Dinosaurs, lasers, Demo version of the forthcoming parodic platformer, REPTOMOM!"
     },
     {
       "Title": "SWORD ART ONLINE Alicization Lycoris",
@@ -723675,7 +723719,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009290/"
         }
-      ]
+      ],
+      "Description": "Enjoy seamless, action-packed real-time battles using a combination of sword skills, sacred arts, and your favorite SAO characters!"
     },
     {
       "Title": "Achievement Collector: Zombie",
@@ -723687,7 +723732,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009300/"
         }
-      ]
+      ],
+      "Description": "Achievement Collector: Zombiein this 2d action shooter, you play as a Car that kills ZOMBIES with CHEESE.shoot the ZOMBIES with CHEESE! to protect your selfGame features:Cool in-game backgroundCHEESE!CHEAPEST PRICE POSSIBLE!"
     },
     {
       "Title": "Fantasy Grounds - Thieves’ Guild of the Undercity (5E)",
@@ -723699,7 +723745,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009310/"
         }
-      ]
+      ],
+      "Description": "Join the Half Moon thieves' guild in The Undercity, a crime syndicate with illicit interests. Explore underground headquarters, battle challenging statblocks, and uncover new magical items. Plug-in adventure ideas to enhance your campaign or join as characters to navigate guild politics."
     },
     {
       "Title": "SUBVERSE: S01E01",
@@ -723711,7 +723758,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009320/"
         }
-      ]
+      ],
+      "Description": "Boy meets girl. Online. It starts out charming and romantic. But quickly becomes dark and unhygienic."
     },
     {
       "Title": "SUBVERSE: S01E02",
@@ -723723,7 +723771,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009321/"
         }
-      ]
+      ],
+      "Description": "Max rewinds through his browser history. Last night got pretty weird. Apparently."
     },
     {
       "Title": "SUBVERSE: S01E03",
@@ -723735,7 +723784,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009322/"
         }
-      ]
+      ],
+      "Description": "PREVIEW of Episode Three. Panic. Confusion. Regret. All before breakfast."
     },
     {
       "Title": "batch",
@@ -723747,7 +723797,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009330/"
         }
-      ]
+      ],
+      "Description": "You create the videos - batch does the rest! batch is probably the most powerful upload software in the world. Simplify your Creator everyday life, automate your workflow on YouTube and save your time for the most important thing: your videos. batch comes with a lot of useful features and it is above all fast and easy to use."
     },
     {
       "Title": "Keepers Dungeon",
@@ -723759,7 +723810,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009350/"
         }
-      ]
+      ],
+      "Description": "Keepers Dungeon is a rogue-lite dungeon crawler where you must fight your way through several levels of the dungeon, facing up to 11 unique bosses and various monsters in order to best the dungeon. Spells are your weapons, you can combine different spell-tokens in order to create your own unique spells."
     },
     {
       "Title": "Elephants Can't Jump",
@@ -723771,7 +723823,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009370/"
         }
-      ]
+      ],
+      "Description": "Elephants Can’t Jump is a side-scrolling puzzle platformer with no jump mechanic (did the title give it away?). Join Akkoro, the salty octopus, and the rambunctious elephant Pengin, as they escape abduction on an alien spaceship."
     },
     {
       "Title": "Insanus Express",
@@ -723783,7 +723836,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009390/"
         }
-      ]
+      ],
+      "Description": "In Insanus express you will manage an express psychiatric clinic with a crazy staff! The game consists of overcoming different scenarios while trying to keep it all under control. But watch out! You can always screw up and get everyone CRAZY!"
     },
     {
       "Title": "Street Fighter V - Mech Costume Bundle",
@@ -723795,7 +723849,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009400/"
         }
-      ]
+      ],
+      "Description": "This bundle contains the following content: - (BGM) \"Theme of Jin\" from Marvel VS. Capcom - Zangief: Mech Zangief - F.A.N.G: Mech F.A.N.G - Juri: Mech Juri - Abigail: Mech Abigail - Ryu: Jin Saotome Includes colors 3-10 for each of these costumes."
     },
     {
       "Title": "Eternal Exodus",
@@ -723807,7 +723862,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009410/"
         }
-      ]
+      ],
+      "Description": "A monster-catching RPG set in the afterlife. Catch and fuse mythological creatures as you journey to free the afterlife from tyrannical rule in a story-driven adventure that explores deep philosophical and metaphysical themes."
     },
     {
       "Title": "SUBVERSE: The Brain Hack - BONUS SHORT FILM",
@@ -723819,7 +723875,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009430/"
         }
-      ]
+      ],
+      "Description": "From the writer / director of SUBVERSE THE BRAIN HACK A multi-award-winning short film about two film students who find a short-cut to induce visions of God."
     },
     {
       "Title": "Sankaku Renai: Love Triangle Trouble",
@@ -723831,7 +723888,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009450/"
         }
-      ]
+      ],
+      "Description": "Meet Sousuke. He's just your average student, living in a rural town. Ever since his father remarried when he was young, he's been living together with his little sister Nanaru. Together with his childhood friend Maho and their other friends, they have fun geeking out in the Otaku Club."
     },
     {
       "Title": "Hello, Goodbye",
@@ -723843,7 +723901,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009460/"
         }
-      ]
+      ],
+      "Description": "\"Toubu Kaito\" That is the fake name assumed by a young military officer from the United Provinces of Japan. He has been tasked with infiltrating Tenshudo Academy, located in Special District Morino, impersonating a transfer student. He is to cast aside his former identity, and 'become' Toubu Kaito."
     },
     {
       "Title": "Deep Space - Collector's Edition",
@@ -723855,7 +723914,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009480/"
         }
-      ]
+      ],
+      "Description": "Thank you so much for supporting me & my game development! Deep Space was an absolutely fun project to work on. It took a lot of hard work & sleepless nights but at the end of the day, I'm proud of how it turned out."
     },
     {
       "Title": "七人杀阵 - Seven Sacrifices - Rest Time",
@@ -723867,7 +723927,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009540/"
         }
-      ]
+      ],
+      "Description": "Following the main line of the Seven Sacrifices, the daily stories between the girls (and one old lady) ."
     },
     {
       "Title": "The Tenants",
@@ -723879,7 +723940,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009560/"
         }
-      ]
+      ],
+      "Description": "Become a landlord and deal with problematic tenants as you build your rental property empire. Decide how to react to annoyed neighbors or police interventions. Will you design your apartment for a group of gamer friends or an aspiring musician looking for a new home?"
     },
     {
       "Title": "Admin simulator",
@@ -723891,7 +723953,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009570/"
         }
-      ]
+      ],
+      "Description": "As a freshly released admin, you need some cash to make a living in this cruel world with no mommy's yummy dinners. Find your favourite corporation and reveal your super powers!"
     },
     {
       "Title": "Storage Kings",
@@ -723903,7 +723966,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009580/"
         }
-      ]
+      ],
+      "Description": "In Storage Kings, there's no place for hesitation or mercy. At the end of the day, the best ones count profits and the worst ones end with nothing. Which of these will you be?"
     },
     {
       "Title": "Little Lost Robots",
@@ -723915,7 +723979,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009590/"
         }
-      ]
+      ],
+      "Description": "Little Lost Robots is a challenging puzzle game designed for players who want a proper mental workout. Help the robots reach the rescue portal by placing a sequence of commands for them to follow, pressing play, and hoping nothing crashes!"
     },
     {
       "Title": "Clocker Demo",
@@ -723927,7 +723992,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009620/"
         }
-      ]
+      ],
+      "Description": "Clocker is a puzzle game about father-daughter relationship. Love can touch us once and last for a lifetime, especially in a tale where we can control the time."
     },
     {
       "Title": "Lonely Adventure",
@@ -723939,7 +724005,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009640/"
         }
-      ]
+      ],
+      "Description": "A series of recent incidents code-named “Anomalies” have been recorded throughout the solar system. The player must visit each location of these anomalies, at varying locations in the Solar System to find out if humanity is in danger."
     },
     {
       "Title": "Mysteria~Occult Shadows~Magical charm",
@@ -723951,7 +724018,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009670/"
         }
-      ]
+      ],
+      "Description": "Thanks for your support! A free outfit for Death Shadow. You can change to it in the game after downloading it."
     },
     {
       "Title": "Rocket Science: Edition Upgrade",
@@ -723963,7 +724031,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009680/"
         }
-      ]
+      ],
+      "Description": "Upgrade to the Supporter's Edition and enter a name into the game. Players will hire you and build their space center with your help."
     },
     {
       "Title": "Saving Simon",
@@ -723975,7 +724044,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009690/"
         }
-      ]
+      ],
+      "Description": "Simon has some family and puberty problems.Talk, listen and try to help him."
     },
     {
       "Title": "Jewel Match Solitaire L'Amour",
@@ -723987,7 +724057,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009700/"
         }
-      ]
+      ],
+      "Description": "Love is in the air. And so is Solitaire! Enter the enchanting world of Jewel Match as you fall head over heels for this charming new Solitaire adventure!"
     },
     {
       "Title": "Arcade Spirits - Artbook",
@@ -723999,7 +724070,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009711/"
         }
-      ]
+      ],
+      "Description": "An art book packed with character and background art, game pixels, and more."
     },
     {
       "Title": "Murderers and their Mothers: Richard Kuklinski: The Iceman",
@@ -724011,7 +724083,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009740/"
         }
-      ]
+      ],
+      "Description": "Richard Kuklinski, known as the ‘Iceman,' claimed to have killed up to 250 in his career as a hitman for the mafia. How much of Kuklinski’s psychopathic personality was passed on by his parents? And how much of his traumatic upbringing was invented by Kuklinski as a way of rationalizing his crim"
     },
     {
       "Title": "Flappatron",
@@ -724023,7 +724096,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009750/"
         }
-      ]
+      ],
+      "Description": "Flappatron - A Quirky Action Game/Visual Novel Hybrid Flappatron combines fast, arcade action alongside a fully voice acted visual novel narrative from creative mind, Dexter Manning!"
     },
     {
       "Title": "Murderers and their Mothers: Adam Lanza: The Sandy Hook Killer",
@@ -724035,7 +724109,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009760/"
         }
-      ]
+      ],
+      "Description": "In December 2012, Adam Lanza killed his mother Nancy before driving to Sandy Hook Elementary School and executing one of the worst mass shootings in American history. How much is Nancy to blame for keeping an arsenal of weapons in the home and refusing comprehensive treatment for her disturbed son?"
     },
     {
       "Title": "One Million Worlds",
@@ -724047,7 +724122,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009770/"
         }
-      ]
+      ],
+      "Description": "One Million Worlds is a block world, but unlike other block worlds it's not focused on buildings and architecture but on machines and movement. One Million Worlds is a blockworld with physics which means you can create things that not only look cool but are cool, because they work."
     },
     {
       "Title": "Tales of Sorrow: Strawsbrough Town",
@@ -724059,7 +724135,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009780/"
         }
-      ]
+      ],
+      "Description": "Play the exciting hidden object adventure \"Tales of Sorrow: Strawsbrough Town\" and help Alfred save his fiancée Melissa from a curse."
     },
     {
       "Title": "Blood Island",
@@ -724083,7 +724160,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009820/"
         }
-      ]
+      ],
+      "Description": "Demise of the Faithful is a brand-new Chapter for Dead by Daylight, which includes a new Killer, a Survivor and a Map. Purchasing the Demise of the Faithful DLC will unlock its new Killer, new Survivor, and an exclusive item for the new survivor."
     },
     {
       "Title": "Dead by Daylight - Ash vs Evil Dead",
@@ -724095,7 +724173,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009821/"
         }
-      ]
+      ],
+      "Description": "Ash Williams, the legendary hero from the Ash vs Evil Dead horror series, has entered the realm of the Entity. While this time the chainsaw is not his to wield, Ash knows how to escape gruesome death. Wander through The Fog as Ash and escape evil once more."
     },
     {
       "Title": "Lawless Lands Supporter Pack DLC",
@@ -724107,7 +724186,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009840/"
         }
-      ]
+      ],
+      "Description": "The Supporter Pack DLC is for people who'd like to show their continued support for us at Corrosive Studios and to help us continue to grow and do what we do while also giving you an edge in the game by rewarding your character with some unique tools to aid them in their travels."
     },
     {
       "Title": "OVR Advanced Settings",
@@ -724119,7 +724199,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009850/"
         }
-      ]
+      ],
+      "Description": "OVR Advanced Settings is a Dashboard Application for VR, that allows you to access many settings. OVRAS also has a myriad of utility features such as: simulated movement, adding smooth/snap turn to any game, video controls for the headset such as brightness, per-app bindings and much more."
     },
     {
       "Title": "Bet on Man",
@@ -724131,7 +724212,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009870/"
         }
-      ]
+      ],
+      "Description": "Bet on one of the men and hope to be the winner... or... Choose one of the men, give him the attributes correctly and make him the winner."
     },
     {
       "Title": "RHYUP",
@@ -724143,7 +724225,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009890/"
         }
-      ]
+      ],
+      "Description": "RHYUP is a challenging, 5 button rhythm game with shmup elements. Defend your home planet as you take control of a spaceship and move and shoot to the beat of the music while weaving through an onslaught of eye catching, enemy fire all set to an amazing sound track of 20 unique songs."
     },
     {
       "Title": "Date Write",
@@ -724155,7 +724238,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009900/"
         }
-      ]
+      ],
+      "Description": "Date Write, Mehmetcik is a game of different missions and story-oriented FPS in order to clear the terrorist formations in the neighboring country."
     },
     {
       "Title": "Ninja?",
@@ -724167,7 +724251,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009910/"
         }
-      ]
+      ],
+      "Description": "Ninja? features a variety of movement abilities to help you traverse a procedurally generated level for endless runner fun."
     },
     {
       "Title": "Carrier Trail",
@@ -724179,7 +724264,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009920/"
         }
-      ]
+      ],
+      "Description": "Take control of a courier delivering an important package to the royal family! Search for loot, make enemies, tell jokes, solve mysteries, trip over logs, and much more in this randomly-generated, whimsical, fantasy adventure! Inspired by Oregon Trail, you'll never get the same adventure twice!"
     },
     {
       "Title": "Rival Nation Wars",
@@ -724191,7 +724277,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009940/"
         }
-      ]
+      ],
+      "Description": "Rival Nation Wars is a 1 or 2 player real time strategy game in which you research technologies, build buildings, and manage your workforce, in order to purchase the weapons you'll need to defeat your enemy before it defeats you."
     },
     {
       "Title": "Once10",
@@ -724203,7 +724290,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009950/"
         }
-      ]
+      ],
+      "Description": "This is a visual novel about 60 minutes in length, telling a story of memories.he visual novel \"Once10\" is a story which will recall the experience of many individuals."
     },
     {
       "Title": "Project Hedra",
@@ -724215,7 +724303,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009960/"
         }
-      ]
+      ],
+      "Description": "Project Hedra is an open-world, low-poly RPG. Create your hero and explore infinite worlds filled with dungeons, temples, and more. Craft gear, potions, and more to aid you on your journey."
     },
     {
       "Title": "nezha",
@@ -724227,7 +724316,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009970/"
         }
-      ]
+      ],
+      "Description": "Nezha is a character in Chinese mythology. He has powerful magic power. He is brave and just. He is not afraid of strong enemies. He often destroys evil spirits. Players incarnate as Nezha to eliminate all kinds of demons from the sky, land and water. Players can have the same magic power as Nezha."
     },
     {
       "Title": "crazy maze - Level-4-X",
@@ -724239,7 +724329,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009980/"
         }
-      ]
+      ],
+      "Description": "Have you challenged the real maze? Welcome to the 3D maze game, take you into a huge maze world to find a way out, we have carefully designed 12 labyrinths, one is bigger than one, one is harder than one!"
     },
     {
       "Title": "SCP022",
@@ -724251,7 +724342,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1009990/"
         }
-      ]
+      ],
+      "Description": "This is a short physics game about escaping from a closed chamber."
     },
     {
       "Title": "Super Alpaca Bros.",
@@ -724263,7 +724355,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010000/"
         }
-      ]
+      ],
+      "Description": "Super Alpaca Bros. is the world's first alpaca fighting game. Expand your Alpacaist's view by purchasing Super Alpaca Bros. and join this great journey of Alpacaism."
     },
     {
       "Title": "Heroes Of Maidan 2",
@@ -724275,7 +724368,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010070/"
         }
-      ]
+      ],
+      "Description": "Generalisimus Zhmyshenko Valery Albertovich led a crusade on the Donbass"
     },
     {
       "Title": "> placeholder <",
@@ -724299,7 +724393,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010100/"
         }
-      ]
+      ],
+      "Description": "Soar through the air and decimate their fleet. Fight off a never-ending onslaught of robotic enemies by combining devastating firepower and unparalleled mobility."
     },
     {
       "Title": "UNDERWATER: STAY ALIVE",
@@ -724311,7 +724406,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010120/"
         }
-      ]
+      ],
+      "Description": "An amazing alien world is revealed in from of your eyes. Your task is to survive and find out the cause of your ship's tragic events. But BEWARE !!! You are not the only survivor in the ocean’s depth."
     },
     {
       "Title": "Train Sim World®: DB BR 182 Loco Add-On",
@@ -724323,7 +724419,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010130/"
         }
-      ]
+      ],
+      "Description": "In Train Sim World, the DB BR 182 adds a dash of red to the “Rapid Transit” route, and depicts the Mitteldeutschland S-Bahn S2 line during the transitional period where DB BR 1442 EMUs were still being delivered."
     },
     {
       "Title": "Train Sim World®: DB BR 155 Loco Add-On",
@@ -724335,7 +724432,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010131/"
         }
-      ]
+      ],
+      "Description": "The “Electric Container”, as it’s affectionately known to railfans, has stood the test of time and you can take to the rails hauling heavy freight with a nostalgic twist, as the iconic DB BR 155 is now available for Train Sim World for enticing Ruhr-Sieg Nord action!"
     },
     {
       "Title": "Train Sim World®: BR Class 52 'Western' Loco Add-On",
@@ -724347,7 +724445,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010132/"
         }
-      ]
+      ],
+      "Description": "Built to work top-link expresses, the BR Class 52 spent its days racing through BR’s Western Region and now enjoys retirement on heritage railways."
     },
     {
       "Title": "Train Sim World®: BR Heavy Freight Pack Loco Add-On",
@@ -724359,7 +724458,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010133/"
         }
-      ]
+      ],
+      "Description": "This bumper double-loco pack brings iconic and historic heavy freight operations to the Northern Trans-Pennine route. Experience a bygone era of freight haulage as you move thousands of tons of fuel and goods over the challenging Trans-Pennine grades."
     },
     {
       "Title": "Train Sim World®: Tees Valley Line: Darlington – Saltburn-by-the-Sea Route Add-On",
@@ -724371,7 +724471,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010134/"
         }
-      ]
+      ],
+      "Description": "Experience a bygone era of British Rail in the historic birthplace of railways and the heart of the British Steel industry in Train Sim World: Tees Valley Line. Operate your trains over an aging rail network with out-of-date infrastructure on a route deep in transition between old and new"
     },
     {
       "Title": "Train Sim World®: Amtrak SW1000R Loco Add-On",
@@ -724383,7 +724484,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010135/"
         }
-      ]
+      ],
+      "Description": "New and challenging railroading awaits you on the bustling Train Sim World: Northeast Corridor New York route with this DLC that includes Amtrak’s unique SW1000R diesel switcher and distinctive ex-Metroliner Cab Control Car."
     },
     {
       "Title": "Train Sim World®: Peninsula Corridor: San Francisco - San Jose Route Add-On",
@@ -724395,7 +724497,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010136/"
         }
-      ]
+      ],
+      "Description": "Experience California Dreamin’ railroading-style with the contemporary and dynamic Train Sim World: Peninsula Corridor."
     },
     {
       "Title": "Train Sim World®: BR Class 31 Loco Add-On",
@@ -724407,7 +724510,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010138/"
         }
-      ]
+      ],
+      "Description": "After having a career spanning decades, and a successful life in preservation, it’s time to turn back the clock and experience the iconic BR Class 31 in its heyday in Train Sim World!"
     },
     {
       "Title": "Train Sim World®: East Coastway: Brighton - Eastbourne & Seaford Route Add-On",
@@ -724419,7 +724523,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010139/"
         }
-      ]
+      ],
+      "Description": "Experience modern commuter traction along the wonderfully picturesque countryside of Southern England in Train Sim World: East Coastway. Operate your trains over a rail network represented how it is today, complete with modern signalling on a route that defines commuter and seaside rail operations."
     },
     {
       "Title": "PASHTET",
@@ -724431,7 +724536,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010150/"
         }
-      ]
+      ],
+      "Description": "Help the hamster earn his first million."
     },
     {
       "Title": "Discord Bot - Controls",
@@ -724443,7 +724549,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010170/"
         }
-      ]
+      ],
+      "Description": "Make your own Discord bot today with Discord Bot - Controls. Use our easy and modern interface to design your own Discord bot."
     },
     {
       "Title": "Awesome Upgrades for Idle Earth",
@@ -724455,7 +724562,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010190/"
         }
-      ]
+      ],
+      "Description": "3 Awesome upgrades. Auto Clicker, Double Income (including gems!) and permanent Double Buddy!"
     },
     {
       "Title": "Sword Art Online: Fatal Bullet - Dissonance Of The Nexus Expansion",
@@ -724467,7 +724575,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010220/"
         }
-      ]
+      ],
+      "Description": "Content pack that includes the Dissonance of the Nexus expansion, epilogue content that takes place in the snowy plains of GGO after the events of the main game. Also includes bonus in-game items."
     },
     {
       "Title": "Bleep Bloop",
@@ -724479,7 +724588,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010230/"
         }
-      ]
+      ],
+      "Description": "Meet Bleep and Bloop as they help each other overcome all the challenges that stand in their way. A light-hearted and playful puzzle game about working together."
     },
     {
       "Title": "Changeling",
@@ -724491,7 +724601,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010240/"
         }
-      ]
+      ],
+      "Description": "A dark, fantastical romantic comedy that focuses not just on falling in love, but rediscovering your past and the dangers of a supernatural world - where what's at stake is not just your heart, but also your life."
     },
     {
       "Title": "The Coroner Saga",
@@ -724503,7 +724614,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010260/"
         }
-      ]
+      ],
+      "Description": "Sara is a young doctor who just completed Med School with the highest degrees. Uncertain about her future she joins the Coroners' State Institute and the adventure begins!"
     },
     {
       "Title": "Nether: The Untold Chapter",
@@ -724515,7 +724627,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010270/"
         }
-      ]
+      ],
+      "Description": "Spawn in to and explore a post-apocalyptic Chicago whose once mighty silhouette has been plundered and turned into ruins. The streets that used to be filled with life are now full of abandoned cars and buildings and are surrounded by creepy creatures called “Nethers”."
     },
     {
       "Title": "Find the Letter H",
@@ -724527,7 +724640,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010290/"
         }
-      ]
+      ],
+      "Description": "Experience a quiet walk around a pond as you find the letter H. Relax, breathe, and find the letter H."
     },
     {
       "Title": "Glare1more add to adult",
@@ -724539,7 +724653,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010300/"
         }
-      ]
+      ],
+      "Description": "We separated the adult part of \"Glare\" for the sake of convenience. This DLC includes the previous adult part. Please update as it can be updated free of charge. In addition, use under the age of 18 is prohibited."
     },
     {
       "Title": "100 Large Puzzles - Animals",
@@ -724551,7 +724666,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010320/"
         }
-      ]
+      ],
+      "Description": "An extra 100 large picross puzzles of animals for the Infinipicross 2.0 game."
     },
     {
       "Title": "THE TEAR",
@@ -724563,7 +724679,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010330/"
         }
-      ]
+      ],
+      "Description": "An immersive VR adventure in a fantastic world."
     },
     {
       "Title": "100 Medium Puzzles",
@@ -724575,7 +724692,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010340/"
         }
-      ]
+      ],
+      "Description": "An extra 100 medium picross puzzles for the Infinipicross 2.0 game."
     },
     {
       "Title": "Fantasy Grounds - Mini-Dungeon Tome (5E)",
@@ -724587,7 +724705,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010350/"
         }
-      ]
+      ],
+      "Description": "Mini-Dungeon TomeUse the Mini-Dungeon Adventure Assistant to find the PERFECT adventure for your group found on the AAW website.From the depths of the darkest dungeons to primal dangers of the untamed wilderness, this tome binds ancient mysteries, forgotten lore, and the allure of epic q"
     },
     {
       "Title": "Tales of Ancient Nights",
@@ -724599,7 +724718,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010380/"
         }
-      ]
+      ],
+      "Description": "A short journey to the tragic stories of ancient greek gods and goddesses. It is time to learn about Greek Mythology with a beautiful storyline in this visual novel."
     },
     {
       "Title": "Dragon Roller Coaster VR",
@@ -724611,7 +724731,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010410/"
         }
-      ]
+      ],
+      "Description": "Experience the thrill and real adventure in one of the most polished, immersive and action-packed VR coasters you’ve ever seen! Transport yourself to the land of dragons and admire diverse environments while going up and down at breathtaking speed!"
     },
     {
       "Title": "Crash-Site: Conquest",
@@ -724623,7 +724744,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010420/"
         }
-      ]
+      ],
+      "Description": "This game is a multiplayer experience that is fast-paced with rapid firing guns, Fast movement, and quick response. You will be playing for 2 minutes and 45 Seconds and your objective is to get the best K/D to win."
     },
     {
       "Title": "Meister",
@@ -724635,7 +724757,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010430/"
         }
-      ]
+      ],
+      "Description": "Collects resources, makes products, get money, and repair a time machine."
     },
     {
       "Title": "ESports Club - Story1",
@@ -724647,7 +724770,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010440/"
         }
-      ]
+      ],
+      "Description": "ESports Club - Story Mode DLC is a free DLC for ESports Club from the players' personal perspective."
     },
     {
       "Title": "Desire Den",
@@ -724659,7 +724783,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010450/"
         }
-      ]
+      ],
+      "Description": "Step into a fantasy unlike any other and interact with unique creatures all looking for one thing. A good time."
     },
     {
       "Title": "TRE HUN: Unity-Chan x Action",
@@ -724671,7 +724796,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010480/"
         }
-      ]
+      ],
+      "Description": "2D / 3D action game. There are 5 bosses. By achieving certain conditions (boss destruction etc.), the status will be up. The aim is to operate Unity-Chan and get the treasure in the dungeon's innermost."
     },
     {
       "Title": "Spot Girls Difference",
@@ -724683,7 +724809,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010490/"
         }
-      ]
+      ],
+      "Description": "Spot Girls Difference is a game to find different things. Come on, find different things among all kinds of beautiful women. Every level will have a new beauty, and different places may be in any location of the beauty."
     },
     {
       "Title": "DCB Server",
@@ -724707,7 +724834,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010520/"
         }
-      ]
+      ],
+      "Description": "Space Journey is a first-person space simulator. You will explore 6 levels: Asteroid Belt, Supernova, Orion, Infinite Space, Nebula and Dark Void."
     },
     {
       "Title": "DLC-中文学习资料",
@@ -724719,7 +724847,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010530/"
         }
-      ]
+      ],
+      "Description": "Learning materials for players who use Chinese"
     },
     {
       "Title": "DLC-English Learning materials",
@@ -724731,7 +724860,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010531/"
         }
-      ]
+      ],
+      "Description": "Learning materials for players who use English"
     },
     {
       "Title": "DLC-ArtBook",
@@ -724743,7 +724873,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010532/"
         }
-      ]
+      ],
+      "Description": "Artbook: some wallpapers"
     },
     {
       "Title": "Ancient Anathema",
@@ -724755,7 +724886,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010540/"
         }
-      ]
+      ],
+      "Description": "Solve the mystery of the disappearance of the owner of the cemetery. And do not forget where you have to live a long night."
     },
     {
       "Title": "Here I Come",
@@ -724767,7 +724899,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010560/"
         }
-      ]
+      ],
+      "Description": "Stay alive in a deadly reality show."
     },
     {
       "Title": "Train Manager",
@@ -724779,7 +724912,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010590/"
         }
-      ]
+      ],
+      "Description": "Trains need to enter the station and leave. On their way there it would be kinda good that none of them crash. Crashes are bad and should be avoided. The passengers are probably not that happy if that happens. Make sure it won't happen and everything is good."
     },
     {
       "Title": "The Princess, the Stray Cat, and Matters of the Heart",
@@ -724791,7 +724925,8 @@
           "name": "Steam",
           "url": "https://store.steampowered.com/app/1010600/"
         }
-      ]
+      ],
+      "Description": "Once upon a time, after his mother passed away, a boy called Nora felt all alone in the world. He spent every day with his unique and kind hearted friends until one fateful day, he had a chance encounter with a princess from the Netherworld."
     },
     {
       "Title": "RHYUP Demo",

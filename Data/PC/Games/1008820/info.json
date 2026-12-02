@@ -8,5 +8,6 @@
       "name": "Steam",
       "url": "https://store.steampowered.com/app/1008820/"
     }
-  ]
+  ],
+  "Description": "A very basic implementation of a shedding-type card game. Play with your friends and be the best of you!"
 }
