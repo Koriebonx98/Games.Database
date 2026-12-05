@@ -1,0 +1,422 @@
+[
+  {
+    "achievementId": "COMPLETE_STORYEVENT1",
+    "name": "Struck Off The List",
+    "description": "Complete\u00A0\u0027Struck Off the List\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/18b2233cd054343f4602629d27f746ae748f9bf8.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT2",
+    "name": "A Loki Entrance",
+    "description": "Complete\u00A0\u0027A Loki Entrance\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/14fd72ae9909a12228c48cf1333d3fc5932409b3.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT3",
+    "name": "Rail Hydra",
+    "description": "Complete\u00A0\u0027Rail Hydra\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/36f7d7c98efce942b046f4ddae44b30c2a199a16.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT4",
+    "name": "Shakespeare in the Park",
+    "description": "Complete\u00A0\u0027Shakespeare in the Park\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/6ef1eac17f1ae672198a714ab47f5fa53b00d8be.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT5",
+    "name": "Helicarrier Havoc",
+    "description": "Complete\u00A0\u0027Helicarrier Havoc\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/1366479e244d58c02836bb826c40a52d9a3508c5.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT6",
+    "name": "Avengers Assemble",
+    "description": "Complete\u00A0\u0027Avengers Assemble\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/9c660cf4c7b0758222dcf62fc7846702bb032ea1.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT7",
+    "name": "Earth\u0027s Mightiest",
+    "description": "Complete\u00A0\u0027Earth\u0027s Mightiest\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/0bc06dadf5e0457110af517eb0ac82c4f35f95db.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT8",
+    "name": "Lack of Insight",
+    "description": "Complete\u00A0\u0027Lack of Insight\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/5b04b9989cf44248e3d156da4d2ce1a860624d64.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT9",
+    "name": "Ready, A.I.M., Fire",
+    "description": "Complete\u00A0\u0027Ready A.I.M. Fire\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/66d8ccda4ffac5f3fe29933be04447c5fb1d331e.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT10",
+    "name": "Lost in the Aether",
+    "description": "Complete \u0027Lost in the Aether\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/38c4a43f5a70c5e9f077125551a792af0ffd70a4.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT11",
+    "name": "No Strings On Me",
+    "description": "Complete\u00A0\u0027No Strings On Me\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/97bde1e2dc0281a8d3243e02d7cee8c2df8e7480.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT12",
+    "name": "Anger Management",
+    "description": "Complete\u00A0\u0027Anger Management\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/696e26ea9f20db64b9ceda37b77774a6266b9c44.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT13",
+    "name": "Korea Prospects",
+    "description": "Complete \u0027Korea Prospects\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/7a730b88f69d8c0f5f290e3e766cdb586ae69485.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT14",
+    "name": "Rise of Ultron",
+    "description": "Complete \u0027Rise of Ultron\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/575815e25ecf57f258df2326bfb4139d93278d06.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT15",
+    "name": "Ultron Undone",
+    "description": "Complete \u0027Ultron Undone\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/1c18fe08082e8c1fecb32d503bd26e186b8b6fdd.jpg"
+  },
+  {
+    "achievementId": "BANNER_TO_HULK",
+    "name": "Always Angry",
+    "description": "Transform from Banner to Hulk",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/08fb790c0710ea1e00c1800f955f14f0f03a7779.jpg"
+  },
+  {
+    "achievementId": "TRUEAVENGER_STATUS",
+    "name": "True Avenger",
+    "description": "Achieve True Avenger in any level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/fd85a553270cd4048e5dfab3a3af7c152e2167cb.jpg"
+  },
+  {
+    "achievementId": "10RANDOM_CRIMES",
+    "name": "You Asked For It",
+    "description": "Stop 10 random crimes in Manhattan during a single session",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/95ea20a75c7fc3d682fb1556e10f81bbeade25fb.jpg"
+  },
+  {
+    "achievementId": "WITNESS_STUD_FOUNTAIN",
+    "name": "I\u0027ll Do It Myself",
+    "description": "Witness the 100% Stud Fountain inside Avengers Tower",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/2aa5e08e651ca9dba289b25d327bd8bb4a20ac34.jpg"
+  },
+  {
+    "achievementId": "PLAY_FALCON_CAP_DC",
+    "name": "On Your Left",
+    "description": "Play as any version of Falcon and as any version of Cap, while in Washington D.C.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/e48ac3c540e5927794ce5ce683d0c5bbf61e4507.jpg"
+  },
+  {
+    "achievementId": "PLAY_FANDRAL_HOGUN_VOLSTAGG",
+    "name": "Warriors Three",
+    "description": "Play as Fandral, Hogun and Volstagg in one sitting",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/7e4ccdf855839ae5ce0477d07981d250b9872637.jpg"
+  },
+  {
+    "achievementId": "LOUFERRIGNO_TO_HULK",
+    "name": "A Startling Metamorphosis",
+    "description": "Transform from Lou Ferrigno to Hulk (Lou Ferrigno)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/9b42a3eaa9c0f8db1afcfade8b8ff0e3dd6ed49f.jpg"
+  },
+  {
+    "achievementId": "PLAY_ALL_VISION",
+    "name": "Born Yesterday",
+    "description": "Play as Vision - both playable characters",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/ea57b4f274194e57e19b68b7e584b3d1714ce59f.jpg"
+  },
+  {
+    "achievementId": "PLAY_ALL_IRONMAN",
+    "name": "House Party Protocol",
+    "description": "Play as every Iron Man variant in one session",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/0a046cf71d4636747177ef3273e89319788f86d7.jpg"
+  },
+  {
+    "achievementId": "COULSON_DRIVES_LOLA",
+    "name": "A Funny Thing Happened",
+    "description": "Drive Lola as Agent Coulson",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/d75f27ed2aa1d1685fe67236fcc3ca8dfe9df30a.jpg"
+  },
+  {
+    "achievementId": "PLAY_YOUNG_AVENGERS",
+    "name": "Young Avengers",
+    "description": "Play as: Hawkeye (Kate Bishop), Hulkling, Wiccan, America Chavez and Speed in the same session",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/dce5053eace6abc7374693df681ee158db6e2e5b.jpg"
+  },
+  {
+    "achievementId": "ALDRICH_KILLIAN_DIE_RESPAWN",
+    "name": "Beyond",
+    "description": "Playing as Aldrich Killian: die and respawn",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/de6ccb6a88e8d639ac98e77185e2e3b73657e02d.jpg"
+  },
+  {
+    "achievementId": "VISIT_ALL_HUB_LOCATIONS",
+    "name": "Globe Trotter",
+    "description": "Visit all Hub locations",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/606a8b6cbdf26ef0c2201a51d46aa1fab997adc1.jpg"
+  },
+  {
+    "achievementId": "CREATE_CUSTOM_CHAR",
+    "name": "Create a Super Hero",
+    "description": "Create a Custom Character",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/fe699ed7c17fcf899016584fd8496080ea206f23.jpg"
+  },
+  {
+    "achievementId": "GIANT_SIZED",
+    "name": "Giant-Sized MARVEL",
+    "description": "Grow Ant-Man, Black Goliath, and Fin Fang Foom in one sitting",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/34a42d00a60d79457c6fccf91bc4d3cde6f1e827.jpg"
+  },
+  {
+    "achievementId": "PLAY_HKEENER_TSTARK_NOLEVEL9",
+    "name": "We\u0027re Connected",
+    "description": "Play as Harley Keener and Tony Stark in any level other than level 9",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/7ea35f934eaaa25284d904929db74854c0d435d9.jpg"
+  },
+  {
+    "achievementId": "TEAMUP_FURY_QUICKSILVER",
+    "name": "Fast and the Fury Us",
+    "description": "Team-up Nick Fury and Quicksilver",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/7f918a2fb62384a8e1139b4f30e992ccd03469f6.jpg"
+  },
+  {
+    "achievementId": "STANLEE_TO_HULKBUSTER",
+    "name": "I Am Iron Stan",
+    "description": "Transform into Stan Lee (Hulkbuster)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/34fef138b2a9ec6af473766637d048e55ddbb7ee.jpg"
+  },
+  {
+    "achievementId": "COULSON_DIE_RESPAWN",
+    "name": "A Magical Place",
+    "description": "Playing as Coulson: die and respawn",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/3f1c0466dd21d04565f3e95185cccdde5857d2b4.jpg"
+  },
+  {
+    "achievementId": "PLAY_BRITISH_CHARS",
+    "name": "Stiff Upper Lip",
+    "description": "Play as Captain Britain, Union Jack, Spitfire, Agent Carter and Mandarin (Trevor Slattery)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/8236a5e375831f984997c6cdb2074c0c07d06cf0.jpg"
+  },
+  {
+    "achievementId": "PLAY_MOON_CHARS",
+    "name": "Over the Moon",
+    "description": "Play as Moon Knight, Moondragon, Moon Boy in one session",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/30f20f987155014c04c51f1cde4fae287a753b49.jpg"
+  },
+  {
+    "achievementId": "PLAY_THE_DEFENDERS",
+    "name": "Defenders",
+    "description": "Play as Iron Fist, Daredevil, Jewel (Jessica Jones) and Luke Cage",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/0d3787313553dab4183977174920139c50a30550.jpg"
+  },
+  {
+    "achievementId": "UNLOCK_VIEW_ALL_COMIC_MINIKITS",
+    "name": "Perfect Pannapictagraphist",
+    "description": "Unlock and view all 15 Minikit Comic Pages",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/2e3f231bd2acb60274d90394d1416d18e81a4634.jpg"
+  },
+  {
+    "achievementId": "TURNON_ALL_REDBRICKS",
+    "name": "Going Knowhere",
+    "description": "Turn on all Red Brick Extras at the same time",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/46549e7c8b7fbdb4b810ffd871de00042ab9cb86.jpg"
+  },
+  {
+    "achievementId": "PLAY_CUSTOMCHAR_WITH_MJOLNIR",
+    "name": "Be Worthy",
+    "description": "Create and play as a Custom Character equipped with Mjolnir",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/cabe2d495545b57f39491a824a05b345e6d6f2cb.jpg"
+  },
+  {
+    "achievementId": "DLC_MASTERS_LEVEL_COMPLETE",
+    "name": "A Sticky Situation",
+    "description": "Complete the \u0027The Masters of Evil\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/4e5011f34f2856040da080fbb6f8fcce5e5b0c58.jpg"
+  },
+  {
+    "achievementId": "DLC_MASTERS_ALL_MINIKITS",
+    "name": "Meet The Masters of Evil",
+    "description": "Complete the \u0027The Masters of Evil\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/9affc2cc737eade2c1653e2326a82c923f1ff6ae.jpg"
+  },
+  {
+    "achievementId": "DLC_MASTERS_TRUE_AVENGER",
+    "name": "Worthy of a True Zemo",
+    "description": "Complete the \u0027The Masters of Evil\u0027 level after achieving True Avenger status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/c3fb79a2257359d24bab373e737f0ea7c88b28d8.jpg"
+  },
+  {
+    "achievementId": "DLC_MASTERS_ENCHANTRESS_EXECUTIONER",
+    "name": "Didn\u0027t Odin Banish You Two?",
+    "description": "Set both Free Play characters as the Enchantress and Executioner in the Asgard hub area",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/15464f01d65ec82a20525d9bb0e5fb9813720723.jpg"
+  },
+  {
+    "achievementId": "DLC_MASTERS_20ENEMIES_BLACKKNIGHT",
+    "name": "The Black Knight Lives Again!",
+    "description": "Defeat 20 enemies as the Black Knight (Dane Whitman) during Free Play",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/b9e787460f64a92f58ff7a6d902e0124d4010db8.jpg"
+  },
+  {
+    "achievementId": "DLC_CAPMAR_LEVEL_COMPLETE",
+    "name": "The Enemy Within",
+    "description": "Complete the \u0027Classic Captain Marvel\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/7808629f2b022c63b3a9371401190505c510b2a3.jpg"
+  },
+  {
+    "achievementId": "DLC_CAPMAR_ALL_MINIKITS",
+    "name": "Earth\u0027s Mightiest Hero",
+    "description": "Complete the \u0027Classic Captain Marvel\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/1251446014e9f2dd5e9f792f880a591fbd46e4c6.jpg"
+  },
+  {
+    "achievementId": "DLC_CAPMAR_TRUE_AVENGER",
+    "name": "Carol Corps Candidate",
+    "description": "Complete the \u0027Classic Captain Marvel\u0027 level after achieving True Avenger status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/2e4dad90421f96cc341ae86959f963edf4c568c2.jpg"
+  },
+  {
+    "achievementId": "DLC_CAPMAR_TIC_HAWKEYE",
+    "name": "Tic Team-Up",
+    "description": "Set both Free Play characters as Tic and Hawkeye (Classic)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/544c0c7317103600ae4c82df1dda8aaf0e30e50a.jpg"
+  },
+  {
+    "achievementId": "DLC_CAPMAR_HOVERBIKE",
+    "name": "Skycycle Style",
+    "description": "Fly the Captain Marvel Skycycle as Captain Marvel in the Manhattan hub",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/35820097823a7cdbfaab7a56b408380ec409d7c7.jpg"
+  },
+  {
+    "achievementId": "DLC_STRANGE_LEVEL_COMPLETE",
+    "name": "Strange Tales",
+    "description": "Complete the \u0027All-New All-Different Doctor Strange\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/aa3a19631d4408b7a779e386268d8ab94cf9646b.jpg"
+  },
+  {
+    "achievementId": "DLC_STRANGE_ALL_MINIKITS",
+    "name": "Master of the Mystic Arts",
+    "description": "Complete the \u0027All-New All-Different Doctor Strange\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/49b9b82f2e995358cc64df5d3a5e4c3fec58e7f9.jpg"
+  },
+  {
+    "achievementId": "DLC_STRANGE_TRUE_AVENGER",
+    "name": "Sorcerer Supreme",
+    "description": "Complete the \u0027All-New All-Different Doctor Strange\u0027 level after achieving True Avenger status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/12c5143efbbea72ed65533b56c472924ba01300a.jpg"
+  },
+  {
+    "achievementId": "DLC_STRANGE_MORDO_DORMAMMU",
+    "name": "Danger from the Dark Dimension",
+    "description": "Set both Free Play characters as Baron Mordo and Dormammu",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/34c3bcfabaccd505303fba74fb18bcf0c5d36879.jpg"
+  },
+  {
+    "achievementId": "DLC_STRANGE_FREEZE_DRVOODOO",
+    "name": "Voodoo Chilled",
+    "description": "Find a way to freeze Doctor Voodoo during Free Play in any area of the game",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/5484c7439065c17eff4f0686d66c1b7406685b6b.jpg"
+  },
+  {
+    "achievementId": "DLC_BLACKPANTHER_LEVEL_COMPLETE",
+    "name": "Who is the Black Panther?",
+    "description": "Complete the \u0027Classic Black Panther\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/9585c4fd2a96a7cd76aab40f547104c523f46e22.jpg"
+  },
+  {
+    "achievementId": "DLC_BLACKPANTHER_ALL_MINIKITS",
+    "name": "The Most Dangerous Man Alive",
+    "description": "Complete the \u0027Classic Black Panther\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/bebb77c22deb475d7dc511b36a15c658ad34ccde.jpg"
+  },
+  {
+    "achievementId": "DLC_BLACKPANTHER_TRUE_AVENGER",
+    "name": "King of Wakanda",
+    "description": "Complete the \u0027Classic Black Panther\u0027 level after achieving True Avenger status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/1869383fd79a9d4145a6b776de4ce4524f60c9f7.jpg"
+  },
+  {
+    "achievementId": "DLC_BLACKPANTHER_RACE_BLACKPANTHERCYCLE",
+    "name": "Quick as a Cat",
+    "description": "Complete any race in the HUB using the Black Panther Skycycle",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/ab991ffcc4ab0a5b642054d5f9a12010cc797ae5.jpg"
+  },
+  {
+    "achievementId": "DLC_BLACKPANTHER_20ENEMIES_KILLMONGER",
+    "name": "Panther\u0027s Rage",
+    "description": "Defeat 20 enemies as Killmonger in the \u0027Classic Black Panther\u0027 level during Free Play",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/325586995d54458074ce7a5e2e4a3282c2384c87.jpg"
+  },
+  {
+    "achievementId": "DLC_AGENTS_LEVEL_COMPLETE",
+    "name": "Afterlife Ambush",
+    "description": "Complete the \u0027MARVEL\u0027s Agents of S.H.I.E.L.D.\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/de8410be31b353258a3470b4da81de645c26d683.jpg"
+  },
+  {
+    "achievementId": "DLC_AGENTS_ALL_MINIKITS",
+    "name": "A Part Of Something Bigger",
+    "description": "Complete the \u0027MARVEL\u0027s Agents of S.H.I.E.L.D.\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/bd1d6d46e9dfd5231a797b692535c30b6d9449de.jpg"
+  },
+  {
+    "achievementId": "DLC_AGENTS_TRUE_AVENGER",
+    "name": "We Are Not \u0027Agents of Nothing\u0027!",
+    "description": "Complete the \u0027MARVEL\u0027s Agents of S.H.I.E.L.D.\u0027 level after achieving True Avenger status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/c10edf316fc6f6b28e2b12637abfd5674f096b80.jpg"
+  },
+  {
+    "achievementId": "DLC_AGENTS_FITZ_SIMMONS",
+    "name": "I\u0027m Engineering, She\u0027s Bio-chem",
+    "description": "Set both Free Play characters as Agent Leo Fitz and Agent Jemma Simmons",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/b281a70f0a1b873578e14eb566af2d9d8ed8e350.jpg"
+  },
+  {
+    "achievementId": "DLC_AGENTS_MAY_THEBUS",
+    "name": "Just Need You To Drive The Bus",
+    "description": "Fly \u0027\u0027The Bus\u0027\u0027 vehicle as Agent Melinda May",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/7cfe2f6c6da376c970ac99f2d1d1590324e252f5.jpg"
+  },
+  {
+    "achievementId": "DLC_ANTMAN_LEVEL_COMPLETE",
+    "name": "Pick On Someone Your Own Size!",
+    "description": "Complete the \u0027Ant-Man\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/18d78344d8e55385881aaa3a7ff51c6f32c84808.jpg"
+  },
+  {
+    "achievementId": "DLC_ANTMAN_ALL_MINIKITS",
+    "name": "I Know A Guy...",
+    "description": "Complete the \u0027Ant-Man\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/a58fd4e42877edd8a4001c7f556919d2f7d05dac.jpg"
+  },
+  {
+    "achievementId": "DLC_ANTMAN_TRUE_AVENGER",
+    "name": "Heroes Don\u0027t Get Any Bigger",
+    "description": "Complete the \u0027Ant-Man\u0027 level after achieving True Avenger status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/648aeab8c953f0a52920d2e7e554aa3407d8826f.jpg"
+  },
+  {
+    "achievementId": "DLC_ANTMAN_HANK_JANET",
+    "name": "Tales to Astonish",
+    "description": "Set both Free Play characters as Ant-Man (Hank Pym) and The Wasp (Janet van Dyne)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/cab9c30b9ccfe13691b38a147067d9e2a7cd888e.jpg"
+  },
+  {
+    "achievementId": "DLC_ANTMAN_ANTTHONY_SCOTT",
+    "name": "Please Don\u0027t Drop Me This Time!",
+    "description": "Ride Ant-Thony as Ant-Man (Scott Lang)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/405310/330212415bedc915fcae23b2c3fa905309fbcf1a.jpg"
+  }
+]
