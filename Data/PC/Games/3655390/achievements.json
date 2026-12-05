@@ -1,0 +1,263 @@
+[
+  {
+    "achievementId": "ACH_M1_LEAVE_SHIP",
+    "name": "One Small Step...",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/128c7c3716546e30158aed3fd27f0987972da318.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M2_CLEARANCE_CARD",
+    "name": "That Makes You an Employee",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/aff1a98e0b1b3fde93b7885cebd60f591da2ab22.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M2_GET_CAPTURED",
+    "name": "Game Over, Man",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/3764bb6f9be7411e3102b004817a4cbe678d123d.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M3_GET_DAVIS_SHOTGUN",
+    "name": "For Close Encounters",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/3f31f9d7069bce9250e687f77704a08241b8252e.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M4_TRANSFER_DAVIS",
+    "name": "Android On Board",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/11faf25b62d4d473647fe037d32e9fed7829b075.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M4_GET_PULSE_RIFLE",
+    "name": "Personal Friend of Yours",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/15634df78a14bdb3ef87232c128601935ac9173f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M5_CROSS_SKYBRIDGE",
+    "name": "Bodies Across the Void",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/756daa67f3a0f3094af943c681b133cbb99d5937.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M5_ABORT_SHIP_DESTRUCT",
+    "name": "Crew Not Expendable",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/276ea71f4b76fa284fd5de57fa100bcea3ab924c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M6_DEFEAT_PRAETORIAN",
+    "name": "Good with the Bad",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/5a9e4481cd55523a2650a96d121bb9c53f42330e.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_END_CH1",
+    "name": "Express Elevator to Hell",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/d39e49446b319a299ae4a263fde2d449b6f8a600.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_END_CH1_INSANE",
+    "name": "We Own This",
+    "description": "Finish Part I on Insane Difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/f74c099d5f1f01f3e2c9d9e4a87334faca108a7c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_M3_NEST_RESIN_KILLS",
+    "name": "Perfect Organism",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/121f39f1a9aefef29fefd511cfda13cc8699d8dc.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_PULSE_RIFLE_KILLS",
+    "name": "No Mercy",
+    "description": "Get 30 kills with the Pulse Rifle.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/c9299ad2dd8ea83654245f0179e4cccb957086d2.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_SHOTGUN_KILLS",
+    "name": "No Weakness",
+    "description": "Get 30 kills with the Riot Shotgun.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/90b28f8a4e2f14054babbb84d8b2c44b6b85de79.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_REVOLVER_KILLS",
+    "name": "No Hesitation",
+    "description": "Get 30 kills with the Revolver.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/7a9a966e5a0effac6eacff80fe51304509a6462d.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_DAVIS_DOWNED_KILLS",
+    "name": "Duty Remains",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/2f3cfe94728b788daaaa7642d0b6c23af5c84762.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_SOLVE_POWER_BOXES",
+    "name": "Amanda\u2019s Adherent",
+    "description": "Correctly rewire 29 junction boxes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/bff3adcc4635bd677293d423dd8f9d063a37de2d.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_SHOOT_GRENADE",
+    "name": "Payload Exposed",
+    "description": "Use the Pulse Rifle to trigger a controlled explosion.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/343bd78a3468b1bfd1d49276e10a2edae866d6dc.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_CH1_ALL_INTEL",
+    "name": "Just For a Percentage",
+    "description": "Find every piece of Intel.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/e3193ff3175a68cddb2ff38a7fd91bc771fc5d00.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_SHOOT_DAVIS",
+    "name": "Unworthy of Creation",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/8c6342dcce4238413ae61fd1251ce3c290019eca.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_CH1_ALL_EMAILS",
+    "name": "Model Employee",
+    "description": "Read 100 messages in Part I.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/8286e5b5c7c645ab9c20ad76f69504eb7e4ee020.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_FINAL_BULLET_KILL",
+    "name": "Sleep When You Die",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/2b0eb193e4a56cc2e08073a352354536a0a1d439.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_EXECUTION_KILL",
+    "name": "Eat This!",
+    "description": "Kill a Xenomorph as it attempts to execute you.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/b41ce86138158886388cc0fdb0269ec750e8989b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_EVERY_WEAPON_KILL",
+    "name": "Every Formation a Parade",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/302a04ccb0c9feec5cd0388235acd05d52541921.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_MULTI_WEAPON_KILL",
+    "name": "Perfectly Executed",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/86d8bd8e926d3f5299e690018e91d24b5215a77c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_XENO_SAFEROOM_KILLS",
+    "name": "Open The Door!",
+    "description": "Trap Xenomorphs in a Panic Room and kill them 5 times.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/cfba56c678f575a991ae200f97bd04af3294ffb4.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_XENO_ATTACK_TORCH",
+    "name": "Becoming Hysterical",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/ef135c894c41d210ca50926a2097d869718200b0.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_EXPLOSION_MULTIKILL",
+    "name": "Adios, Muchachos",
+    "description": "Kill 2 Xenomorphs at once by detonating an exploding Barrel or Pipe.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/783be68ce0458373e756e6e8bb2f146ebce106e1.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACH_DAVIS_HEAD_BASKETBALL",
+    "name": "\u002797 All-Star",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/3655390/eae5767cf5db9c9db677b9ffbe47c1d41eef9bd0.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  }
+]
