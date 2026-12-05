@@ -1,0 +1,1052 @@
+[
+  {
+    "achievementId": "acrappywaytodie",
+    "name": "A Crappy Way to Die",
+    "description": "Kill the enemy in the porta-potty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/923b117e27557ba4a6e37cdf182b8e2a200f7484.jpg"
+  },
+  {
+    "achievementId": "backpackguy",
+    "name": "Backpack Guy",
+    "description": "Kill gassed or blinded enemies using a Molotov, Semtex and Frag in \u0027Prison Break\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b41e0527948bcb3d44b9c72a4dfa35ed1f6b9420.jpg"
+  },
+  {
+    "achievementId": "crocodile",
+    "name": "Crocodile",
+    "description": "Shoot three enemies while underwater in \u0027Wetwork\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/ae252112faaf25d9b75d575cb43f12b232e60452.jpg"
+  },
+  {
+    "achievementId": "daredevil",
+    "name": "Daredevil",
+    "description": "While affected by one Flashbang, kill two enemies in the Campaign or in Co-op.\t",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/f149b3c67f7ed63b9c4d2ca504b18d1eed4fd884.jpg"
+  },
+  {
+    "achievementId": "gentlemanthief",
+    "name": "Gentleman Thief",
+    "description": "Open three safes in the Campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/7ae9786715f6e8aef700628aac9e220d520acccc.jpg"
+  },
+  {
+    "achievementId": "ghostintraining",
+    "name": "Ghost-in-Training",
+    "description": "Reach the penthouse in \u0027El Sin Nombre\u0027 without killing anyone or triggering the alarm.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a5e5e4a5fcd8dff2051bb97c6cf42ed8146c1939.jpg"
+  },
+  {
+    "achievementId": "mustbewind",
+    "name": "Must be Wind",
+    "description": "Rescue the hostages in \u0027Countdown\u0027 without the enemies firing their weapons.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c6a82c9a16bf25420bb71b583b1f9aa1f3c5a3a5.jpg"
+  },
+  {
+    "achievementId": "nessy",
+    "name": "Nessie",
+    "description": "Reach the barge without being seen in \u0027Wetwork\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/58849c7c913fcb5efa555838536d7dbbc81c38c7.jpg"
+  },
+  {
+    "achievementId": "nobodywasthere",
+    "name": "Nobody was There",
+    "description": "Never trigger the alarm in \u0027Recon by Fire\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/24d816bf26e464c00721dca9e0046ed36c8ed04a.jpg"
+  },
+  {
+    "achievementId": "noshootwounded",
+    "name": "Gunless",
+    "description": "Finish \u0027Alone\u0027 without firing a gun.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/f3a0c4fb2fa16bec636505cea9a923958e84f067.jpg"
+  },
+  {
+    "achievementId": "notimetolose",
+    "name": "No time to lose",
+    "description": "Complete the CCTV sequence in four minutes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3fec37988eab3088063b8d00b99cb81e8812bd32.jpg"
+  },
+  {
+    "achievementId": "onehijack",
+    "name": "Keeping this One",
+    "description": "Reach Price using the first vehicle you hijack.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d5ffd221c49f51218fab3f347dc59db726127288.jpg"
+  },
+  {
+    "achievementId": "practicemakesperfect",
+    "name": "Practice makes Perfect",
+    "description": "Shoot all the targets in the training area in \u0027Ghost Team\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/be6fb43fb26ba07ff51fa70538f2876dd448b824.jpg"
+  },
+  {
+    "achievementId": "spfinish",
+    "name": "Time for Pints",
+    "description": "Finish the Campaign on any difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/275f1c9afc27d9c229d14ed390ad07968694ad8a.jpg"
+  },
+  {
+    "achievementId": "testdrive",
+    "name": "Test Drive",
+    "description": "Drive five vehicle types in \u0027Violence and Timing\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a386188c315cfbf4fb4619628948ca12cd4d8e24.jpg"
+  },
+  {
+    "achievementId": "thefloorislava",
+    "name": "Don\u2019t touch the deck!",
+    "description": "In \u0027Dark Water\u0027 advance 90 meters towards the front of the ship without touching the deck.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/2215541d59d94754fe76782fd0fb9025797a0171.jpg"
+  },
+  {
+    "achievementId": "vetfinish",
+    "name": "Cutting heads off Snakes",
+    "description": "Finish all Campaign missions on Veteran or Realism difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3e395b16c62c6ec76814dc5d990733f6a62f566b.jpg"
+  },
+  {
+    "achievementId": "wallofduty",
+    "name": "Wall of Duty",
+    "description": "Kill three Enemies with the Riot Shield in the Campaign or in Co-op.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/33bbd989a7267ae3329d14e538fa8bb22c979519.jpg"
+  },
+  {
+    "achievementId": "fullsse",
+    "name": "Full SSE",
+    "description": "Find 20 intel fragments in Co-op.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b0b531e79c6f829d7af299b87fa71b62a31a3e64.jpg"
+  },
+  {
+    "achievementId": "noalarmbadsit",
+    "name": "Going Dark",
+    "description": "Complete \u0027Low Profile\u0027 without triggering any Alarms.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/43e357085e605ac427509b05257a33cd146de920.jpg"
+  },
+  {
+    "achievementId": "onestarcp",
+    "name": "Only the Beginning",
+    "description": "Earn at least one Star in Co-op.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/420caccc53d1b609978ef9bc1c939e74b70da15b.jpg"
+  },
+  {
+    "achievementId": "threestarbadsit",
+    "name": "Night Fight",
+    "description": "Earn three Stars in \u0027Low Profile\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/88949e662e9526d089d693af7d2ec5a250d55768.jpg"
+  },
+  {
+    "achievementId": "threestarobservatory",
+    "name": "Kings of the Mountain",
+    "description": "Earn three Stars in \u0027Defender: Mt. Zaya\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/85593c19bf3be1400313fc9ad64c73317ba60933.jpg"
+  },
+  {
+    "achievementId": "threestarvehesc",
+    "name": "Hellride",
+    "description": "Earn three Stars in \u0027Denied Area\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9c9e63c256a069c9e636e8e840a9ebb8acb1d39c.jpg"
+  },
+  {
+    "achievementId": "jup_sp_boundandmagged",
+    "name": "No Such Thing as Too Many",
+    "description": "Find and use all Armaments in Open Combat Missions",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9ba7e9b1b26ec9440f41b376a86aab9028124a83.jpg"
+  },
+  {
+    "achievementId": "jup_sp_timeforanewplan",
+    "name": "Dialed In",
+    "description": "Customize your loadout in every Open Combat Mission",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/62dc758a3b9cdba5c25b466061b29fe8fd338bb4.jpg"
+  },
+  {
+    "achievementId": "jup_sp_professionalhoarder",
+    "name": "Gearhead",
+    "description": "Collect all Weapons and Field Upgrades from Supply Boxes in Open Combat Missions",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3b8d01ba3b7307cd384a444149fee31a2a6f7167.jpg"
+  },
+  {
+    "achievementId": "jup_sp_partyfavors",
+    "name": "Sample Platter",
+    "description": "Use 5 different Armaments in Open Combat Missions",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a292b901afa36a7623d66115ee55f5daa6296875.jpg"
+  },
+  {
+    "achievementId": "jup_sp_engineeringdegree",
+    "name": "I Call Shotgun!",
+    "description": "Drive a vehicle with a Sentry Gun on the back and have it kill 5 enemies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/444f8fcecac442381d58dbdc6af19a38e93bfc83.jpg"
+  },
+  {
+    "achievementId": "jup_sp_iliketopretendihaveaplan",
+    "name": "Tag, You\u0027re it!",
+    "description": "Use the Spotter Scope to tag 60 enemies or items in Open Combat Missions",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/546d59f635d6fec3592dfb37b5035f05875bf5a0.jpg"
+  },
+  {
+    "achievementId": "jup_sp_suit_up",
+    "name": "Bulletproof",
+    "description": "Find all Plate Carrier Upgrades in Open Combat Missions",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/cc799d1b3a35143cbf3938c4b82ce520da1d8f90.jpg"
+  },
+  {
+    "achievementId": "jup_sp_haveyoutriedturningitoff",
+    "name": "Have You Tried Turning it Off and On?",
+    "description": "Use a Shock Stick to disable an enemy Sentry Gun",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/ddd7111904f5aa9aeb019c733f24f7c0b594cf9f.jpg"
+  },
+  {
+    "achievementId": "jup_sp_thatsonewaytodoit",
+    "name": "That\u0027s One Way to Do It...",
+    "description": "Destroy an airborne enemy helicopter with a Mortar Strike",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/5c353964a007f4b7c5cecb7aec1c4540ad2d7e0b.jpg"
+  },
+  {
+    "achievementId": "jup_sp_heycatch",
+    "name": "Hey, Catch!",
+    "description": "Throw and hit an enemy directly with a Flammable Cannister then blow them up with it",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/917db88e05c9b91aeb9a8b16534b7671f1dfc94d.jpg"
+  },
+  {
+    "achievementId": "jup_sp_frequentflier",
+    "name": "Frequent Flyer",
+    "description": "BASE jump and travel more than 150 m with your parachute",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/046739078ed19ea077bdb1f8e70e96b57760174b.jpg"
+  },
+  {
+    "achievementId": "jup_sp_driveby",
+    "name": "High Wire Act",
+    "description": "Kill 10 enemies while using a zipline",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/82df3449f33b7f7cc9abfb8d6adaab17b5319ccd.jpg"
+  },
+  {
+    "achievementId": "jup_sp_whatthehellkindofnameis",
+    "name": "Never Bury Your Enemies Alive",
+    "description": "Complete the campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8a5ffe4d6c35849fc5cea366a69ff48ba494413b.jpg"
+  },
+  {
+    "achievementId": "jup_sp_141ready",
+    "name": "141 Ready",
+    "description": "Complete the campaign on Veteran",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/13ada215c3244df161331ef0016d4fd8d1705e1d.jpg"
+  },
+  {
+    "achievementId": "jup_sp_deathpenalty",
+    "name": "Death Row",
+    "description": "Kill 12 enemies while descending in the panopticon in \u0027Operation 627\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9856fc23d636e09a5f2176f4990b71cb8b0f8e18.jpg"
+  },
+  {
+    "achievementId": "jup_sp_fightorflight",
+    "name": "Floater",
+    "description": "Parachute off a Gantry Crane onto the roof of the Harbormaster\u0027s Building in \u0027Precious Cargo\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/79db6afa01c487e21deef63624cd2a6d6d2d31b4.jpg"
+  },
+  {
+    "achievementId": "jup_sp_jackofallweapons",
+    "name": "Helo Hat Trick",
+    "description": "Destroy each objective helicopter in \u0027Reactor\u0027 with a different Armament",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/19be1b9e2faa8e64e2a5dea62712f9d2680bfc0e.jpg"
+  },
+  {
+    "achievementId": "jup_sp_cccollateral",
+    "name": "2-fer",
+    "description": "Using the EBR-14, kill 2 enemies with 1 bullet 5 times in \u0027Payload\u0027 without sounding the alarm",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8766456ba8ba45b03056ede5e73ff9f510fe2674.jpg"
+  },
+  {
+    "achievementId": "jup_sp_oldhabitsdiehard",
+    "name": "Back in the Field",
+    "description": "Acquire the Major\u0027s keycard in \u0027Deep Cover\u0027 within 90 seconds without being detected",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/da096b6503106ee399e259b8eb937b8c2905b077.jpg"
+  },
+  {
+    "achievementId": "jup_sp_shotblocked",
+    "name": "Shot Blocked",
+    "description": "Shoot the gun out of the air in \u0027Flashpoint\u0027 before a terrorist catches it",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/72d6160c8384b9b24604378dbdb9af4f12189916.jpg"
+  },
+  {
+    "achievementId": "jup_sp_enjoythelittlethings",
+    "name": "Think She\u0027ll Notice?",
+    "description": "Destroy all of the cars in the mansion garage in \u0027Oligarch\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/7687cef73de84f8566c8bc04e0cbe9d8269d8c81.jpg"
+  },
+  {
+    "achievementId": "jup_sp_fullsweep",
+    "name": "Elevator Out of Order",
+    "description": "Reach the roof in \u0027Highrise\u0027 under 45 seconds",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/77c14f4b5523e7212bf4e4ba191d4bde574ba3c7.jpg"
+  },
+  {
+    "achievementId": "jup_sp_hushhush",
+    "name": "Snow Angel",
+    "description": "Execute the forest sniper in \u0027Frozen Tundra\u0027 with a takedown",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/e50bf0efd27ed26dfd7f74deb48b01604c618d00.jpg"
+  },
+  {
+    "achievementId": "jup_sp_hitchhiker",
+    "name": "Hitchhiker",
+    "description": "Defuse the bomb on the truck in \u0027Gora Dam\u0027 while it is in motion",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3afc97bc58b3cf990a6fd453e06234bc2dfd3931.jpg"
+  },
+  {
+    "achievementId": "jup_sp_yourtaxdollarsatwork",
+    "name": "Your tax dollars at work",
+    "description": "Use a missile to take out a single enemy in \u0027Danger Close\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/52b238475d69f55d546b0bd6ba8d49ce4d39ec3f.jpg"
+  },
+  {
+    "achievementId": "jup_mp_thefirststep",
+    "name": "The First Step",
+    "description": "Reach Level 55",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/86f8186e88058b4fd69c2dfff1260ba3fe538bf0.jpg"
+  },
+  {
+    "achievementId": "jup_ob_andsoitbegins",
+    "name": "And So It Begins",
+    "description": "Successfully Exfil in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/03872f0b30fcaff20e01b5de5a91382d36b9549b.jpg"
+  },
+  {
+    "achievementId": "jup_ob_writeoff",
+    "name": "Write Off",
+    "description": "Kill 500 Enemies using an Insured Weapon in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d88706102df355f79659d0e0e8284c3c6cafc4d4.jpg"
+  },
+  {
+    "achievementId": "jup_ob_perkaholic",
+    "name": "Perkaholic",
+    "description": "Have 9 perks active at the same time in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/221c79a76ede18e84947664776597b48e5e2bcc2.jpg"
+  },
+  {
+    "achievementId": "jup_ob_gravestone",
+    "name": "Gravestone",
+    "description": "Kill 100 Zombies with a vehicle in a single deployment in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/642d93723d7315334ced6b31f1ae0b764a938b1e.jpg"
+  },
+  {
+    "achievementId": "jup_ob_backfromthedead",
+    "name": "Back From The Dead",
+    "description": "Reclaim your gear from a Tombstone in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/6e60c1f50bb0b8c0cc07aeef497c24b58157230f.jpg"
+  },
+  {
+    "achievementId": "jup_ob_helpfulstranger",
+    "name": "Helpful Stranger",
+    "description": "Revive a player from a different Squad in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/11d1b53bf7a177ed5c7556cfc78e40d2d99654b9.jpg"
+  },
+  {
+    "achievementId": "jup_ob_youcanpetthedog",
+    "name": "You Can Pet The Dog",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b1d78a97574ebda06602caec638d2fe710d48fb0.jpg"
+  },
+  {
+    "achievementId": "jup_ob_hiredgun",
+    "name": "Hired Gun",
+    "description": "Complete 20 Contracts in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/aede47f9a18965b01f67cc09ab53a4c97ea7e35e.jpg"
+  },
+  {
+    "achievementId": "jup_ob_seeingred",
+    "name": "Seeing Red",
+    "description": "Complete 5 Contracts in the High Threat Zone in a single deployment in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/ceab184b2a47ecbd765c2086d32c65a5532a749d.jpg"
+  },
+  {
+    "achievementId": "jup_ob_theend",
+    "name": "The End?",
+    "description": "Complete Act III in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9146fc4f2e1004b2bc33db0e615bff4f7d1b1637.jpg"
+  },
+  {
+    "achievementId": "jup_ob_slaughterhouse",
+    "name": "Slaughterhouse",
+    "description": "Kill 50,000 total Enemies in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b1fc8d7c8d18144b016e85f5932e9075de19980c.jpg"
+  },
+  {
+    "achievementId": "jup_ob_conqueror",
+    "name": "Conqueror",
+    "description": "Defeat a Warlord in MWZ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/f2c606841a2a0b7d316968590e057e95b56d4c85.jpg"
+  },
+  {
+    "achievementId": "jup_ob_oneagainstall",
+    "name": "One Against All",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/19be544b85e01a5727f2296e63c2578e40f00687.jpg"
+  },
+  {
+    "achievementId": "t10_sp_complete_any",
+    "name": "Case Closed",
+    "description": "Complete the Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8b9f4e227252c23f91b26a75cfc10cb9d8f1e120.jpg"
+  },
+  {
+    "achievementId": "t10_sp_complete_veteran",
+    "name": "Case in Point",
+    "description": "Complete the Campaign on Veteran difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8a0bc962477c36106e6ff6cc0e74bcba73d00132.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_intro",
+    "name": "Unexpected Move",
+    "description": "Complete Bishop Takes Rook in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/54a11362c0132708a2deb5607621fe17deab24fa.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_contract",
+    "name": "Talent Acquisition",
+    "description": "Complete Blood Feud in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/6935f2568d59a32fe3d628de20c95d39af5e93c8.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_union",
+    "name": "Breaking News",
+    "description": "Complete Most Wanted in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d411bd9ff449df073b3b06befb8f5b6e584c399b.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_sandbox",
+    "name": "Bunker Busters",
+    "description": "Complete Hunting Season and The Cradle in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/fffa34d4c4c00f6a74ce61f25663e375aeefb7ad.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_redacted",
+    "name": "Head Games",
+    "description": "Complete Emergence in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/708df2e3ffc7590bfe5f2a101d87b4af313f0e05.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_heist",
+    "name": "Jackpot",
+    "description": "Complete High Rollers in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d3e6aeca7065ef975a2d625ab2d495429305e109.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_storm",
+    "name": "Grounded",
+    "description": "Complete Ground Control in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c678962914d00d4f842a92d62a826e6eb18e0753.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_sabotage",
+    "name": "Consolation Prize",
+    "description": "Complete Under the Radar in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a3d7de094e510c2eaf5b205e2397c7cd1751ee3c.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_interrogation",
+    "name": "Capitol Punishment",
+    "description": "Complete Separation Anxiety in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/2575f2d9fe914057f13c447f5a7eee5f728b7ec9.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_safehouse",
+    "name": "Buried at Sea",
+    "description": "Complete Checkmate in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a7c18c0f5d657a5236a656e84bcbb0e94ece2549.jpg"
+  },
+  {
+    "achievementId": "t10_sp_contract_covert",
+    "name": "Covert Agent",
+    "description": "In Blood Feud, reach the Guild meeting without ever breaking stealth",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c4c6af61e591829e83956cc458dbe2e73e14047f.jpg"
+  },
+  {
+    "achievementId": "t10_sp_union_takedowns",
+    "name": "Party\u0027s Over",
+    "description": "In Most Wanted, perform 5 takedowns on guards in the gala without being spotted",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b3dc8220831626d1187ffd980fd2a3a601538c25.jpg"
+  },
+  {
+    "achievementId": "t10_sp_sandbox_full",
+    "name": "Full Clear",
+    "description": "In Hunting Season, complete every POI on the Tac Map",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d9fcdbefa6457609e71c9875fad2793254b0b195.jpg"
+  },
+  {
+    "achievementId": "t10_sp_sabotage_target",
+    "name": "Skewer the Winged Beast",
+    "description": "In Under the Radar, have the SAM target itself and the helicopter",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b458a74e729f72763f48e456a7931214d723523f.jpg"
+  },
+  {
+    "achievementId": "t10_sp_storm_crush",
+    "name": "Bulldozed",
+    "description": "In Ground Control, crush 25 enemies while driving the tank",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d361a9b5ad412c4277cd9a2f125e2e0d80fd2185.jpg"
+  },
+  {
+    "achievementId": "t10_sp_safehouse_apc",
+    "name": "David vs Goliath",
+    "description": "In Checkmate, destroy the APC using an RC-XD",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c7cbeceb2a79676044dc89a540cc67749293a157.jpg"
+  },
+  {
+    "achievementId": "t10_sp_safehouse_purchase",
+    "name": "Dipped in Gold",
+    "description": "Purchase all Safehouse and Player Upgrades in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/bdae9c943e6bd8204a37d4a5995099352611b41e.jpg"
+  },
+  {
+    "achievementId": "t10_sp_safehouse_puzzles",
+    "name": "The Puzzles, Mason",
+    "description": "Complete all Safehouse Puzzles in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/e230eb060a857f289164fa6f77751ef3ec1324ff.jpg"
+  },
+  {
+    "achievementId": "t10_sp_remote_knife",
+    "name": "Seek \u0026 Destroy",
+    "description": "Get 2 Kills with a single remote controlled Throwing Knife from at least 50 meters away in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8cdc8ca8fb3feaa4a1950266f70a9fced088ec69.jpg"
+  },
+  {
+    "achievementId": "t10_sp_adrenaline",
+    "name": "Rapid Reflexes",
+    "description": "Get 5 Headshot Kills during a single use of the Adrenaline Stim in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/54f6b59918c41631a1698cf1cbaa189121957c0d.jpg"
+  },
+  {
+    "achievementId": "t10_sp_takedowns",
+    "name": "Close Combat Specialist",
+    "description": "Perform 10 takedowns in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/e879ace45384ceb5dd9b8c953f79d1b8f3a939af.jpg"
+  },
+  {
+    "achievementId": "t10_sp_killstreak",
+    "name": "Destructive Wake",
+    "description": "Get 5 or more Kills with a single Scorestreak in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/0266c69dfbbf5679cdc024f8a1385ca1b9cb9b77.jpg"
+  },
+  {
+    "achievementId": "t10_global_return_king",
+    "name": "Return of the King",
+    "description": "Enter Prestige 1",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c0a1e2e1c1f67834efaca42281f736a1ed4e0ca8.jpg"
+  },
+  {
+    "achievementId": "t10_global_showoff",
+    "name": "Show Off",
+    "description": "Earn a Mastery Badge for any weapon",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/629c0676cdde6ba7878dcfb03368741458b321ab.jpg"
+  },
+  {
+    "achievementId": "t10_global_camosforever",
+    "name": "Camos Are Forever",
+    "description": "Unlock any Diamond or Opal Camo",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c31b32f68e47e99004a154ef339cde63230fc5b1.jpg"
+  },
+  {
+    "achievementId": "t10_mp_palehorse",
+    "name": "The Pale Horse Arrives",
+    "description": "Get 500 Eliminations in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/926a6485d7d31247d0598ffee56f0e55f9e2aab5.jpg"
+  },
+  {
+    "achievementId": "t10_mp_podiumfinish",
+    "name": "Podium Finish",
+    "description": "Win 25 Multiplayer Matches",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/bc9fb4e226e5476265b33418cfa0dab68a12be1d.jpg"
+  },
+  {
+    "achievementId": "t10_mp_rushhour",
+    "name": "Rush Hour",
+    "description": "Get a Double Kill with the RC-XD in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/43615b7d30e1fabe96fe205bb972df59217530c7.jpg"
+  },
+  {
+    "achievementId": "t10_mp_redcarpet",
+    "name": "Red Carpet",
+    "description": "Get featured in the Best Play 3 times in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/95b2c0320dea5a4d34d52e96033a7c0ead25a852.jpg"
+  },
+  {
+    "achievementId": "t10_mp_doingyourpart",
+    "name": "Doing Your Part",
+    "description": "Complete the Training Course in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8f2a52be8e8bd6afc5155bac51d46b21f78a3301.jpg"
+  },
+  {
+    "achievementId": "t10_mp_betrayal",
+    "name": "Betrayal",
+    "description": "Kill an enemy from behind at close range while disguised by the Sleeper Agent",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b16d8b3424a34dea09c8ed2b475e90a7681892c3.jpg"
+  },
+  {
+    "achievementId": "t10_mp_heavyordinance",
+    "name": "Heavy Ordinance Specialist",
+    "description": "Destroy 50 Aerial Scorestreaks with Launchers in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/00d328c1a131ae48db543ee4c6918d4cba861717.jpg"
+  },
+  {
+    "achievementId": "t10_mp_stylishkill",
+    "name": "Stylish Kill",
+    "description": "Get 75 Eliminations while having an active Combat Speciality Perk in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/ec163b938f34723454ffbefac93d2542fec57a67.jpg"
+  },
+  {
+    "achievementId": "t10_zm_complete_quartz_mq",
+    "name": "No Mo\u0027 Modi",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b8ec00335a316257f36cf1729a27311a31394330.jpg"
+  },
+  {
+    "achievementId": "t10_zm_culinary_delight",
+    "name": "Culinary Delight",
+    "description": "In Terminus, consume a fish cooked with a special ingredient",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/14eddc9362aa2160e2176f164dc4c611edb4232e.jpg"
+  },
+  {
+    "achievementId": "t10_zm_treasure_hunter",
+    "name": "Treasure Hunter",
+    "description": "In Terminus, find the final Talisman",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/645585cad7916951862a6bb87bfc2c10027df745.jpg"
+  },
+  {
+    "achievementId": "t10_zm_complete_garnet_mq",
+    "name": "Bye-Bye, Dark Aether",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c00fb7cbabf3f9ef5e432a8ae5a1702d1e8e7282.jpg"
+  },
+  {
+    "achievementId": "t10_zm_world_domination",
+    "name": "World Domination",
+    "description": "In Liberty Falls, tap into your Supervillain side",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/53a8eafad0eab925ba360ec621f76652b96414bf.jpg"
+  },
+  {
+    "achievementId": "t10_zm_deadwood",
+    "name": "Deadwood",
+    "description": "In Liberty Falls, achieve a sporting high score",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b1007e636c2e989609c086c7909aa0ae93f5b54a.jpg"
+  },
+  {
+    "achievementId": "t10_zm_knowyourenemy",
+    "name": "To Know Your Enemy...",
+    "description": "Get 100 Kills while using Mutant Injections in Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8c2231fb227ad911d215c84a74b462dc4eb03ebf.jpg"
+  },
+  {
+    "achievementId": "t10_zm_cyberized",
+    "name": "Cyberized",
+    "description": "Research all Augments for 10 Items in Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/feb0ea22fea34b32109819c9fb2e06b61239bfa9.jpg"
+  },
+  {
+    "achievementId": "t10_zm_annihilation",
+    "name": "Annihilation",
+    "description": "Get 100 Elite Zombie Eliminations in Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/7c9aaea5cacbbc6d496944e0495229714d5689a3.jpg"
+  },
+  {
+    "achievementId": "sat_global_newdynasty",
+    "name": "New Dynasty",
+    "description": "Enter Prestige in Black Ops 7",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d3e91840443eec60c384c666de2ac06f80153699.jpg"
+  },
+  {
+    "achievementId": "sat_global_myrifle",
+    "name": "This is My Rifle",
+    "description": "Earn any Arclight, Moonstone, or Bloodstone Camo",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b4913fc2c7c09dd7d373b81553cff1aa714f2ae0.jpg"
+  },
+  {
+    "achievementId": "sat_global_masterofarms",
+    "name": "Master of Arms",
+    "description": "Enter Weapon Prestige with any Weapon",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/4d405537986d51dedbca195247490a9a43f2e78a.jpg"
+  },
+  {
+    "achievementId": "sat_global_drippedout",
+    "name": "Dripped Out",
+    "description": "Earn Diamond Badges for any category of Mastery Badges",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/577eaf657908af05661e157c55250ac8bfebac2f.jpg"
+  },
+  {
+    "achievementId": "sat_global_decoratedveteran",
+    "name": "Decorated Veteran",
+    "description": "Earn 100 unique Medals across Multiplayer or Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/1461a003379bf3c780f301696085250585b720cd.jpg"
+  },
+  {
+    "achievementId": "sat_mp_maximumoverdrive",
+    "name": "Maximum Overdrive",
+    "description": "Equip an Overclock on a Lethal, Tactical, Field Upgrade and 3 Scorestreaks at once",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/dc7cea782357db191b344a19c8cc1726bf4f0911.jpg"
+  },
+  {
+    "achievementId": "sat_mp_frontlineoffensive",
+    "name": "Frontline Offensive",
+    "description": "Win 25 Multiplayer Matches",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/667143ad2152d6761ce0bf359f6a3bf75437faa2.jpg"
+  },
+  {
+    "achievementId": "sat_mp_destroyer",
+    "name": "Destroyer",
+    "description": "Get 1000 Eliminations in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c3ff2b4ce018452a9689c1bbad23caf074c1dbd8.jpg"
+  },
+  {
+    "achievementId": "sat_mp_glamorshot",
+    "name": "Glamor Shot",
+    "description": "Get featured in the Best Play 3 times",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/5d1c8308434e3743625e570cb0c5caa53030dabb.jpg"
+  },
+  {
+    "achievementId": "sat_mp_takingnames",
+    "name": "Taking Names",
+    "description": "Complete all 6 Calling Card Challenges in any Multiplayer Category",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/4313dae5d9dcba7983976c1bebbd01a8dabcd3f1.jpg"
+  },
+  {
+    "achievementId": "sat_mp_archenemy",
+    "name": "Archenemy",
+    "description": "Kill your Nemesis 10 times",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9ba4d2b39da94426a7360538475fe257fe26d2fa.jpg"
+  },
+  {
+    "achievementId": "sat_mp_perfected",
+    "name": "Perfected",
+    "description": "Get 100 Eliminations while having an active Combat Hybrid Perk in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/446a53f2a97203f908fbd0dc05f3d5e15f8bd66c.jpg"
+  },
+  {
+    "achievementId": "sat_mp_callingforbackup",
+    "name": "Calling For Backup",
+    "description": "Call in 50 Scorestreaks in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/fb8defc47bc5c47ebd96c7658d2da72b4fd1239b.jpg"
+  },
+  {
+    "achievementId": "sat_mp_notinmyhouse",
+    "name": "Not In My House",
+    "description": "Destroy 5 items with the Hunter Bot in a single match",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a765fd519e8a31bea670a1dde612a65ae913639b.jpg"
+  },
+  {
+    "achievementId": "sat_mp_legitimatestrategy",
+    "name": "Legitimate Strategy",
+    "description": "Get 3 Kills while defending an Objective Zone without leaving it",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a468d3e330ba8a03bc33bcd232f403db3ee0eb9d.jpg"
+  },
+  {
+    "achievementId": "sat_mp_readyforaction",
+    "name": "Ready For Action",
+    "description": "Complete the Black Ops 7 Training Course",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/24ca3b21ff170c16ff53f99a78b55f9cf7dc73e1.jpg"
+  },
+  {
+    "achievementId": "sat_mp_pathfinder",
+    "name": "Pathfinder",
+    "description": "Get a Direct Hit Kill from at least 30 meters away with the Needle Drone.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c911bace5d72cb85bf762d2c7f9f9f64f533ef6f.jpg"
+  },
+  {
+    "achievementId": "sat_mp_farsight",
+    "name": "Farsight",
+    "description": "Get 3 Kills with a single use of the Gravemaker Scorestreak",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/070b1bc153f2b7cdc50a43c95418a977c3a95ae4.jpg"
+  },
+  {
+    "achievementId": "sat_mp_freshmoves",
+    "name": "Fresh Moves",
+    "description": "Get a Kill while airborne from a wallhop",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9fcb2f1e1d4ac83310d6b5ee8f6088b5884208b7.jpg"
+  },
+  {
+    "achievementId": "sat_zm_dusttodust",
+    "name": "Dust To Dust",
+    "description": "Complete the Main Quest in Ashes Of The Damned",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/dc8378043e6db8dc0206b9aac50d3def5de936ae.jpg"
+  },
+  {
+    "achievementId": "sat_zm_corpseaplenty",
+    "name": "Corpse Aplenty",
+    "description": "Eliminate 10,000 Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8524004ab3fb4fb5646492a7acdce166069b7449.jpg"
+  },
+  {
+    "achievementId": "sat_zm_survivalfittest",
+    "name": "Survival Of The Fittest",
+    "description": "Reach Round 30 on a Survival Map",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a7281564647a10ef154441ef1bcae74d38234660.jpg"
+  },
+  {
+    "achievementId": "sat_zm_expertcurator",
+    "name": "Expert Curator",
+    "description": "Unlock 3 Relics in Ashes of the Damned",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c1a8596659609e65de02c3b856abaebe4990e2cd.jpg"
+  },
+  {
+    "achievementId": "sat_zm_hoarder",
+    "name": "Hoarder",
+    "description": "Complete all 6 Calling Card Challenges in any Zombies Category",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/5a62846c1ef9029e29b02a1d46144b589001eae0.jpg"
+  },
+  {
+    "achievementId": "sat_zm_mixologist",
+    "name": "Mixologist",
+    "description": "Drink 4 different well prepared drinks",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/316b2213611d4a6b028e8da84740660730e0b579.jpg"
+  },
+  {
+    "achievementId": "sat_zm_chewonthis",
+    "name": "Chew On This",
+    "description": "Consume 15 GobbleGums in a single match",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/be5058a365784d3695a2d61cc9cc815dd29860e2.jpg"
+  },
+  {
+    "achievementId": "sat_zm_intesitea",
+    "name": "Builder\u0027s Brew",
+    "description": "Kill an Elite Zombie with the final hit coming from a Wisp",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/9146ae18b60bfebde3d1477148b2aa1ba3086358.jpg"
+  },
+  {
+    "achievementId": "sat_zm_youlikeupgrades",
+    "name": "I Heard You Like Upgrades",
+    "description": "Fully upgrade Ol\u0027 Tessie",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/f697473cf9b8cbd0f5d6a5fcdcf3f005112d4cdd.jpg"
+  },
+  {
+    "achievementId": "sat_zm_goodsoldiers",
+    "name": "Good Soldiers",
+    "description": "Discover the secrets of a war hero",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/0e0a3e409299952d5d629c264b8ee3830202113c.jpg"
+  },
+  {
+    "achievementId": "sat_zm_poisonparadise",
+    "name": "Poison Paradise",
+    "description": "Get 50 Critical Kills on Zombies slowed by Toxic Growth",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/4c14d10440f07e414efa6dc13850883e0a1a6c4e.jpg"
+  },
+  {
+    "achievementId": "sat_zm_yoursoulismine",
+    "name": "Soul Stealer",
+    "description": "Kill 50 Zombies with the Life Drain from a Disciple Injection",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b425c8599216c0199008022d0bdcf93f64332cd9.jpg"
+  },
+  {
+    "achievementId": "sat_zm_scientificbreakthrough",
+    "name": "Scientific Breakthrough",
+    "description": "Equip 2 Minor Augments each on a Field Upgrade, Perk, and Ammo Mod",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c7c71d194ffce4723c32e879e07b34db2f951a5a.jpg"
+  },
+  {
+    "achievementId": "sat_zm_enforcedfreedom",
+    "name": "Enforced Freedom",
+    "description": "Kill 100 Zombies with explosions from Fire Works",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3a0f5c30e3b820a1be0d8f1dd2fc142d38d16791.jpg"
+  },
+  {
+    "achievementId": "sat_doa_reunited",
+    "name": "Reunited with Fidolina",
+    "description": "Defeat the Papaback and save your dear friend in Dead Ops Arcade",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/e5ea7d2b8f16397f7e094dbb5bc6eff9c4029da8.jpg"
+  },
+  {
+    "achievementId": "sat_doa_foreverfated",
+    "name": "Forever Fated",
+    "description": "Find your destiny in the Room of Fate in Dead Ops Arcade",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/45321abed75f52652c7f6084b7c69af3dc21e25c.jpg"
+  },
+  {
+    "achievementId": "sat_doa_fowlfivepiece",
+    "name": "Fowl Five Piece",
+    "description": "Get a Chain of 5 chickens strung together in Dead Ops Arcade",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8d09820bba03b7c441e1a659df3807f9547408f3.jpg"
+  },
+  {
+    "achievementId": "sat_wc_completecampaign",
+    "name": "Nightmares To Dreams",
+    "description": "Complete the Black Ops 7 Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/f3f2de4428553d51dcf6970f5d8937f7fe2072bf.jpg"
+  },
+  {
+    "achievementId": "sat_wc_turbocharged",
+    "name": "Turbocharged",
+    "description": "Upgrade an Operator to max Combat Rating Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/6cb06872f6ed7dd99feb2dd759a4e5cbd0af9ed7.jpg"
+  },
+  {
+    "achievementId": "sat_wc_loremaster",
+    "name": "Loremaster",
+    "description": "Collect all Intel in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b32327c6e6ad059df93c862b9b5e697902becf3d.jpg"
+  },
+  {
+    "achievementId": "sat_wc_purveyoroffinegoods",
+    "name": "Purveyor Of Fine Goods",
+    "description": "Get 250 Kills with Exotic Weapons in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/4f26a298b82fcfd9650f4cb2f66170cf5831c3dc.jpg"
+  },
+  {
+    "achievementId": "sat_wc_mission1",
+    "name": "A Familiar Face",
+    "description": "Complete Exposure in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/5c0e8098a7395b910725c1ef381de69c76828587.jpg"
+  },
+  {
+    "achievementId": "sat_wc_mission2and3",
+    "name": "Heart of Darkness",
+    "description": "Complete Inside and Distortion in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/1e58537d8c67fa03c208d7f0793a24c529a78694.jpg"
+  },
+  {
+    "achievementId": "sat_wc_mission4and5",
+    "name": "We Didn\u0027t Need a Bigger Boat",
+    "description": "Complete Escalation and Disruption in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/38137c9f8d0d8067b667487f051321c1634cc102.jpg"
+  },
+  {
+    "achievementId": "sat_wc_mission6and7",
+    "name": "The Bigger They Are\u2026",
+    "description": "Complete Collapse and Fracture in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/f266a0082d3d15728f1772d70aa8172482b7874e.jpg"
+  },
+  {
+    "achievementId": "sat_wc_mission8and9",
+    "name": "Prison Break",
+    "description": "Complete Quarantine and Suppression in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a9dcb2b50d443815fb0644d2c39af7c641eb7033.jpg"
+  },
+  {
+    "achievementId": "sat_wc_mission10and11",
+    "name": "Under Pressure",
+    "description": "Complete Breakpoint and Containment in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/bdf6e2aacd6a100cecd6bef5f2861c37ecd2fa1e.jpg"
+  },
+  {
+    "achievementId": "sat_wc_dontdieonme",
+    "name": "Don\u0027t You Die On Me",
+    "description": "Revive a teammate in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/222c8884d62ab0ae5b2a37845928eebdce8a4e82.jpg"
+  },
+  {
+    "achievementId": "sat_wc_glide800m",
+    "name": "I Believe I Can Glide",
+    "description": "Glide 800m continuously with the wingsuit in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/d842fffff11d0315a6ce476e67c9ba4c072d4855.jpg"
+  },
+  {
+    "achievementId": "sat_wc_capricorn_stealth",
+    "name": "Spectral",
+    "description": "Successfully Sneak Across the Yacht\u0027s Deck in Disruption",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/671902e5d9488df69b57bcd8fca4eceea43e1ecb.jpg"
+  },
+  {
+    "achievementId": "sat_wc_complete10assignments",
+    "name": "Checking Boxes",
+    "description": "Complete 10 Assignments in Zone IV in Co-Op Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c1b7e4561e8f3c5b49273365c7a2348d185b28e8.jpg"
+  },
+  {
+    "achievementId": "rex_sp_noharmdone",
+    "name": "No Harm Done",
+    "description": "Obtain the defector\u0027s location in \u0027Following Orders\u0027 without hurting any civilians.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/7f72c21a95d7fe5e00cbbf328f35e24a7860e935.jpg"
+  },
+  {
+    "achievementId": "rex_sp_holdtheline",
+    "name": "Hold the line",
+    "description": "Complete the game on any Difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/da2f32f603e1e6d32e6d36c7b250672e62ae118c.jpg"
+  },
+  {
+    "achievementId": "rex_sp_worthit",
+    "name": "Was it Worth it?",
+    "description": "Complete the game on Realism difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/a398790ee6a6a846d2821eab6e753c226cd62903.jpg"
+  },
+  {
+    "achievementId": "rex_sp_deaddrop",
+    "name": "Skeet Shooting",
+    "description": "Kill 10 paratroopers in \u0027Mayhem\u0027 before they hit the ground.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/51b167dbfe90f1e21e1725cec9a3b977cccf898d.jpg"
+  },
+  {
+    "achievementId": "rex_sp_onlygunneed",
+    "name": "Safety\u0027s On",
+    "description": "Defeat all enemies in the kitchen of \u0027Out in the Cold\u0027 without firing your gun on Hardened or harder",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/2dd93e3c2d9cc656b2ee2005585961218a6b07d8.jpg"
+  },
+  {
+    "achievementId": "rex_sp_canttouchthis",
+    "name": "Can\u0027t Touch This",
+    "description": "Defeat Makarov on Veteran difficulty or higher without getting hit in the alley.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/6ca072dd69b059eeb3655e882bb129d787d5ecbe.jpg"
+  },
+  {
+    "achievementId": "rex_sp_nostoneunturned",
+    "name": "No Stone Unturned",
+    "description": "Confiscate all of the contraband and read all of the notes in \u0027Following Orders\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/fd26ec06f771b3da7cddbfbc814871a44fc1e800.jpg"
+  },
+  {
+    "achievementId": "rex_sp_bullettrain",
+    "name": "Bullet Train",
+    "description": "Kill 50 enemies while standing on train cars in \u0027Hired Gun\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/ee9863045eecb393a12bee5444acd75e68bc450b.jpg"
+  },
+  {
+    "achievementId": "rex_sp_rainingthunder",
+    "name": "Raining Thunder",
+    "description": "Kill 15 enemies with 3 mortar rounds in a row in \u0027Losing Ground\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/6201925b2dc2ee73935dbaddc6c541516f371342.jpg"
+  },
+  {
+    "achievementId": "rex_sp_revenge",
+    "name": "Revenge",
+    "description": "Kill everyone after Shin dies in \u0027Assassins\u0027 on Hardened or harder difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/314085b9a614f0846a022cf4343457d3d164f4b8.jpg"
+  },
+  {
+    "achievementId": "rex_sp_pacifist",
+    "name": "Pacifist",
+    "description": "Complete \u0027Assassins\u0027 by only killing one enemy.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3a28bdc0e6dd0d0546c07948419abc3dc0813031.jpg"
+  },
+  {
+    "achievementId": "rex_sp_timetocrate",
+    "name": "Time to Crate",
+    "description": "Open every Yellow Supply Crate in \u0027Stranded\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/3a2bc21c708bd85ae59359d744f8b303c4d254d1.jpg"
+  },
+  {
+    "achievementId": "rex_sp_scavenger",
+    "name": "Scavenger",
+    "description": "Repair everything in Base Camp.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/b7a4689053df1b51d6f699ab38dfb99605586164.jpg"
+  },
+  {
+    "achievementId": "rex_sp_incoming",
+    "name": "Incoming!",
+    "description": "Destroy every vehicle reinforcement at the SAM Site before they unload in \u0027Stranded\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/8653e11d44e752f353cb57c58f3436352e2086bd.jpg"
+  },
+  {
+    "achievementId": "rex_sp_longshot",
+    "name": "Long Shot",
+    "description": "Snipe all 4 enemies firing the mortars in \u0027Counter Attack\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/1e56b33b18c08065a4148d1e4c2a6f0af1d91737.jpg"
+  },
+  {
+    "achievementId": "rex_sp_neverforgotten",
+    "name": "Never Forgotten",
+    "description": "Recover the Dog Tags in \u0027Escape\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/57b7ef0b05cc85ba9d38cf6e7c3d51d914245822.jpg"
+  },
+  {
+    "achievementId": "rex_sp_trenchbroom",
+    "name": "Trench Broom",
+    "description": "In Entrenched, kill 15 enemies with a shotgun before securing the Target Building.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/c69af487019bae20930a24b6d8512c71fa4984be.jpg"
+  },
+  {
+    "achievementId": "rex_sp_noteworthy",
+    "name": "Noteworthy",
+    "description": "Read 50 different Notes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1938090/6d3ce4155fdfd8dd9704d8fc924f3761a4299e03.jpg"
+  }
+]
