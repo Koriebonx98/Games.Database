@@ -1,0 +1,407 @@
+[
+  {
+    "achievementId": "achiv_field",
+    "name": "Field Training Officer Medal",
+    "description": "Awarded for finishing the tutorial.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/337abf5c0139045595ce99839197c5a0b8cd71e4.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_heart",
+    "name": "Purple Heart",
+    "description": "Awarded for team members that were injured during a duty and survived.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/0a19d00151ca4f95f3efa2f34b21ed5ab44ce0f6.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_valor",
+    "name": "Medal of Valor",
+    "description": "Awarded for finishing 3 duties in a row without failing any major incident.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/365e5643c7dcae3940e6e7bab353154cd13eb9ff.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_meritorius",
+    "name": "Medal of Meritorious Service",
+    "description": "Awarded for completing 30 duties in one city.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/093e0ff8df09c4ad67935e1f2bd2551cb778fcb4.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_community",
+    "name": "Community Policing Medal",
+    "description": "Awarded for 100% efficiency in one duty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/fba765e02a8debb964cc97c2a04767a418ed91ba.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_lifesaving",
+    "name": "Lifesaving Medal",
+    "description": "Awarded for saving life by giving the proper First Aid instructions.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/46dcaba3011e995dd94bc182c838d1f7561873c3.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_driving",
+    "name": "Safe Driving Medal",
+    "description": "Awarded for keeping the roads safe (Resolve 50 driving reports).",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/2eba112cf98f346317779f488c0b0543b8d07e83.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_tactical",
+    "name": "Tactical Squad Service Medal",
+    "description": "Awarded for using 3 units with firearms to deal with a firearms incident.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/2587e6e234ea56043934a483788fd3dcdb9cbb87.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_advanced",
+    "name": "Advanced Certification Medal",
+    "description": "Awarded for having a team member promoted to the 7th level. ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/047cfa1e22fecec129f422feb048e95a0f3cb6ea.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sacrefice",
+    "name": "Sacrifice Medal",
+    "description": "Awarded posthumously for a dead team member that prevented a crime.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/8ce31b16513d4d462fde50623910d82d6bbdd1de.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_honor",
+    "name": "Medal of Honor",
+    "description": "Awarded for finishing the Campaign Mode.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/21f7da61bc340472bc97376c270a05e5a61c3574.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_smile",
+    "name": "Order of the Smile",
+    "description": "Awarded for helping the Easter Egg Caller.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/1ddeb61aa9f55068c02362980b0b06404d1adfdd.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_meds",
+    "name": "Exemplary Medical Service Medal",
+    "description": "Awarded for saving 50 people by driving them to a hospital.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/670b80f07c29d182a2ffb18e73061d59b0e259ea.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_fires",
+    "name": "Exemplary Fire Service Medal",
+    "description": "Awarded for solving 50 fire and rescue incidents (firefighting \u002B technical).",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/361edafa33ab1dd2a94dde9fd8ffff4f93eb2765.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_intern",
+    "name": "International Service Medal",
+    "description": "Awarded for starting the Campaign Mode in two different cities.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/126bc19389a29c5dc3e918aea87504fa0a6e539f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_fast",
+    "name": "Fast Reaction Medal",
+    "description": "Awarded for sending support to units in a fight.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/bf481608bd8faf16a6586ebf1d127af32c475f8b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_heroism",
+    "name": "Police Medal for Heroism",
+    "description": "Awarded when one police officer takes down three bandits in one incident.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/a6ee04e134cf416bd7d1e940c2177827da10b2d0.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_memorial",
+    "name": "Memorial Cross ",
+    "description": "Awarded for causing a whole unit to die in a single incident.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/582e8f13b6640516d6a58437fe2e02b0ef3963e2.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_bravery",
+    "name": "Medal of Bravery",
+    "description": "Awarded for taking down a gun-toting criminal by a policeman without a firearm.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/7ff231281a25751d868cf10242c2d7d75351dc5c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_lead",
+    "name": "Leadership Award",
+    "description": "Awarded for having 5 dispatchers assigned at the same time.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/e1669f78cb87dc47867ef71bbd3c9f7f7f371f75.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_emmerit",
+    "name": "Medal of Merit for Emergency Servises",
+    "description": "Awarded for having 30 active teams",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/3adcf3f493dc15d855221f5a8798ee2d28d0f4f2.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_envmerit",
+    "name": "Medal of Merit for Environment",
+    "description": "Awarded for successfully extinguishing a major fire over 50 squares big.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/ab5d8c950403c3df98809cc2be4b55e56f1846c3.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_virtuti",
+    "name": "Virtuti Militari",
+    "description": "Awarded for defeating 50 criminals armed with firearms.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/98a920b661d23a9a0715076bfade0614da328e8a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_local",
+    "name": "Local Hero",
+    "description": "Awarded for playing on a city proposed by the game. ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/d96f0fd120601be87f418c78540e5366d49631ba.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_form",
+    "name": "Exemplary Calltaker",
+    "description": "Awarded for filling the call summary form 10 times.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/8dbd55d92088b5f7ecb54bdcc0e08c4b0b04f0c9.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_earthquake",
+    "name": "Pacific Ring of Fire completed",
+    "description": "Awarded for completing Pacific Ring of Fire scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/0e9d3c2f8228583b9ab4cc9e925f689d39333eb5.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_blizzard",
+    "name": "Somewhere in the north completed",
+    "description": "Awarded for completing Somewhere in the north scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/5bcc4e388f5bbe80e99e26ced16df6fb424ce836.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_frankenstorm",
+    "name": "Frankenstorm completed",
+    "description": "Awarded for completing Frankenstorm scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/433fafb9fed85734a10b29792606a312a6444be7.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_shootout",
+    "name": "Shootout completed",
+    "description": "Awarded for completing Shootout scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/492f5485f1f10c69367261f23eaf2b8d70bccf13.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_planecrash",
+    "name": "Plane crash completed",
+    "description": "Awarded for completing Plane crash scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/d78355da42807d0b0bd80721e5ae0bb55c068da1.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_summit",
+    "name": "International Summit completed",
+    "description": "Awarded for completing International Summit scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/0787612521df04eaa4d9722ba3f0324e47031308.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_heat",
+    "name": "Heat wave completed",
+    "description": "Awarded for completing Heat wave scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/bda8813896d4e888334975935e88537467d97a89.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_areafire",
+    "name": "Australia on fire completed",
+    "description": "Awarded for completing Australia on fire scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/183bbda644ec93512b135e0f0e213b74d253021b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_riot",
+    "name": "Riot completed",
+    "description": "Awarded for completing Riot scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/45bd4b32cd3212070b305f4dc2468332a6678689.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_tornado",
+    "name": "Tornado hunters completed",
+    "description": "Awarded for completing Tornado hunters scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/04095c757599d2142fdddd67139b5a7d129b179c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_concordia",
+    "name": "Cruise Ship Disaster completed",
+    "description": "Awarded for completing Cruise Ship Disaster scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/7134c3cd26d26bc5ff5a10d505f89c5d728cf836.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_rain",
+    "name": "Heavy rain completed",
+    "description": "Awarded for completing Heavy rain scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/59aae5fdd8917ad8d720c8c8ade442e984418f8a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_tsunami",
+    "name": "Tsunami completed",
+    "description": "Awarded for completing Tsunami scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/dcfb47cbbb33cbd08504f1a18bb954643deb7709.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_water_landing",
+    "name": "Landing on water completed",
+    "description": "Awarded for completing Landing on water scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/4e4cef75aee5a72c69f2a12b1df38adb4d590fb7.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_pandemic",
+    "name": "Pandemic outbreak completed",
+    "description": "Awarded for completing Pandemic outbreak scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/eb8e851afd32825ef5a70a2b8066ae84edf7e609.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_last_duty",
+    "name": "The Last Duty completed",
+    "description": "Awarded for completing 12 days in The Last Duty scenario. ",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/a722617fe475bab6162808ee1800e84841e15b13.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_last_kills",
+    "name": "City protector",
+    "description": "Awarded for stopping 1,000 infected",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/121d331c54b6e4fa31e0a60287ecc8ff31095217.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_last_zone",
+    "name": "Infection Free Zone",
+    "description": "Awarded for defending Infection Free Zone",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/08d8d75dc826dd040b768bb4dd1c78f0162a5a09.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_concert",
+    "name": "Music festival completed",
+    "description": "Awarded for completing Music festival scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/580061eaa04b701a0b2f0abe89584d3a034dc891.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achiv_sc_areafire_basic",
+    "name": "California wildfires completed",
+    "description": "Awarded for completing California wildfires scenario on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/793460/43387bbf7867ea8d320f2a4632a58e28393a4f85.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  }
+]
