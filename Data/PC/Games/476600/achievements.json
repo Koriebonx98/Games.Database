@@ -1,0 +1,212 @@
+[
+  {
+    "achievementId": "MEDKIT_TOSS",
+    "name": "Friend in Need",
+    "description": "Request Zussman to toss you First Aid Kits 30 times.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/8c0b886c75e4c8aa9c7140f7138b1139625a14d4.jpg"
+  },
+  {
+    "achievementId": "MOVEMENT",
+    "name": "I See Movement",
+    "description": "Request Pierson to spot enemies 25 times.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/c83c48ee231f23865e1564bd9dd609d159e2dc78.jpg"
+  },
+  {
+    "achievementId": "AMMO_TOSS",
+    "name": "Praise and Pass",
+    "description": "Request Turner to toss you ammo 20 times.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/b77eee595f7c4d33efbbd156cd05b91f2137d504.jpg"
+  },
+  {
+    "achievementId": "GRENADE_TOSS",
+    "name": "School of Hard Knocks",
+    "description": "Request Stiles to toss you grenades 15 times",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/bd1fa843cba1aeaea05401a2012de9f626cdea56.jpg"
+  },
+  {
+    "achievementId": "SMOKE_TOSS",
+    "name": "Who needs a pendant?",
+    "description": "Request Aiello to toss you signal smoke and call in mortar strikes 10 times",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/fe251e95bb30bf3e566dba7a9a2764588aca5303.jpg"
+  },
+  {
+    "achievementId": "PROTECTOR",
+    "name": "Potato Masher",
+    "description": "Save 5 allies by throwing away a live enemy grenade.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/1f41f3bdd8749e0f4893ba61eed72f52d5cacb6f.jpg"
+  },
+  {
+    "achievementId": "CHAIN_SMOKE",
+    "name": "Chain Smoker",
+    "description": "Disable 50 enemies using smoke grenades.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/f1bd0dc5211c6469c2eb8914a76376b7c9587da2.jpg"
+  },
+  {
+    "achievementId": "DRAG",
+    "name": "I\u0027ve got you!",
+    "description": "Drag 10 allies to safety.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/f46558af9e3f8d4c34e6d910ddcd06899d7668dd.jpg"
+  },
+  {
+    "achievementId": "SURRENDER",
+    "name": "Quarter Given",
+    "description": "Get 6 groups of enemies to surrender.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/4d0bb5694f2137cfa4bd6b45c50dfde39974e797.jpg"
+  },
+  {
+    "achievementId": "RESCUER",
+    "name": "Rescuer",
+    "description": "Save 8 allies locked in struggle.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/bf5061bb9b4d88a78819244cc9cb4fee608d8e4c.jpg"
+  },
+  {
+    "achievementId": "MEMENTOS",
+    "name": "Pieces of History",
+    "description": "Collect all 33 mementos.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/1eeeda536f7fcca06176e03a8c8d0d673f93db81.jpg"
+  },
+  {
+    "achievementId": "FOCUS",
+    "name": "Slow and Steady",
+    "description": "Spend 3 minutes using Focus in the campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/9a09587009ade2752f099e19c947c7ba6b3edbf4.jpg"
+  },
+  {
+    "achievementId": "VETERAN",
+    "name": "Distinguished Service",
+    "description": "Complete the game on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/53e20712d27d0fa30f6389683703fec90785b9f2.jpg"
+  },
+  {
+    "achievementId": "LEVEL_1",
+    "name": "Long Way from Texas",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/5f5204549ec2b2350fe2abb39f7b31106f0eee9d.jpg"
+  },
+  {
+    "achievementId": "LEVEL_1A",
+    "name": "One of the Lucky Few",
+    "description": "Breach the seawall in under two minutes without taking MG fire.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/0ceaafe4e56dc6a5be562d6695fd556c896f1a6e.jpg"
+  },
+  {
+    "achievementId": "LEVEL_2",
+    "name": "The Paddle",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/6d40e8236f865b88e62f5b8f81683733b190de10.jpg"
+  },
+  {
+    "achievementId": "LEVEL_2A",
+    "name": "Ack Ack",
+    "description": "Protect your tanks by shooting down all planes in Operation Cobra.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/f0d225a5898fbdbf0320519a2e9269232ee0b2a1.jpg"
+  },
+  {
+    "achievementId": "LEVEL_3",
+    "name": "No Sanctuary",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/444ca3ad0ffcd78d48869b996ac0c3f28e8a3892.jpg"
+  },
+  {
+    "achievementId": "LEVEL_3A",
+    "name": "Marksman",
+    "description": "Cover Zussman from the church without missing a shot in Stronghold.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/e415053365c5cd2a794422e6e6e82b7447695978.jpg"
+  },
+  {
+    "achievementId": "LEVEL_4",
+    "name": "Last Stop",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/9de932c337c236172603c5380673c6c02be47e56.jpg"
+  },
+  {
+    "achievementId": "LEVEL_4A",
+    "name": "Sunday Driver",
+    "description": "Complete the driving portion of S.O.E. without hitting any obstacles.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/3aab6e911ce76a3ae861515b15eab3880fbed914.jpg"
+  },
+  {
+    "achievementId": "LEVEL_5",
+    "name": "Champagne and Caviar",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/81828d6e7db5cd1f3e05061f8cb2c2ff212bf021.jpg"
+  },
+  {
+    "achievementId": "LEVEL_5A",
+    "name": "Silent Night",
+    "description": "Sneak through the courtyard undetected in Liberation.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/14db187aa9805219b5e7665953e2ff5370eb4bf1.jpg"
+  },
+  {
+    "achievementId": "LEVEL_6",
+    "name": "Human Cost",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/a3a798f1259d54c816478e6636dfb812faa38cd3.jpg"
+  },
+  {
+    "achievementId": "LEVEL_6A",
+    "name": "Gasoline Cowboy",
+    "description": "Rescue your allies with the Sherman while keeping your armor above 80%.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/062937d06c763afe5c917ce8c6ff2a3d8c1a10c7.jpg"
+  },
+  {
+    "achievementId": "LEVEL_7",
+    "name": "Death Factory",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/d3fd3f4a6d1160e7fca344c7153a3c1c3790e20d.jpg"
+  },
+  {
+    "achievementId": "LEVEL_7A",
+    "name": "Fog of War",
+    "description": "Sneak through the Dragon\u0027s Teeth undetected in Death Factory.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/b11c309f8f71d56743791e9066bf507bce47089d.jpg"
+  },
+  {
+    "achievementId": "LEVEL_8",
+    "name": "Our Men",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/97caaed86660711ef4d92f431057ed5f0ed37ab2.jpg"
+  },
+  {
+    "achievementId": "LEVEL_8A",
+    "name": "Suppressive Fire!",
+    "description": "Successfully escort the pole charge engineer to the pillbox in Hill 493.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/fe4b494bd12470168e58611cc5848fad5af4c556.jpg"
+  },
+  {
+    "achievementId": "LEVEL_9",
+    "name": "Worst Christmas Ever",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/d24857c1f2837e608c8dc19bdd780cf11dceb234.jpg"
+  },
+  {
+    "achievementId": "LEVEL_9A",
+    "name": "Flyboy",
+    "description": "Protect the bombers by personally shooting down 12 enemy planes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/ce15e88ab93d982b480395308ff8d3a51f4bfd09.jpg"
+  },
+  {
+    "achievementId": "LEVEL_10",
+    "name": "No Sacrifice Too Great",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/d4cd1139dbfda102e4b2865ca8fdd2d2f46b1e3a.jpg"
+  },
+  {
+    "achievementId": "LEVEL_10A",
+    "name": "Infiltrated",
+    "description": "Reach the sniper perch without being detected in Ambush.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/cd0fd8249e28ab27c9ad41bda381164ebb24bdbe.jpg"
+  },
+  {
+    "achievementId": "LEVEL_11",
+    "name": "To the End",
+    "description": "Complete the campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/5f51760b958da5c541c968359c4904ae65b577eb.jpg"
+  },
+  {
+    "achievementId": "LEVEL_11A",
+    "name": "Defender",
+    "description": "Protect the convoy by shooting down all the planes in The Rhine.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/476600/ac5a08806508f32eaa1e8ee3b630e28c34fe8a8e.jpg"
+  }
+]
