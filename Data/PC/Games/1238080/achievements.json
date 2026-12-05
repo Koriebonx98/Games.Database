@@ -1,0 +1,338 @@
+[
+  {
+    "achievementId": "Achievement_GOSCC_1",
+    "name": "Lookin\u0027 Good",
+    "description": "Repair your first wrecked car",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/b296effc7c71747be6fdf647e2bf8383c2d389bf.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_2",
+    "name": "Watt?",
+    "description": "Set a Time Road Rule on Watt St",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/c7b1213960c872603bc7c0617f4b6592bbf370f4.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_3",
+    "name": "It\u0027s Showtime",
+    "description": "Set a Showtime Road Rule on East Crawford Drive",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/cff0c9a54f00848175f7c46a08b5896cdfc18b77.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_4",
+    "name": "Great Start",
+    "description": "Win a Race",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/527ee3a6313bb464fe06715f89ab28d54daa995e.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_5",
+    "name": "Misdemeanor",
+    "description": "Collect 5 Billboards",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/012dd56905f03718d6e22bc5d6069766cee7c472.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_6",
+    "name": "Off the Beaten Path",
+    "description": "Collect 25 Smashes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/fb83e3f87f2c38a1be4f3610ba0ebb45b399cfd6.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_7",
+    "name": "Bottom of the Class",
+    "description": "Get your D class license",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/330f4e632013d9fdbe51c8bc341a334af094fac4.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_8",
+    "name": "Perfect Rage",
+    "description": "Get 10 Takedowns in Road Rage without Wrecking",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/105ab3ea4e7f591b26cb36252f86724651150374.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_9",
+    "name": "Rising From the Ashes",
+    "description": "Repair your car at critical damage in a Road Rage event",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/41b5cacd9252ce093aeba41562cf7cc0e84bae60.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_10",
+    "name": "Spinnin\u0027 Around",
+    "description": "Perform a 360 Flatspin in any car",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/3700a6cddd7de5b1f808f3eec3e9e481b16ded90.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_11",
+    "name": "Underachiever",
+    "description": "Get your C Class License",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/90e655828a5328b501d7cbf0b303de96205c964a.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_12",
+    "name": "Learning to Fly",
+    "description": "Successfully land 5 Superjumps",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/639eda31d9067a01b36926b950b990032f243ebe.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_13",
+    "name": "Duckin\u0027 and Weavin\u0027",
+    "description": "Win a Marked Man without being taken down",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/d0fb7cfb1d190458835564d29eddaa8dfc337e25.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_14",
+    "name": "The Show Must Go On",
+    "description": "Get a x10 multiplier in Showtime",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/e69ed3c185b5f788e8d2ae9ef210c7d44a5da03e.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_15",
+    "name": "Rampage!",
+    "description": "Get a Takedown Rampage",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/2a7bba776a7af562ccfa4c69da0ed878ce18878f.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_16",
+    "name": "Must Try Harder",
+    "description": "Get your B Class License",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/ae2c5776176d714e0b3b0d1980d4e50d712a05d3.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_17",
+    "name": "Parallel Park",
+    "description": "Power Park with a 100% rating",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/8bb49ae0b2987fdd07c2a49c4dafff52de2a7775.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_18",
+    "name": "Daredevil",
+    "description": "Land a 2 barrel roll jump",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/e0cb540eedaa180fde1083db3fe4a3402e9f20cb.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_19",
+    "name": "Boosting Around the World",
+    "description": "Get a x20 Boost Chain",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/44112e656f4a66014e3b7a27fb93b71242fd27e0.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_20",
+    "name": "Flying Colours",
+    "description": "Get your A Class License",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/032e35c079e41c73b474a1af56a6644bf07e7c3f.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_21",
+    "name": "Millionaires\u0027 Club",
+    "description": "Score over 1,000,000 in Stunt Run",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/94daff6f4f774c2d6e752ee1991a66c6faab56a7.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_22",
+    "name": "Supercharged",
+    "description": "Win 25 Burning Routes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/67e68cec2c8ad78e04eb297739ad80935c616f53.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_23",
+    "name": "Car in a China Shop",
+    "description": "Get 500 Takedowns (either online or offline)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/7505df1a4b5ae694367316780247a8c8035eb122.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_24",
+    "name": "Paradise Won",
+    "description": "Win your Burnout Driving License",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/d340d6c227640c1281277d5a8b4ba0ab32ac71a1.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_25",
+    "name": "All Pimped Out",
+    "description": "Win all Burning Routes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/f2015e6c6a4dcab4bf43bd903965140af6e0c219.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_26",
+    "name": "Explorer",
+    "description": "Find all Events",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/228ece113c7a5e32cb9ac999811d441a7f05de25.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_27",
+    "name": "Paid and Displayed",
+    "description": "Find all Carparks",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/575e6598dbca7a71cf0c47827c8158eccc15ebbe.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_28",
+    "name": "Bustin\u0027 Out",
+    "description": "Collect all Billboards",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/40ad06c268235a683961f3e2781cdf37668e7a68.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_29",
+    "name": "Totally Smashed",
+    "description": "Collect all Smashes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/81d21603fcba2ac73ef1c0f57cf8bfda70cc9605.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_30",
+    "name": "Flying High",
+    "description": "Successfully land all Superjumps",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/8a14a5797e7bd4d46316c8f3a60c01e6af591bd0.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_31",
+    "name": "Speed King",
+    "description": "Set a Time Road Rule on every road",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/c49da82745500951c66688ebcff3066762135a9b.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_32",
+    "name": "Crashin\u0027 All Over The World",
+    "description": "Set a Showtime Road Rule on every road",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/a88f998a31597b4c1f4f07cdedb8402cee31afec.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_33",
+    "name": "Shopaholic",
+    "description": "Find all Drive Thrus and Car Parks",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/fc8ccef4066c00a05e3d10983133adc7c15fd683.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_34",
+    "name": "Elite",
+    "description": "Win your Burnout Elite License",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/47b960ede717c317ab2086de7aa9bd362c8e088f.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_35",
+    "name": "Criterion Elite",
+    "description": "Get your Elite License, win every event, find all discoverables and beat every Road Rule",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/0ad108fd1c2138536c7f400da9e88666923ea129.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_36",
+    "name": "Online Racer",
+    "description": "Complete an online race",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/46c08ca8c307b85d76160015630c4703d96ee346.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_37",
+    "name": "First Win",
+    "description": "Win your first 8 player online race",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/fc32a17dad8ceeda0543ff295c2ecf3b8fdfd80a.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_38",
+    "name": "Online Champion",
+    "description": "Win 10 online Races",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/5b1625154cfeec485595e708e4ac6c171bc77fcf.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_39",
+    "name": "Online and Kicking",
+    "description": "Complete 20 online Events",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/c5cb1d146b318844e4d4bcfeb3f361e3768aa0a1.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_40",
+    "name": "Firestarter",
+    "description": "Make 50 online Rivals",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/b30ac6559d92605b47c8d7e0ce1b653cdf7ab115.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_41",
+    "name": "Just for Pics",
+    "description": "Make your first online Rival",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/09bea93a5bfad4f545cf6ad0025e99c4f5b740fe.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_42",
+    "name": "Join the Party",
+    "description": "Complete 1 online Challenge (Timed \u0026 Bike challenges do not count)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/f9c0e2c096a423d3210ac2deb24777cf3bfd2536.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_43",
+    "name": "Party Crasher",
+    "description": "Complete 25 online Challenges (Timed \u0026 Bike challenges do not count)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/121b401ff015d009d076a03815ad9ed92229148c.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_44",
+    "name": "Party Animal",
+    "description": "Complete 250 online Challenges (Timed \u0026 Bike challenges do not count)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/70a5afd5dd3b7fa9149ac1c238f26e3c4186396c.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_45",
+    "name": "Block Party",
+    "description": "Complete 2 whole sections of online Challenges (Timed \u0026 Bike challenges are not required to be finished)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/27f5e8de521ff0e470e6ad39a1a6a3df22cd847a.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_46",
+    "name": "Burnout Skills",
+    "description": "In an 8 player online Freeburn lead 6 of the Today\u0027s Best Scores (6/11 for Cars) (6/6 for Bikes)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/9c76675637ff18e9473069480a5561edfc83633a.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_47",
+    "name": "Perfect Party Game",
+    "description": "Complete a Party game where every player scores in every round",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/5be12304f4a87e6bdbbb0b5a2799d3a66d2171a7.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_48",
+    "name": "Massive Party Game",
+    "description": "Complete a party game of 8 rounds with 8 players",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/5be12304f4a87e6bdbbb0b5a2799d3a66d2171a7.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_49",
+    "name": "The Right Side of the Law",
+    "description": "Awarded for being on the winning Cops team in a Cops and Robbers game",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/2c4b186c0b904ca643e29d005da5fbef0aeb9aa5.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_50",
+    "name": "The Gang Is Back In Town",
+    "description": "Awarded for being on the winning Robbers team in a Cops and Robbers game",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/bbcc84ce9f0fc7d1a506489345757be790d39f88.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_51",
+    "name": "Golden",
+    "description": "Awarded for delivering the Gold to your team base in a Cops and Robbers game",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/bbcc84ce9f0fc7d1a506489345757be790d39f88.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_52",
+    "name": "Smash n\u0027 Grab",
+    "description": "Collect 20 Island Smashes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/e147d5e519ccdf325de9e82a0e4df0b65204ad84.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_53",
+    "name": "Surf Boards",
+    "description": "Collect 15 Island Billboards",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/bdd598015a62f1326681029e0e70327353152914.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_54",
+    "name": "Island Explorer",
+    "description": "Find all 15 Island events",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/e147d5e519ccdf325de9e82a0e4df0b65204ad84.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_55",
+    "name": "Crash TV Air Time",
+    "description": "Land the Mega Jump from the Crash TV Ski Jump with at least 4.5 seconds of Air Time",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/bdd598015a62f1326681029e0e70327353152914.jpg"
+  },
+  {
+    "achievementId": "Achievement_GOSCC_56",
+    "name": "People Person",
+    "description": "Awarded when you complete all 10 Island Freeburn Challenges (2 - 8 players)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1238080/bdd598015a62f1326681029e0e70327353152914.jpg"
+  }
+]
