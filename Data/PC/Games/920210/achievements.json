@@ -1,0 +1,272 @@
+[
+  {
+    "achievementId": "COMPLETE_EPISODE_1",
+    "name": "The Phantom Menace",
+    "description": "Complete \u0027\u0027Episode I - The Phantom Menace\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/17ff2becde43de84781f84adc377117517695f7c.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_2",
+    "name": "Attack of the Clones",
+    "description": "Complete \u0027\u0027Episode II - Attack of the Clones\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/2b78824fdf35d0ecc20a4ad8e11ce59c25347d4e.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_3",
+    "name": "Revenge of the Sith",
+    "description": "Complete \u0027\u0027Episode III - Revenge of the Sith\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/ac79e1ecd25fcd6e67bd8f89a2e004be6410f41e.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_4",
+    "name": "A New Hope",
+    "description": "Complete \u0027\u0027Episode IV - A New Hope\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/e13f500dfddd22000acca68133ba5b103570fe61.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_5",
+    "name": "The Empire Strikes Back",
+    "description": "Complete \u0027\u0027Episode V - The Empire Strikes Back\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/e13dd01fd4cd0836b6c10236c5f047f04d85ae1a.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_6",
+    "name": "Return of the Jedi",
+    "description": "Complete \u0027\u0027Episode VI - Return of the Jedi\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/5c2a89dfb1a21e2f6cd8d5bd1944747dd049abfc.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_7",
+    "name": "The Force Awakens",
+    "description": "Complete \u0027\u0027Episode VII - The Force Awakens\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/500af0201ca26003e6a9bd84fe3c34a287efda22.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_8",
+    "name": "The Last Jedi",
+    "description": "Complete \u0027\u0027Episode VIII - The Last Jedi\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/8d75948f10e3f39aa2c346e16d729382348e1d8b.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_EPISODE_9",
+    "name": "The Rise of Skywalker",
+    "description": "Complete \u0027\u0027Episode IX - The Rise of Skywalker\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/54bc1b84d3b37c534067896dcbc8d11fdb9af4be.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_SKYWALKER_SAGA",
+    "name": "\u0027\u0027It\u0027s true... all of it\u0027\u0027",
+    "description": "Complete The Skywalker Saga",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/037eecca3bd8203e9abcef842f3a45cf93a94613.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_GEONOSIS_TATOOINE",
+    "name": "The Arkanis Sector",
+    "description": "Complete all events on Geonosis and Tatooine",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/f2db160309c627aa0a643195b93924b1e2322846.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_BESPIN_CRAIT_HOTH",
+    "name": "Greater Javin",
+    "description": "Complete all events on Bespin, Crait and Hoth",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/8f04fe1b31f4b7f25f8aba23b2bdc957d91a0fc1.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_CANTONICA_YAVIN_AJAN",
+    "name": "New Territories",
+    "description": "Complete all events on Cantonica, Yavin 4 and Ajan Kloss",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/f79f7b3b33ebcbfec5253e8b69b5e9bbef4cb844.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_KAMINO",
+    "name": "Rishi Maze",
+    "description": "Complete all events on Kamino",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/23d46d0edd7cd7661cf78796e99634f850668aed.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_CORUSCANT_JAKKU_TAKODANA",
+    "name": "The Interior",
+    "description": "Complete all events on Coruscant, Jakku and Takodana",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/648fc830ca2a8fe11b888ab9bc8b2b84db820191.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_KASHYYYK_KIJIMI",
+    "name": "The Slice",
+    "description": "Complete all events on Kashyyyk and Kijimi",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/6da1fca93023e89af1383b20a936eac2357ba936.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_DQAR_NABOO_PASAANA",
+    "name": "Trailing Sectors",
+    "description": "Complete all events on D\u0027Qar, Naboo and Pasaana",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/a9955ac7c5c5c9ccdd7ee3f3649a43bcaaa2e30a.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_AHCHTO_ENDOR_KEF_EXEGOL",
+    "name": "Unknown Regions",
+    "description": "Complete all events on Ahch-To, Endor, Kef Bir and Exegol",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/e79f6713d0c7c66ebfd03e9a52457cf611eb1a6c.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_DAGOBAH_MUSTAFAR_UTAPAU",
+    "name": "Western Reaches",
+    "description": "Complete all events on Dagobah, Mustafar, Utapau",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/2fbe7f98dde4d1d2c233a1e73384314e1a8d2915.jpg"
+  },
+  {
+    "achievementId": "TRUE_JEDI_ONE_LEVEL",
+    "name": "\u0027\u0027You think you\u0027re some kind of Jedi?\u0027\u0027",
+    "description": "Achieve True Jedi in a single level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/a4a4aaa296b313b4dacd4d144f3616a62d6df871.jpg"
+  },
+  {
+    "achievementId": "TRUE_JEDI_ALL_LEVELS",
+    "name": "\u0027\u0027Now I am the Master\u0027\u0027",
+    "description": "Achieve True Jedi in every level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/c384a1ab5e706059db4b3175fe4375dcdee137f8.jpg"
+  },
+  {
+    "achievementId": "LEVEL_CHALLENGES_ONE_LEVEL",
+    "name": "\u0027\u0027Impressive, most impressive\u0027\u0027",
+    "description": "Complete all \u0027Level Challenges\u0027 in a single level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/2130214a3dd3aa49e13cf4b60e169504ad2f1e1a.jpg"
+  },
+  {
+    "achievementId": "LEVEL_CHALLENGES_ALL_LEVELS",
+    "name": "\u0027\u0027No more training, do you require\u0027\u0027",
+    "description": "Complete all \u0027Level Challenges\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/60bb66eb0bbe2aceb39ddabbd718f30db6064220.jpg"
+  },
+  {
+    "achievementId": "MINIKITS_ONE_LEVEL",
+    "name": "\u0027\u0027A fine addition to my collection\u0027\u0027",
+    "description": "Collect all Minikits in a single level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/d411fcffeaa56d65b15c57532c2cd633b23193ee.jpg"
+  },
+  {
+    "achievementId": "MINIKITS_ALL_LEVELS",
+    "name": "\u0027\u0027You needn\u0027t worry about your reward\u0027\u0027",
+    "description": "Collect all Minikits",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/94de248d1098bb438f1d3a572b9fe890d60c5786.jpg"
+  },
+  {
+    "achievementId": "FULLY_UPGRADE_ONE_CHAR_CLASS",
+    "name": "\u0027\u0027Raw, untamed power\u0027\u0027",
+    "description": "Fully upgrade a character class",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/24ef2ec2908fb0b9983eeb570d375f93a9bc0ade.jpg"
+  },
+  {
+    "achievementId": "FULLY_UPGRADE_ALL_CHAR_CLASSES",
+    "name": "\u0027\u0027Power! Unlimited power!\u0027\u0027",
+    "description": "Fully upgrade all of the character classes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/dcf2108cf5c106265d8dea56863674b08b2ab79f.jpg"
+  },
+  {
+    "achievementId": "COLLECT_EVERY_DATACARD",
+    "name": "\u0027\u0027What have you done with those plans?\u0027\u0027",
+    "description": "Collect every datacard",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/d98885e6ddf8856378053c200921ef059e6a85fb.jpg"
+  },
+  {
+    "achievementId": "COLLECT_ALL_KYBERBRICKS",
+    "name": "\u0027\u0027You may fire when ready\u0027\u0027",
+    "description": "Collect 1000 Kyber Bricks",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/5350e06b004bfb47f87ec857800d4b200787058f.jpg"
+  },
+  {
+    "achievementId": "COLLECT_ALL_CHARACTERS",
+    "name": "\u0027\u0027Hello there!\u0027\u0027",
+    "description": "Collect all characters",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/f9ddd16162a4faa128bc2ea4ff64979545f638e8.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ALL_GALAXY_EVENTS",
+    "name": "\u0027\u0027See you around, kid\u0027\u0027",
+    "description": "Complete all of the events in the Galaxy",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/0fd6c6b90c745d30ae6d193a801a54c43acfb330.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ALL_HUB_RACES",
+    "name": "\u0027\u0027The fastest hunk of junk in the galaxy\u0027\u0027",
+    "description": "Complete all races in the Galaxy",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/7b32fa5bcbe9d3084aac0237e9199fbd4795bcdb.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ALL_GALAXY_CHALLENGES",
+    "name": "\u0027\u0027Do or do not. There is no try\u0027\u0027",
+    "description": "Complete all Galaxy Challenges",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/20117829b0e3857deec7ed9e11bcab75ace7446e.jpg"
+  },
+  {
+    "achievementId": "JEDI_MIND_TRICKS_CANTINA",
+    "name": "\u0027\u0027Jedi Business\u0027\u0027",
+    "description": "Use Jedi Mind Tricks to make 5 people fight simultaneously in the Cantina",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/76f62cdba22c05c7f6690153a9c5b13256192356.jpg"
+  },
+  {
+    "achievementId": "RIDE_ALL_CREATURES",
+    "name": "\u0027\u0027I\u0027ve never seen a real one!\u0027\u0027",
+    "description": "Ride all creatures throughout the Galaxy",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/250f0d0b518766f8b70f28f58a0bdd446bb8db4f.jpg"
+  },
+  {
+    "achievementId": "EARN_17K_STUDS",
+    "name": "\u0027\u0027You guys got yourself a ship!\u0027\u0027",
+    "description": "Earn 17,000 studs",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/1c35c7f42cf9d72d54695b7a538c1e9c48aea949.jpg"
+  },
+  {
+    "achievementId": "EARN_10B_STUDS",
+    "name": "\u0027\u0027Only one business in the Galaxy...\u0027\u0027",
+    "description": "Earn 10,000,000,000 studs",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/ce1b9f833e8a13cb4eb171d2607ce96d3e0f48fd.jpg"
+  },
+  {
+    "achievementId": "DESTROY_100_TIE_FIGHTERS",
+    "name": "\u0027\u0027Get the crews to their fighters\u0027\u0027",
+    "description": "Destroy 100 TIE fighters",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/66e3340f5b7318990f8ae9af786f59555e034746.jpg"
+  },
+  {
+    "achievementId": "DEFEAT_3_ENEMIES_WITH_ONE_FORCE",
+    "name": "\u0027\u0027Aggressive Negotiations\u0027\u0027",
+    "description": "Defeat 3 enemies at the same time with an explosion",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/7c68664e2f99e5ddb17d521cf38a37d557647a8d.jpg"
+  },
+  {
+    "achievementId": "SHOOT_50_ENEMIES_HATS",
+    "name": "\u0027\u0027And who gave you permission...?\u0027\u0027",
+    "description": "Shoot helmets off 50 enemies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/362e676fa59b764715933685f7ce6885cbd1eb96.jpg"
+  },
+  {
+    "achievementId": "CREATE_25_REBEL_DISGUISES",
+    "name": "\u0027\u0027A little short for a Stormtrooper...\u0027\u0027",
+    "description": "Create 25 disguises as a Hero character",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/c7812b69b5a7db69f2ab5bd75214027d4b3b8ea6.jpg"
+  },
+  {
+    "achievementId": "COMBAT_MULTIPLIER_OF_30",
+    "name": "\u0027\u0027I don\u0027t like you either!\u0027\u0027",
+    "description": "Achieve a combat multiplier score of 30",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/34cf4f6b7296d88f4265c09420105524a58d0b92.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_FAULTYDROID_ON_TATOOINE",
+    "name": "\u0027\u0027Hey, what are you trying to push on us?\u0027\u0027",
+    "description": "Complete all the Jawa\u0027s \u0027\u0027Faulty Droid\u0027\u0027 missions on Tatooine",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/ef61897c3d3d6e7a6e1802bcd80673a2d5e90967.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ALL_GNK",
+    "name": "\u0027\u0027GONK!\u0027\u0027",
+    "description": "Complete all the GNK droid escort missions",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/1948fb17ebe3c075b722cedfe9cfb0d330063da2.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_FLIGHT_LEVEL_WITHOUT_DYING",
+    "name": "\u0027\u0027I can fly anything\u0027\u0027",
+    "description": "Complete a flight level without dying",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/920210/20ea9a36eba20059a7eba84ec8c9a5e6c6bc4cc6.jpg"
+  }
+]
