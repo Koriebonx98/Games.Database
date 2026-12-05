@@ -1,0 +1,278 @@
+[
+  {
+    "achievementId": "CompleteGameHero",
+    "name": "Human",
+    "description": "Completed the game on Human difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/4130e0044e5ff6d86a300677733b205b8671f003.jpg"
+  },
+  {
+    "achievementId": "CompleteGameSuperHero",
+    "name": "Hero",
+    "description": "Completed the game on Hero difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/ebbf5bc7b0c2ac5e2352b6e07d1658ca12e6d524.jpg"
+  },
+  {
+    "achievementId": "CompleteGameLegend",
+    "name": "Super Hero",
+    "description": "Completed the game on Super Hero difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/0a6a46b85d2e9397492578cc5f9925aa64f54ebc.jpg"
+  },
+  {
+    "achievementId": "UnlockAllComics",
+    "name": "Bookworm",
+    "description": "Collected all Spider-Man comic books",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/1772891447374a4ec36717077a58aa3ec12e48d3.jpg"
+  },
+  {
+    "achievementId": "CollectAllBlackCatPage",
+    "name": "Lover",
+    "description": "Retrieved all parts of Black Cat\u0027s journal",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/e8dbb1c7cde7b7e4180f6260c596c6c0e8992211.jpg"
+  },
+  {
+    "achievementId": "CollectAllMenkenAudioLogs",
+    "name": "Special Agent",
+    "description": "Retrieved all parts of Menken\u0027s journal",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/47be7c5761255047a11dc7df29d935016b62b137.jpg"
+  },
+  {
+    "achievementId": "CollectAllDetectiveAudioLogs",
+    "name": "Investigator",
+    "description": "Retrieved all parts of Detective\u0027s journal",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/f5fbecff8b39d921f3a068de96adefbb4588f708.jpg"
+  },
+  {
+    "achievementId": "AcheiveCombo42",
+    "name": "I\u0027m on a Roll!",
+    "description": "Achieved a combo streak of 42",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/b08cdef91bc864cfc59e31cab021851f4a5eeb09.jpg"
+  },
+  {
+    "achievementId": "Perform15SignatureMoves",
+    "name": "Stay Down!",
+    "description": "Performed 15 signature moves",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/97836363be39b102ac6a22002358d1f4178fbc4b.jpg"
+  },
+  {
+    "achievementId": "Destroy20ShieldOrArmors",
+    "name": "Breaker",
+    "description": "Destroyed 20 body armors",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/d1c574f815f7790534e16b7b1a1231c4558234ff.jpg"
+  },
+  {
+    "achievementId": "UnlockAllCharsBios",
+    "name": "Know Your Enemies",
+    "description": "Unlocked all character bios",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/ab99e196b556f0a21749ed6ead12be4c72f988ae.jpg"
+  },
+  {
+    "achievementId": "CompleteAllPhotosChallenges",
+    "name": "Reporter",
+    "description": "Completed all photo challenges",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/b0405c17f11d0674a6a945897ed822f979bc5734.jpg"
+  },
+  {
+    "achievementId": "Defeat25EnemiesStealthTakedown",
+    "name": "All Tied Up",
+    "description": "Defeated 25 enemies by performing stealth takedowns",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/be36ac3928da7d6fe361a604b929129a3fb609c3.jpg"
+  },
+  {
+    "achievementId": "PhotoAllCletusSymbols",
+    "name": "Hunter of Killers",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/afee6e246e0faa12c6499b7de2c436349bf63112.jpg"
+  },
+  {
+    "achievementId": "Disarm50Enemies",
+    "name": "Drop It!",
+    "description": "Disarmed 50 enemies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/6f8c2f0d988abc911cf576b5a5d99ed61c398038.jpg"
+  },
+  {
+    "achievementId": "DefeatShocker",
+    "name": "Shocking!",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/2913e39004981872b727f1905a6aba296ed6c6aa.jpg"
+  },
+  {
+    "achievementId": "DefeatKraven",
+    "name": "The Hunter, Hunted",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/c9d20706692927017b8ea08f0efe02d0157a4868.jpg"
+  },
+  {
+    "achievementId": "DefeatBlackCat",
+    "name": "Lovers\u0027 Quarrel",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/a13415ed0a45dd52349761f219d544c01eb4b426.jpg"
+  },
+  {
+    "achievementId": "DefeatCletus",
+    "name": "Is It Over?",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/68d351bd1ce395d1243fb741639ca99260c53a09.jpg"
+  },
+  {
+    "achievementId": "DefeatKingPin",
+    "name": "You Are Under Arrest",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/eacb0ae70d241f870fad6d16872cf149fea27e57.jpg"
+  },
+  {
+    "achievementId": "DefeatGoblin",
+    "name": "The Green Goblin",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/1b80be0b79745f088e0b99ecab90b710dc1aafe2.jpg"
+  },
+  {
+    "achievementId": "DefeatElectro",
+    "name": "Switch Off",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/28b02f86c12f4a57f1301d237d733c33db7a2360.jpg"
+  },
+  {
+    "achievementId": "DefeatCarnage",
+    "name": "Now It Is Over",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/8e468318fdb6367fecf54ae5b3a4a7058c5eccd2.jpg"
+  },
+  {
+    "achievementId": "UnlockAllSuits",
+    "name": "Fashionista",
+    "description": "Unlocked all suits",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/49c946b319027ab83a081ba3043ac6d79e9a575e.jpg"
+  },
+  {
+    "achievementId": "CompleteAllHideouts",
+    "name": "Infiltration",
+    "description": "Completed all hideouts",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/39ca6bd1a27b67dcb8c1e722f8e464a49241c942.jpg"
+  },
+  {
+    "achievementId": "CollectAllBrawlerRooms",
+    "name": "Luchador!",
+    "description": "Completed all combat challenges",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/b6138350b1e9e4701cb984929ef457a2afec71fd.jpg"
+  },
+  {
+    "achievementId": "Achieve30Multidoge",
+    "name": "Can\u0027t Hit Me",
+    "description": "Achieved 30 multidodges",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/8263f1d8fff93dd80329ba8927a23abe3154124f.jpg"
+  },
+  {
+    "achievementId": "Achieve100CriticalHits",
+    "name": "Timing Is Everything",
+    "description": "Achieved 100 critical hits",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/68c6a99b45bb460f08841ed1efee1e8463d08199.jpg"
+  },
+  {
+    "achievementId": "Defeat100Enemies",
+    "name": "Lightweight Champion",
+    "description": "Defeated 100 enemies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/684ab179391cc0984dff1156f51cb72333f79c4c.jpg"
+  },
+  {
+    "achievementId": "Defeat300Enemies",
+    "name": "Middleweight Champion",
+    "description": "Defeated 300 enemies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/bd936087c728b174dba61154308b248bea07847f.jpg"
+  },
+  {
+    "achievementId": "Defeat500Enemies",
+    "name": "Heavyweight Champion",
+    "description": "Defeated 500 enemies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/1dcf56703d0f3b2d0a90923bd9ef76bcb4b66846.jpg"
+  },
+  {
+    "achievementId": "Save50Civilians",
+    "name": "Hero of the People",
+    "description": "Saved 50 civilians",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/53c6f2ca32cc7572fc97acd1c06e92f395c0f2a9.jpg"
+  },
+  {
+    "achievementId": "ReachMaxLevelOnAllSuits",
+    "name": "Ultimate Spider-Man",
+    "description": "Reached maximum levels for all suits",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/c47df6762d0de94dec4a8b11e8e19c84e8822ba1.jpg"
+  },
+  {
+    "achievementId": "UnlockAllConceptArts",
+    "name": "State of the Art",
+    "description": "Unlocked all concept art",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/12e2a9d6e913a8bba06d1ea80f415fa48868e2a5.jpg"
+  },
+  {
+    "achievementId": "GetHeroisToMax",
+    "name": "True Hero",
+    "description": "Heroism to the maximum",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/8cb341a297fe8a0cdc919835ab6423bc16cbe698.jpg"
+  },
+  {
+    "achievementId": "Complete10Deadlock",
+    "name": "Enforcer",
+    "description": "Completed 10 deadlock situations",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/2a29a3da930f247c10c752faa1739c72cb425363.jpg"
+  },
+  {
+    "achievementId": "Complete10Arson",
+    "name": "Fireman",
+    "description": "Completed 10 building on fire situations",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/eb4d6bfc4d900a62edbc9d490b0bdfeda1a4ea9c.jpg"
+  },
+  {
+    "achievementId": "Complete10Rescue",
+    "name": "Guardian Angel",
+    "description": "Completed 10 rescue situations",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/27c2c46094f85037cb9c6925137214f37a766ade.jpg"
+  },
+  {
+    "achievementId": "Complete10PettyCrimes",
+    "name": "Vigilante",
+    "description": "Completed 10 petty crime situations",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/872c37c0bb852bfa5a0159b6b2201de8502bb71f.jpg"
+  },
+  {
+    "achievementId": "Complete5Races",
+    "name": "Fast-Tracker",
+    "description": "Completed 5 races",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/95758691ff97532fd98ccac629a558db277521b8.jpg"
+  },
+  {
+    "achievementId": "Perform50SignatureMoves",
+    "name": "Master of the Web",
+    "description": "Performed 50 signature moves",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/05c167ed1aa04445b2c9959dae26565188cf84ec.jpg"
+  },
+  {
+    "achievementId": "DefeatCarnageUsingFireThreeTimes",
+    "name": "Friendly Fire",
+    "description": "Damaged Carnage with fire at least 3 times before defeating him",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/197df205e837dc96ff9ad04427cd4add7f5d80a6.jpg"
+  },
+  {
+    "achievementId": "AcquireWebBlast",
+    "name": "Shotgun",
+    "description": "Acquired the Seismic Blast ability",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/a8ce51bae90f6c92e9eee8a8cd043aaf4ec82e33.jpg"
+  },
+  {
+    "achievementId": "AcquireIonicWeb",
+    "name": "Disintegrator",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/00be772f5ba79579cec2eeb90817203ee6ca88a3.jpg"
+  },
+  {
+    "achievementId": "DestroyShieldOrArmorUsingWebstrike",
+    "name": "Aerial Break",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/bfcaf9401e6e876b4ed653d931674c48252632a9.jpg"
+  },
+  {
+    "achievementId": "CompleteHideoutFullStealth",
+    "name": "Sneaky",
+    "description": "Completed a hideout without being spotted",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/267550/60d7adf3f738312f9312d662eb8748543daa5f5b.jpg"
+  }
+]
