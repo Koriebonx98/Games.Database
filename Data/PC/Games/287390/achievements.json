@@ -1,0 +1,296 @@
+[
+  {
+    "achievementId": "air",
+    "name": "Air!",
+    "description": "Spend 30 minutes\u0027 worth of Filters.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f093ae771a87ed18df7a15ecf6b41dae0de2a44e.jpg"
+  },
+  {
+    "achievementId": "antibiotic",
+    "name": "Antibiotic",
+    "description": "Kill 100 Mutants.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/14af650943d49ca9ce964f58e70526d622fbfbe2.jpg"
+  },
+  {
+    "achievementId": "back_to_the_past",
+    "name": "Back to the Past",
+    "description": "See all Visions in the Dead City.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/87e027d3aa7062536a5448c458a3ff92d32d49cb.jpg"
+  },
+  {
+    "achievementId": "big_momma",
+    "name": "Big Momma",
+    "description": "Kill the Rhino.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/84affe9236e0db6c02e1e8c64685fb53826955ea.jpg"
+  },
+  {
+    "achievementId": "cest_la_vie",
+    "name": "C\u0027est la vie",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/965ab39aed09da5db26c40ab25df3a4892ca69c2.jpg"
+  },
+  {
+    "achievementId": "clean_jailbreak",
+    "name": "Clean Escape",
+    "description": "Escape the chasing Nazis on the REICH level without being caught once.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/101bb01d90356cd5f8ca6ea4c54d8c97bf29c7ff.jpg"
+  },
+  {
+    "achievementId": "commando",
+    "name": "Commando",
+    "description": "Rescue the Women and Children on the BANDITS level without raising alarm.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/c078b816399d9d3bc1e5b6ce8c85f06cbc32fb8c.jpg"
+  },
+  {
+    "achievementId": "derailed",
+    "name": "Derailed",
+    "description": "Kill all armed enemies on the REVOLUTION level, including all reinforcements.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/269f58c9e9b442a335bd3684dcbbe0dbe3faeb69.jpg"
+  },
+  {
+    "achievementId": "edison",
+    "name": "Edison",
+    "description": "Turn off 40 Lights without breaking them.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/a909ab4f19330f1676bb720794a511adef3d8c30.jpg"
+  },
+  {
+    "achievementId": "engineer",
+    "name": "Engineer",
+    "description": "Use 10 Lever Switches.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/fa163f7c7baf1cbe5de9945ef1d68933b23bca3a.jpg"
+  },
+  {
+    "achievementId": "ever_vigilant",
+    "name": "Ever Vigilant",
+    "description": "Disarm 10 Traps.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/484cbb6b52b57025efec8e82b98344de6826bde4.jpg"
+  },
+  {
+    "achievementId": "forest_guardian",
+    "name": "Forest Guardian",
+    "description": "Save the Bear from the Watchmen after the fight.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f0591fd4162f62abf0aa7f8836a3ede5825af6f7.jpg"
+  },
+  {
+    "achievementId": "freedom",
+    "name": "Freedom!",
+    "description": "Free the Prisoners.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/eae37ab04fb266c296f9a83056b75a9a466e0b46.jpg"
+  },
+  {
+    "achievementId": "invisible_intruder",
+    "name": "Invisible Intruder",
+    "description": "Complete the SEPARATION level without killing or raising alarm.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/a2c01e0709d04ddafb13a6fcec57134aa0c0d656.jpg"
+  },
+  {
+    "achievementId": "invisible_savior",
+    "name": "Invisible Savior",
+    "description": "Complete the FACILITY level without killing or raising alarm.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/38589f44ee8ccbec5ade3dc716eda3b64d8e0b68.jpg"
+  },
+  {
+    "achievementId": "invisible_soldier",
+    "name": "Invisible Soldier",
+    "description": "Complete the REVOLUTION level without killing and raising an alarm.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/343a92feec9e1f6740090ed09fc7b46f2817f5e5.jpg"
+  },
+  {
+    "achievementId": "max",
+    "name": "Cheers!",
+    "description": "Drink at every occasion.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/3493207175fcf7befcd0ef5be77df4f599cd60ea.jpg"
+  },
+  {
+    "achievementId": "mouse",
+    "name": "Mouse",
+    "description": "Complete the ECHOES level undetected by the Watchmen.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f81fa92da6e93109a6c795891ad0a1972fad2fae.jpg"
+  },
+  {
+    "achievementId": "no_shooting_allowed",
+    "name": "No shooting allowed",
+    "description": "Kill 10 enemies in a row with Throwing Knives.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/d8fd48d2e61467a6a86a5b6f91a49ef6c0210fc5.jpg"
+  },
+  {
+    "achievementId": "not_a_rabbit",
+    "name": "Not A Rabbit",
+    "description": "Finish the ASHES level without taking a hit.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/71a94ed3ab9b3ae1ccd47a111db242d22923555f.jpg"
+  },
+  {
+    "achievementId": "patron_of_the_arts",
+    "name": "Patron of the Arts",
+    "description": "Watch the entire Theater Show.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/855ab5c74dc8553381290a059ffdd5bd9d6d8da3.jpg"
+  },
+  {
+    "achievementId": "published",
+    "name": "Published",
+    "description": "Complete all 43 of Artyom\u0027s hidden Diary pages.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/ae8f1b419e46ee21063003f8b057ad57828ce7e0.jpg"
+  },
+  {
+    "achievementId": "pyromaniac",
+    "name": "Pyromaniac",
+    "description": "Burn 50 Cobwebs.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/72e9ba73a75f763ebc7746319d2fc92203d6782d.jpg"
+  },
+  {
+    "achievementId": "rabbit",
+    "name": "Rabbit",
+    "description": "Complete training sequence.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/85503a93f75f2384bcecabc2cff9300fed7d41a9.jpg"
+  },
+  {
+    "achievementId": "rain_man",
+    "name": "Rain Man",
+    "description": "Complete the BRIDGE level without a kill.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/fed8eb9bed1bec9b3ad8d7786501f547bfacd479.jpg"
+  },
+  {
+    "achievementId": "redemption",
+    "name": "Redemption",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/1424f9015d8daad8f50dbb02e99b0bb2a406d300.jpg"
+  },
+  {
+    "achievementId": "reunion",
+    "name": "Reunion",
+    "description": "Find and return the crying child\u0027s Teddy Bear.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/d87d48594760597ed31171e3e07c2c37b04e4eaa.jpg"
+  },
+  {
+    "achievementId": "revelation",
+    "name": "Revelation",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/e24eb80db8930b965e1bac6661c728a17c3d1930.jpg"
+  },
+  {
+    "achievementId": "revenge",
+    "name": "Revenge",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/64ba62fe06a00678c2588c0dcafdd78daf7e0304.jpg"
+  },
+  {
+    "achievementId": "savior",
+    "name": "Savior",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/f8bc2458c2647ff96e68914bb354dc23cc48e1fc.jpg"
+  },
+  {
+    "achievementId": "scram",
+    "name": "Scram",
+    "description": "Kill the Watchmen attacking the Railcar without taking any damage.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/acf3bc03a5be05b985c5f2a162d1c792efc61a23.jpg"
+  },
+  {
+    "achievementId": "secret",
+    "name": "Secret",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/0385bea6e1984f2bb69cd6950f4fe4cd68bb639f.jpg"
+  },
+  {
+    "achievementId": "shadow",
+    "name": "Shadow",
+    "description": "Stealthily kill 15 Enemies.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/1ba4cdfbb83656c5df5923c59aaaa8aa496b10bf.jpg"
+  },
+  {
+    "achievementId": "soldier",
+    "name": "Soldier",
+    "description": "Kill 100 Human Enemies.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/22a66dc13d7ef9e8532cfba82f99f0d0ff754e00.jpg"
+  },
+  {
+    "achievementId": "tortoise",
+    "name": "Tortoise",
+    "description": "Make 10 Spiders flip belly-up.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/4ec73e4cf6c3f53441e8fe5b60eefaec2570861d.jpg"
+  },
+  {
+    "achievementId": "veteran",
+    "name": "Veteran",
+    "description": "Choose three primary weapons that use different ammo.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/03459f040462c9a4635bbfdbec66153cc9caedb1.jpg"
+  },
+  {
+    "achievementId": "within_a_hair_of_death",
+    "name": "Within a Hair of Death",
+    "description": "Escape from the Red Line.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/a5a761ed85270215e5db3e7b5efe896a34ba0abc.jpg"
+  },
+  {
+    "achievementId": "survival",
+    "name": "Survivor 2034",
+    "description": "Complete the game in Survival Mode.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/7d65a479163e6e2f7f3d11c9b2d624a6060fef6b.jpg"
+  },
+  {
+    "achievementId": "spartan",
+    "name": "Spartan 2034",
+    "description": "Complete the game in Spartan Mode.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/627f58066a491121368ec96728da1dd54d1991fe.jpg"
+  },
+  {
+    "achievementId": "safecracker",
+    "name": "Master Thief",
+    "description": "Open 10 locked safe boxes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/e8a8e24a25850b2edcdbff3a5d37363a7176cddb.jpg"
+  },
+  {
+    "achievementId": "saboteur",
+    "name": "Saboteur",
+    "description": "Complete the SNIPER TEAM level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/6f2e73153123a35189fb52e677b0ad0074cc5706.jpg"
+  },
+  {
+    "achievementId": "kshatriya",
+    "name": "Kshatriya",
+    "description": "Complete the KSHATRIYA level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/1ccce297c2d72aac9af61075872e6f46fbaa4247.jpg"
+  },
+  {
+    "achievementId": "heil_reich",
+    "name": "Hail Reich!",
+    "description": "Complete the HEAVY SQUAD level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/66ab78ab38061a7c1ab03e5a231582af1b17d103.jpg"
+  },
+  {
+    "achievementId": "testcomplete",
+    "name": "Test Complete",
+    "description": "Complete the TOWER level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/bcc33bd6611b993dcbf454fadb5e7138ca6f1126.jpg"
+  },
+  {
+    "achievementId": "through_fire",
+    "name": "Through the Fire",
+    "description": "Complete the SPIDER LAIR level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/3a085a5b12e9dc0600e00cd886debdb8a584ad02.jpg"
+  },
+  {
+    "achievementId": "developer",
+    "name": "Developer",
+    "description": "Spend 1 hour on the DEVELOPER level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/01fe0ae6832a381cfd9518496f85252fe4f1f8b2.jpg"
+  },
+  {
+    "achievementId": "atas",
+    "name": "Heads Up!",
+    "description": "Complete the PAVEL level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/29b0c00ff38c756c5ab0986c374f6d81a76ffc18.jpg"
+  },
+  {
+    "achievementId": "nowayout",
+    "name": "No Way Out",
+    "description": "Complete the KHAN level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/cd5bc718dfa9ffed6896aff20be1e6fe971b2e37.jpg"
+  },
+  {
+    "achievementId": "sunsetofhope",
+    "name": "The Sunset of Hope",
+    "description": "Complete the ANNA level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/287390/25d866ed7d7cdfc2b68a3cdc8623f99d8aa665c6.jpg"
+  }
+]
