@@ -8,5 +8,6 @@
       "name": "Steam",
       "url": "https://store.steampowered.com/app/1027280/"
     }
-  ]
+  ],
+  "Description": "\"MocuMocuVRM\" is an application to view VRM character models and motions by SteamVR. It is possible to create character motions by built-in MotionEditor."
 }
