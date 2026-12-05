@@ -1,0 +1,302 @@
+[
+  {
+    "achievementId": "ACHIEVEMENT_1_ZOMBIE_SLAUGHTER",
+    "name": "Zombie Slaughter",
+    "description": "Killed 500 zombies. Not a bad start.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/a248b47dc74bc2baad27f6c58980d33addff9db7.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_2_ZOMBIE_DESTRUCTION",
+    "name": "Zombie Destruction",
+    "description": "Killed 5,000 zombies. Is that all you\u0027ve got?",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/29558f2f6ec6322eec24f4b189852cf9b6d757a0.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_3_ZOMBIE_GENOCIDER_2_GENOCIDE_HARDER",
+    "name": "Z-Genocider 2: Genocide Harder",
+    "description": "Killed 53,596 zombies. You left them all for dead!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/a4a60d5b0951597f5fd1df1e74f0e2af76ae7c40.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_4_ZOMBIE_GENOCIDE_MASTER",
+    "name": "Zombie Genocide Master",
+    "description": "Killed 72,000 zombies. King of carnage!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/339591db6519e1f29ac88ed6c66f5e2c01547498.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_5_VIGILANTE_JUSTICE",
+    "name": "Vigilante Justice",
+    "description": "Defeated 5 psychopaths. There\u0027s a new sheriff in town!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/b0e7f08306ce6f435c58e415022c94badb9b4a5e.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_6_JUDGE_JURY_EXECUTIONER",
+    "name": "Judge, Jury and Executioner",
+    "description": "Defeated 10 psychopaths. The world is a safer place.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/d71fe6e2954c5e7f2cc1ae3a9fe977c277615ee7.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_7_ZOMBIE_FU",
+    "name": "Zombie Fu",
+    "description": "Killed 1,000 zombies barehanded. Those were some killer moves!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/cbfc80a88a1962bbb5a28f1a35f2b6dd69a29037.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_8_WRONG_KIND_OF_CHOPPER",
+    "name": "Wrong Kind of \u0022Chopper\u0022",
+    "description": "Killed 1,000 zombies while riding a motorcycle. Chainsaws on the side make it easier.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/64fecbea838ade41aaae5267c97fe212b6a802a2.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_9_HE_HASNT_COVERED_WARS",
+    "name": "He Hasn\u0027t Covered Wars...",
+    "description": "Used every type of firearm on a zombie. Bang!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/d2e5d0206e173beeb019b50935350b56aee609cc.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_10_HEAD_TRAUMA",
+    "name": "Head Trauma",
+    "description": "Used every type of melee weapon on a zombie. Anything is deadly in the right hands.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/a566fc812d259cfe5372159184fc76666fcdf389.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_11_DEATH_FROM_AFAR",
+    "name": "Death From Afar",
+    "description": "Used every type of ranged weapon on a zombie. They can\u0027t bite you if they\u0027re already dead.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/b31c09fefe199a86a30a9a167446523f23e9b2f6.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_12_EXPLOSIVE_TEMPER",
+    "name": "Explosive Temper",
+    "description": "Used every type of explosive on a zombie. Kaboom!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/0869d8d1f30fb52d2edb706289074c1fd5ed65b0.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_13_DEATH_OF_COMEDY",
+    "name": "Slaughter - S = Laughter!",
+    "description": "Used every type of novelty weapon on a zombie. Lighten up a bit!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/09d260ca72426ef4e0478a86dc159cf635d231c9.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_14_COME_ON_FOLLOW_ME",
+    "name": "Come on! Follow Me!",
+    "description": "Escorted 8 survivors at once. It\u0027s a party, everyone is invited!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/ff66d491d4fe9dbf2c448f18acd47490d8c975e6.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_15_SAVING_THE_DAY",
+    "name": "Saving the Day",
+    "description": "Saved 10 survivors. But more are still out there...",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/b08d5a42719ecdcf1b82d1adb9ed3cceffdd0d71.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_16_HERO_OF_FORTUNE_CITY",
+    "name": "Hero of Fortune City",
+    "description": "Saved 50 survivors. What a great guy!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/cb5146cd4510d1e46495821217f0e3eb4ec723da.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_17_NEEDS_MORE_CHAINSAW",
+    "name": "Needs More Chainsaw",
+    "description": "Created a combo weapon. Introduce it to the nearest zombie!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/ee6c94556920298533316c624f321be492f71bdc.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_18_DUCT_TAPE_FTW",
+    "name": "Duct Tape FTW",
+    "description": "Created all combo weapons. Now put them to use!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/625a1810600c95c25fbfcb8b0703926f0cfabdde.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_19_APPRENTICE_RISING",
+    "name": "Apprentice Rising",
+    "description": "Reached level 25. Halfway there!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/bda5961d9dfea195054079f2000f940b9669699b.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_20_PROFESSIONAL_RISING",
+    "name": "Professional Rising",
+    "description": "Reached level 50. You\u0027re a machine!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/c812316971cae0545e52525a16b0d2cfdde642c2.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_21_FASHION_EFFICIENATO",
+    "name": "Fashion Aficionado",
+    "description": "Changed into 10 different pieces of clothing. Looking dapper, chap!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/d6fdc7bda66ef069c05987d43dbd84b74eb413b7.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_22_CHUCK_GREENE_CROSS_DRESSER",
+    "name": "Chuck Greene: Cross-Dresser?",
+    "description": "Changed into all the clothes in the game. Zombie invasion is no excuse for poor style.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/4c13af1ff35e45e99d3ddefe61111be7e1b0113f.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_23_CLEAN_RECORD",
+    "name": "Clean Record",
+    "description": "Completed The Facts. The End... or is it?",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/1c6cebc0e9c4b473bbc0d180be9503b041b356a0.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_24_BARTENDER",
+    "name": "Bartender",
+    "description": "Mixed a drink. Tasty stuff!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/25d094f69ac34687a0f9cf99cc645190ff836ecc.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_25_LOOK_AT_ALL_THAT_JUICE",
+    "name": "Look at All That Juice!",
+    "description": "Created and consumed all mixed drinks in the game. Just like Mom used to make.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/74b5af60dbfed101969a39c64ef6bd76750fd05c.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_26_FINALLY_FULL",
+    "name": "Finally Full",
+    "description": "Ate all types of food in the game. That can\u0027t be healthy.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/64fb7ae1a2081e43c301bb96d4ae099c9dab9195.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_27_HAVING_A_GAS",
+    "name": "Having a Gas",
+    "description": "Killed 1,000 gas zombies. As if zombies weren\u0027t bad enough...",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/7394227cbd0903697b48f737636ef0a738877c75.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_28_FATHER_OF_THE_MONTH",
+    "name": "Father of the Month",
+    "description": "Gave Katey a gift. It\u0027s good to spoil her sometimes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/5da4d5d8de54eb703005c321e40340c419a93654.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_29_FATHER_OF_THE_YEAR",
+    "name": "Father of the Year",
+    "description": "Gave Katey every possible gift. Bribery is the fastest way to earn a child\u0027s love!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/0c32d6647268f29f59b99637f09c54f62bf58ec0.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_30_JUSTICE_SERVED",
+    "name": "Justice Served ",
+    "description": "Completed Overtime Mode. TK got what he deserved.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/524af8a954e43977737fc5059caf8d1cff4d0b1f.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_31_BETTER_WITH_A_FRIEND",
+    "name": "Better With a Friend",
+    "description": "Solved all case files in Co-op. You\u0027re a great friend!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/22c46c61ba2385148b48e6524902f85b415cb8aa.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_32_DONT_YOU_DIE_ON_ME",
+    "name": "Don\u0027t You Die on Me!",
+    "description": "Revived another player in Co-op. He owes you one.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/3baa7d23dd87441b2148781e3edec982e0ebbf8b.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_33_BIG_SPENDER",
+    "name": "Big Spender",
+    "description": "Spent $6,000,000 total in Fortune City. Where did you get all that money?",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/834615054f0c9222ae9d73af13ac93f141f48d05.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_34_WINDOW_SHOPPER",
+    "name": "Window Shopper",
+    "description": "Entered all the stores in the game. Did you buy anything?",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/64fbea25ecf1c7b924e97f4b10e0ab8a5ca6a190.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_35_MASQUERADE",
+    "name": "Masquerade",
+    "description": "Had 10 zombies with masks on at once. You showed them who\u0027s boss!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/e98cde90cfb149c0600fc0811d50caf17d089b27.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_36_IMPROPER_BEHAVIOUR",
+    "name": "Improper Behavior",
+    "description": "Spray-painted all Zombrex posters. They didn\u0027t do much good in the first place.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/53f71d5b77e226aa6ff1f9fe39e3c977b52fb288.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_37_TKS_FAVOURITE",
+    "name": "TK\u0027s Favorite",
+    "description": "Played and won in all 9 TIR events. A true American hero!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/f9997a20095d887ed7e23dd1a0492435a7aeb504.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_38_RISING_STAR",
+    "name": "Rising Star",
+    "description": "Came in first place in a single TIR event. Victory tastes sweet!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/2c75a1db5658b985c96f33f5b539017dc4d3e22d.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_39_WIN_BIG",
+    "name": "Win Big!",
+    "description": "Finished in first place in a TIR episode. Don and Paul love watching you go!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/90bd84de5f7d4cd97b9918ed450dc546f04c43a9.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_40_CUSTOM_FINISH",
+    "name": "Custom Finish",
+    "description": "Gave your bike a custom paint job. Sweet ride!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/8c6400422366d3468a2a718ea44a78ac6863a350.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_41_CURIOUSLY_INVENTIVE",
+    "name": "Curiously Inventive",
+    "description": "Collected all combo cards hidden in Fortune City. Inspiration is all around you.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/ef17fb47edfd68c14a60414a584206766aa35f2a.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_42_LIFE_SAVER",
+    "name": "Life Saver",
+    "description": "Collected all combo cards from survivors. The gift of zombie killing!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/adf11ba015673889c838a35d85e1b40008fb96cc.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_43_TOUGH_GUY",
+    "name": "Tough Guy",
+    "description": "Collected all combo cards from psychopaths. Pried from their cold, dead fingers.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/8ab1dfd6e8d60c0cdf1e2d44de1b755da29dc3e1.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_44_HALF_DECK",
+    "name": "Half Deck",
+    "description": "Collected 25 combo cards. So many combinations, so little time.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/e4743f8a7f67f1844e0d61e74f677a9682a45ed5.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_45_FULL_DECK",
+    "name": "Full Deck",
+    "description": "Collected all combo cards. All 49. Seems odd, doesn\u0027t it?",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/bf59cb907268a6e1ac494a8941c4cba86f0bb884.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_46_DATA_MINER",
+    "name": "Data Miner",
+    "description": "Filled all entries in the notebook and made some friends along the way.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/74509817d14dfc42532b87ccd987dba6238337c1.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_47_SMASHY",
+    "name": "Smashy",
+    "description": "Smashed 100 zombies using the Smash skill move. Brains everywhere!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/76fce7fbbe2dc38f934c43eff2f80360d103725b.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_48_STICK_EM_UP",
+    "name": "Stick \u0027em up",
+    "description": "Covered a zombie in objects. That sure was funny!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/43c3f002e974bee7d40bd201b00aec387a1730c5.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_49_SKILL_TO_SURVIVE",
+    "name": "The Skill to Survive",
+    "description": "Tamed Snowflake. Keep some steak handy, just in case.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/e970fd6f16e38564f2c908c6c0e313b6ed8e6f5e.jpg"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_50_TAPE_IT_OR_DIE",
+    "name": "Tape It or DIE!",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/45740/6b0d96554efe085e700333f97971da186103dce4.jpg"
+  }
+]
