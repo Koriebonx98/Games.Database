@@ -1,0 +1,128 @@
+[
+  {
+    "achievementId": "sergeant",
+    "name": "Sergeant",
+    "description": "Complete 5 different missions on any difficulty level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/05229a357d505159a436ef999fec8043244f6267.jpg"
+  },
+  {
+    "achievementId": "lieutenant",
+    "name": "Lieutenant",
+    "description": "Complete 25 different missions on any difficulty level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/4c4423b2ab8e733af7593482d8b391c9edb04138.jpg"
+  },
+  {
+    "achievementId": "major",
+    "name": "Major",
+    "description": "Complete 25 different missions on easy level, earning gold stars.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/ca0010c59a69907fed11c74709372add098ef660.jpg"
+  },
+  {
+    "achievementId": "colonel",
+    "name": "Colonel",
+    "description": "Complete 25 different missions on medium level, earning gold stars.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/f43376d98d5b4e4b418ff78ffeeb44b4eebd0b61.jpg"
+  },
+  {
+    "achievementId": "general",
+    "name": "General",
+    "description": "Complete 25 different missions on hard level, earning gold stars.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/6d233e47d8c3d20773ed50181ee433db62d0db62.jpg"
+  },
+  {
+    "achievementId": "serial_killer",
+    "name": "Serial killer",
+    "description": "Wipe out 1000 aliens.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/1bdc10b9334e7aa39e6692727180a47cd9c9e853.jpg"
+  },
+  {
+    "achievementId": "annihilator",
+    "name": "Annihilator",
+    "description": "Wipe out 250000 aliens.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/bc3a3f0d0f0a7e03adbf5780f587affde71f0305.jpg"
+  },
+  {
+    "achievementId": "miner",
+    "name": "Miner",
+    "description": "Complete 5 different missions on any difficulty level using only mines and explosives.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/8129a54477210400206ff942c7a8c9760f2a7969.jpg"
+  },
+  {
+    "achievementId": "tactician",
+    "name": "Tactician",
+    "description": "Complete 5 different missions on any difficulty level using only Tactical Forces.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/cad702b9eaa230cc40d2ee424a0c2e873fdf2363.jpg"
+  },
+  {
+    "achievementId": "specialist",
+    "name": "Specialist",
+    "description": "Train any soldier up to level 30.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/e9e717da11dc9760fb79c64cec1b00c4a1b72eb0.jpg"
+  },
+  {
+    "achievementId": "armourer",
+    "name": "Gunsmith",
+    "description": "Recycle 100 weapons.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/5f33d53b4b1b100540d55b6a79568e751f2795f3.jpg"
+  },
+  {
+    "achievementId": "collector",
+    "name": "Collector",
+    "description": "Equip all troops with rare, unique and legendary weapons. Standard weapon should not be equipped.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/5da0201c61888e50e7293dd19f8189141881200b.jpg"
+  },
+  {
+    "achievementId": "rich_man",
+    "name": "Rich man",
+    "description": "Mission earnings: 10000",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/2f004cc091c5eab101d1ddf18a0ef31799b178ef.jpg"
+  },
+  {
+    "achievementId": "magnate",
+    "name": "Magnate",
+    "description": "Mission earnings: 100000",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/57223f75e77c1f6bd21f5caa9a42be0e14abbcd8.jpg"
+  },
+  {
+    "achievementId": "millionaire",
+    "name": "Moneybags",
+    "description": "Mission earnings: 500000",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/5777e0fc5585fe887a8ea58970559e72e0f9e5c1.jpg"
+  },
+  {
+    "achievementId": "junior_expert",
+    "name": "Junior expert",
+    "description": "Complete 5 different missions in an expert mode, earning gold shields.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/102a756e2262ac9e1e4d8b9823f48ec0c231f79e.jpg"
+  },
+  {
+    "achievementId": "senior_expert",
+    "name": "Senior expert",
+    "description": "Complete 25 different missions in an expert mode, earning gold shields.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/210c5a32b0dd4661011456433021c0b54f4aeb2d.jpg"
+  },
+  {
+    "achievementId": "major_expert",
+    "name": "Major Expert",
+    "description": "Complete 35 different missions in an expert mode, earning gold shields.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/f4441a62b200f7d9d8e771b53b66324e35b3782e.jpg"
+  },
+  {
+    "achievementId": "general_major",
+    "name": "General-major",
+    "description": "Complete 35 different missions on hard level, earning gold stars.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/3d6a1b0be6987447b1e22a0d3287f3f8cc5bba3b.jpg"
+  },
+  {
+    "achievementId": "hangman",
+    "name": "Hangman",
+    "description": "Kill the Boss in mission \u211635 on hard level of difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/063ac7b37759754054411fcbf6b05cfce3ac689d.jpg"
+  },
+  {
+    "achievementId": "executioner",
+    "name": "Executioner",
+    "description": "Kill the Boss in mission \u211640 on hard level of difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/541230/56f58bfaa9d2f8bb40ab0739de96ec015d912137.jpg"
+  }
+]
