@@ -1,0 +1,446 @@
+[
+  {
+    "achievementId": "MakeGTKItem",
+    "name": "Cooking up a storm",
+    "description": "Manufacture a GTK item.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/1f21db8c68116d8e18e5af24b1880a90ffa145b6.jpg"
+  },
+  {
+    "achievementId": "DestroyArmouredCarWithRCCar",
+    "name": "Micro Machine",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f19fe8c6dc662aa39e73013b7be80f2b304ea353.jpg"
+  },
+  {
+    "achievementId": "DestroyGoliath",
+    "name": "King David",
+    "description": "Destroy a Goliath.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/1d685daed67b40239c2c6868681102bf73665ca8.jpg"
+  },
+  {
+    "achievementId": "Kill5KPAWith1Molotov",
+    "name": "Gogigui",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/b8985b4885fd51168176509f6bb920ed3bef4cba.jpg"
+  },
+  {
+    "achievementId": "Kill100KPAUsingHackedDrones",
+    "name": "Fighting fire with fire",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/1dc542b2b64999b072d51f54f377b77a26f2eb40.jpg"
+  },
+  {
+    "achievementId": "AddAttachmentToWeapon",
+    "name": "Accesorize",
+    "description": "Add an attachment to a weapon.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/7528b209880b9f7e50648bdaf79dda8920d63d34.jpg"
+  },
+  {
+    "achievementId": "ConvertWeapon",
+    "name": "There are many like it, but this one is mine",
+    "description": "Convert a weapon.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/1fd18b2da80b9ddf4be2fe0a0ff627edb16a9fd8.jpg"
+  },
+  {
+    "achievementId": "KillWithEveryWeaponAndModification",
+    "name": "Adaptive warfare",
+    "description": "Get a kill with every weapon and modification.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/e6bf73af8fb123f56ea0e0f3b964311ab43ffbd8.jpg"
+  },
+  {
+    "achievementId": "Kill20KPAWithProxyWeapons",
+    "name": "Surprise!",
+    "description": "Kill 20 KPA using proximity based GTK items.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/e177f1343e986db0277abb44903788e5694513a8.jpg"
+  },
+  {
+    "achievementId": "20Heavies",
+    "name": "The bigger they are\u2026",
+    "description": "Kill 20 heavies.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/01d47432b4b42de4c8aa301da5925ff01b7f2f7c.jpg"
+  },
+  {
+    "achievementId": "30TakedownsOnSnipers",
+    "name": "Take me out",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/04da88f324260b442391ee5e23c8461a221e72ad.jpg"
+  },
+  {
+    "achievementId": "DeployEveryGTKItem",
+    "name": "Guerrilla Master",
+    "description": "Deploy every type of GTK item at least once.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/3cdbff424a0b334699049c7b3fa600a84f49ac9c.jpg"
+  },
+  {
+    "achievementId": "Perform5TakedownsInRowWithoutBeingSpotted",
+    "name": "Silent but Deadly",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/1b9fecd0d495ecb36a09d9004efd066570f503f0.jpg"
+  },
+  {
+    "achievementId": "CreateCharacterCoop",
+    "name": "Danger Zone!",
+    "description": "Create a character for Resistance Mode.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/56fc08e60423adcb7eba481c6d21fc5d57197f1d.jpg"
+  },
+  {
+    "achievementId": "PurchasePerk",
+    "name": "Mayhem 101",
+    "description": "Purchase a skill.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/019771e020ad5c5560cb3c7c412176d7ab76ae05.jpg"
+  },
+  {
+    "achievementId": "DeployActivePerkAndAnotherPlayerBenefits",
+    "name": "Practical Mayhem",
+    "description": "Deploy an active skill in a mission, and have at least one other player use the results.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/96887595b4ca6b96d1cce4e01baf3862419e7c5e.jpg"
+  },
+  {
+    "achievementId": "PurchaseAllTier4SkillFromDifferentTrees",
+    "name": "Professor Mayhem",
+    "description": "Purchase 4 different active skills across any number of Resistance Mode characters.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/6eefa47e8dc32d7412ac75b192c19253d28eb32e.jpg"
+  },
+  {
+    "achievementId": "UpgradeWeaponMaximum",
+    "name": "Phased plasma rifle in a 40 watt range",
+    "description": "Upgrade a weapon to its maximum level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/ea8adc4a60aa4352bcc5160947e0989b8c274487.jpg"
+  },
+  {
+    "achievementId": "CoopMissionEasy",
+    "name": "Peace of cake",
+    "description": "Successfully complete a Resistance Mode mission on easy difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f5f3da26a4abf75e0fe6d42a8d304bb431c3a2dc.jpg"
+  },
+  {
+    "achievementId": "CoopMissionMedium",
+    "name": "Peace in our time",
+    "description": "Successfully complete a Resistance Mode mission on normal difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/bf0496905bbb3ffe239a75762f55f9998a770942.jpg"
+  },
+  {
+    "achievementId": "CoopMissionHard",
+    "name": "Peace your pants",
+    "description": "Successfully complete a Resistance Mode mission on hard difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/81bfc018403c6d0233e685c85f082eb67ac830ed.jpg"
+  },
+  {
+    "achievementId": "TeamAward",
+    "name": "#Winning",
+    "description": "Earn a team citation.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/572d5f1d8bbe8f782cbc624ac2d4591b225d44dd.jpg"
+  },
+  {
+    "achievementId": "10MissionAwards",
+    "name": "Minuteman",
+    "description": "Earn 10 mission citations.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/7412cbff032b9c83a34604447b815753353baa04.jpg"
+  },
+  {
+    "achievementId": "20IndividualAwards",
+    "name": "Son of Liberty",
+    "description": "Earn 20 individual citations.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/eebfe6dbb9f9e6c10972fb50251d32e92ac9b2d4.jpg"
+  },
+  {
+    "achievementId": "20TeamAwards",
+    "name": "E Pluribus Unum",
+    "description": "Earn 20 team citations.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/c06bd51ebb59d0bacc9e99663ef0feb88db9471d.jpg"
+  },
+  {
+    "achievementId": "Revive10Teammates",
+    "name": "Everyone fights, no one quits",
+    "description": "Revive 10 downed teammates over any number of Resistance Mode missions.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f8e5f6e0f21c4bf9a1c4a7c6ac652fad36b91f36.jpg"
+  },
+  {
+    "achievementId": "20Flashpoints",
+    "name": "Flash ah aaaahhh!",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/2c4f2c435ef13e5e84f57bc707cbb1eb7343e941.jpg"
+  },
+  {
+    "achievementId": "JoinResistance",
+    "name": "Welcome to the Resistance",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/76368409817bc3478d2a8af12c14832f26de3bf3.jpg"
+  },
+  {
+    "achievementId": "EnterElmtreeRZ",
+    "name": "Red Dawn",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/380393d3a77338ad7b7f0f5134fcfc24b2e6cf62.jpg"
+  },
+  {
+    "achievementId": "EscapeAmbushAtArmoury",
+    "name": "Hit and run",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/bdb2837583effb27fc8c0e54fa53850216f4cc96.jpg"
+  },
+  {
+    "achievementId": "CaptureGoliathShipyard",
+    "name": "Heist of the century",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/7b72d412ade1e0b797a529c046cfef948a92488a.jpg"
+  },
+  {
+    "achievementId": "EscapeTrapAtIndieHall",
+    "name": "Declaration of Independence",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/533ded10430d9c7297b86b8243a6db65693207fe.jpg"
+  },
+  {
+    "achievementId": "IncideRevolutionAtCityHall",
+    "name": "We Can Be Heroes",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/04b12a4824cc41bd9addc4bc567dbf270c73d456.jpg"
+  },
+  {
+    "achievementId": "FinishSPEasyOrNormal",
+    "name": "Land of the free",
+    "description": "Finish the single player campaign on any difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/3fe07603ddf8611b51537ee81dd476eefc41fb75.jpg"
+  },
+  {
+    "achievementId": "FinishSPHard",
+    "name": "Home of the brave",
+    "description": "Finish the single player campaign on Deathwish difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f5164747a6e96720ed608ff9fefa4fd9e839379e.jpg"
+  },
+  {
+    "achievementId": "CaptureStrikepoint",
+    "name": "First-Strike",
+    "description": "Capture a Strike Point.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/213c2b77c1b74750b3f71c1292afcf27f2afc5a5.jpg"
+  },
+  {
+    "achievementId": "CaptureAllStrikepoints",
+    "name": "This is our town, Nork",
+    "description": "Capture all Strike Points.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/0ab97f78e36a35e2db79ed8b4b91c58be2e0cdea.jpg"
+  },
+  {
+    "achievementId": "Collect10Journals",
+    "name": "Dear diary\u2026",
+    "description": "Collect 10 Journals.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/6b473621e01e90f21e0404eb79ab2d5ca9b6976a.jpg"
+  },
+  {
+    "achievementId": "Distract30KPAInYZ",
+    "name": "Oh a piece of candy!",
+    "description": "Distract 30 KPA from their guard posts in yellow zone without being detected.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/5900f73ff39c47ed5ef158e82a0878ad332f0e35.jpg"
+  },
+  {
+    "achievementId": "SetKPAOnFireByShootingGasVent",
+    "name": "Fyre Starter",
+    "description": "Set a KPA on fire by shooting a gas vent.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/4892f789682db9faf1cdd0ef803db1c0045c8f2f.jpg"
+  },
+  {
+    "achievementId": "KillKPAWithCrossbowOver50mAway",
+    "name": "Robin Hood",
+    "description": "Kill a KPA soldier with a crossbow bolt from over 50 meters away.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/141410c0f7283dfe99c018209c197bfb288ab094.jpg"
+  },
+  {
+    "achievementId": "Capture30Strikepoints",
+    "name": "Striking Back",
+    "description": "Capture 30 Strike Points.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/8dbfdd5899011b73669e68e05058e46d428b6e14.jpg"
+  },
+  {
+    "achievementId": "Complete5Jobs",
+    "name": "Part-timer",
+    "description": "Complete 5 Jobs.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f7b20d2be9baad94347125514aebb11f0b21acac.jpg"
+  },
+  {
+    "achievementId": "CompleteAllJobs",
+    "name": "Jobsworth",
+    "description": "Complete all Jobs.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/8076b6e0398eef11af15142ed7a7836a8dd601f1.jpg"
+  },
+  {
+    "achievementId": "ClearoutStrongholdAndTurnValueWithoutBeingDetected",
+    "name": "Inside Job",
+    "description": "Infiltrate a KPA Stronghold and deactivate the valve without being detected.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/8d0a13171dc09803303fba211401549b7b6b841f.jpg"
+  },
+  {
+    "achievementId": "CaptureAllStrongholds",
+    "name": "Conqueror",
+    "description": "Capture all KPA Strongholds.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/258956dd16a3f1c28bb03434f2dd914ea8d4ada4.jpg"
+  },
+  {
+    "achievementId": "DriveMotorbikeToHighpoint",
+    "name": "Riding High",
+    "description": "Drive the motorbike 60 meters above sea level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/9ab1e90bf986c03eab856ea06a94583a778d22d0.jpg"
+  },
+  {
+    "achievementId": "20HamRadios",
+    "name": "Can\u0027t stop the signal",
+    "description": "Activate 20 HAM radios.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/b77f3625105f3422fe343b08ff1e549e20e16d36.jpg"
+  },
+  {
+    "achievementId": "10KillsUsingResistanceTraps",
+    "name": "It\u0027s a trap!",
+    "description": "Kill 10 KPA using Resistance traps.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f6f97d091772461628e1d190aa36dc7e92626fdc.jpg"
+  },
+  {
+    "achievementId": "AirshipSpotlightFor2minsWithoutDying",
+    "name": "Star of the show",
+    "description": "Remain in the searchlight of a KPA Airship for 2 minutes without dying.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f0a70776c7ee928f5fe91c276ec153c50cf1d0f1.jpg"
+  },
+  {
+    "achievementId": "DLC1_CollectBanditMomentos",
+    "name": "Documentarian",
+    "description": "Collect 5 journals.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/27e6bf2b6e45fd5c094c902150cdd79e40040814.jpg"
+  },
+  {
+    "achievementId": "DLC1_TakedownXBanditsWithoutDetection",
+    "name": "Shadow Hunter",
+    "description": "Takedown 5 Bandits without detection.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/a458736dc13ab843534378ddec408ab09e68cf58.jpg"
+  },
+  {
+    "achievementId": "DLC1_EscapeTheTunnelInXSeconds",
+    "name": "The Need for speed",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f57284bedb4e049a8bda85a2fab45fec460d87d0.jpg"
+  },
+  {
+    "achievementId": "DLC1_ClearBanditCampWithoutDamage",
+    "name": "Unbreakable",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/72244760b40376a159e59de317888058b665cb43.jpg"
+  },
+  {
+    "achievementId": "DLC1_SetXBanditsOnFire",
+    "name": "Do you like to play with FIRE?!",
+    "description": "Set 5 Bandits On Fire.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/3e774d8e2e4536597693ad43ef995543c90a7986.jpg"
+  },
+  {
+    "achievementId": "DLC1_ReachTheSubway",
+    "name": "Going underground",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/ff65a86d313903f53dd9abfab0affa1c2882f332.jpg"
+  },
+  {
+    "achievementId": "DLC1_DestroyBanditCar",
+    "name": "Destroy the Bandit Car.",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/18550af2f84746d2eb39c2a75c042145527a5d86.jpg"
+  },
+  {
+    "achievementId": "DLC1_EnterYellowZone",
+    "name": "Welcome to Philly",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/b70ebaf98a6a77421c1c85f4b9abb62c5259d107.jpg"
+  },
+  {
+    "achievementId": "DLC2_DestoryXRubberDucks",
+    "name": "Duck Hunt",
+    "description": "Destroy 9 Rubber Ducks.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/96c479520be1dfa3cc03189554324014c0f51d5e.jpg"
+  },
+  {
+    "achievementId": "DLC2_CollectXJournals",
+    "name": "Journalist",
+    "description": "Collect 6 Journals.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/4b2291c628410a9cee6142de8f38fec19a95f649.jpg"
+  },
+  {
+    "achievementId": "DLC2_EnterBroadcastWithoutDetection",
+    "name": "Signal To Noise",
+    "description": "Enter the Broadcast Center without detection.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/2602cfc33e1f7a1b00a217c68e2190693dcc7643.jpg"
+  },
+  {
+    "achievementId": "DLC2_UploadAndEscapeBroadcastWithoutUsingHealthKit",
+    "name": "Safe and Sound",
+    "description": "Complete the upload sequence and escape the Broadcast Center without using a health kit.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/5996ad1d474d27d536ac22fd66f1f068949af7ac.jpg"
+  },
+  {
+    "achievementId": "DLC2_KillXKPAWithExplodingCanisters",
+    "name": "Death by Boom",
+    "description": "Kill 2 KPA guards in the compound using explosive canisters.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/08684409c6b5e2029625ae32e5cef8c0d9cf80dd.jpg"
+  },
+  {
+    "achievementId": "DLC2_ArriveAtBroadcast",
+    "name": "DAB Hand",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/c23001a40d209971c3398fd81f73d801daaca9d6.jpg"
+  },
+  {
+    "achievementId": "DLC2_DiscoverWalkersLocation",
+    "name": "Walker Stalker",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/2e2142e9fe4c14a4c7ad5d717ddd1e7defc4307c.jpg"
+  },
+  {
+    "achievementId": "DLC2_Complete",
+    "name": "Cookie Monster",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/a3188d1de07d47fddc8667f418af3bff955b993b.jpg"
+  },
+  {
+    "achievementId": "DLC3_DonateXMolotovs",
+    "name": "Mixologist",
+    "description": "Donate more than one Molotov to the Resistance in the HUB.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/5b197f1a5cde49114da43beba239cfbb087a9b34.jpg"
+  },
+  {
+    "achievementId": "DLC3_JumpOverSteppingStones",
+    "name": "Hydrophobia",
+    "description": "Jump across the stepping stones without hitting the water.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/8d654394010cd5f123534dee518183d197016b83.jpg"
+  },
+  {
+    "achievementId": "DLC3_GasTrapSeeker",
+    "name": "Cooking With Gas",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/a215fc0e6ca7824f0cc9c1fca4a0db40ccd47899.jpg"
+  },
+  {
+    "achievementId": "DLC3_XKillsInMud",
+    "name": "Swamp Fox",
+    "description": "Get 4 or more kills whilst in mud.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/ea54db36d54c19fe95fe8f993604f537143cc995.jpg"
+  },
+  {
+    "achievementId": "DLC3_ClearDinerWithoutBeingSpotted",
+    "name": "Swan Song",
+    "description": "Destroy the last surviving rubber duck.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f2d41811aa63ae0e296cf4f99a05b7a0912608d8.jpg"
+  },
+  {
+    "achievementId": "DLC3_CollectXJournals",
+    "name": "Learn Me A Book",
+    "description": "Collect 10 Journals.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/f84b9cd43778c02e0eab82dd1b51914138bc9d73.jpg"
+  },
+  {
+    "achievementId": "DLC3_FindAgent",
+    "name": "Sanctuary",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/0c3afad54a816845d80ab7dd21340def322f2f86.jpg"
+  },
+  {
+    "achievementId": "DLC3_LaunchRocket",
+    "name": "Rocketman",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/223100/3d31786cbf0c1a15aa7524581eec8ec571daaec5.jpg"
+  }
+]
