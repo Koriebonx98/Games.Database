@@ -1,0 +1,230 @@
+[
+  {
+    "achievementId": "ACH_WIN_GAME",
+    "name": "Win First Match",
+    "description": "Win your first pool nation game",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/fa5fd778b1995a1124c086e1cf0b0b44903b178f.jpg"
+  },
+  {
+    "achievementId": "ACH_WIN_ONLINE_GAME",
+    "name": "Win Online Match",
+    "description": "Win your first online match.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/41d383748ccb0c6ac80325ca3973089b1e919537.jpg"
+  },
+  {
+    "achievementId": "ACH_BIG_BUCKS",
+    "name": "Big Bucks",
+    "description": "Reach 100,000 Pool Nation Dollars",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/f39ffd0f22e339635ea4736d6c726c1d40305ba3.jpg"
+  },
+  {
+    "achievementId": "ACH_BIG_SPENDER",
+    "name": "Hey Big Spender",
+    "description": "Spend over 100,000 Pool Nation Dollars",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/7bc38d421364c627530a609133f81fd0831d154b.jpg"
+  },
+  {
+    "achievementId": "ACH_CLIMBING_LADDER",
+    "name": "Climbing the Ladder",
+    "description": "Reach level 5",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/166341b147605f635a7be4f451093f0b3a7378c4.jpg"
+  },
+  {
+    "achievementId": "ACH_JACK_ALL_TRADES",
+    "name": "Jack of All Trades",
+    "description": "Win a match in each of the game modes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/6952393dac2ac6fcaa61dcbf4d6f872a32bb60ea.jpg"
+  },
+  {
+    "achievementId": "ACH_SNOOKER_BREAK",
+    "name": "Breaking centuries",
+    "description": "Achieve a break of 100 or more in snooker",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/08abb68e8fa4f8e350e41d08d1606e27b8301b98.jpg"
+  },
+  {
+    "achievementId": "ACH_COMPLETE_TOUR",
+    "name": "Complete the Tour",
+    "description": "Win the final match of New York.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/8e70c173b3812142d57cc9f8f983311a28e475d3.jpg"
+  },
+  {
+    "achievementId": "ACH_TRICKSHOT_CHALLENGE",
+    "name": "Trickshot Triumph",
+    "description": "Complete a trickshot challenge",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/3a00f8e156be7415c7af7cd19a3ccb5e3ce3fc87.jpg"
+  },
+  {
+    "achievementId": "ACH_CHALLENGE",
+    "name": "Challenger",
+    "description": "Complete a daily challenge game.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/00e553a6d7eb2dd15ced7b7b588bc6395f773e3a.jpg"
+  },
+  {
+    "achievementId": "ACH_POOL_KING",
+    "name": "Pool King",
+    "description": "Reach level 100",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/d6eefe33b49fa2a1df69323cfba0a53febdc6e88.jpg"
+  },
+  {
+    "achievementId": "ACH_COOL_CUCUMBER",
+    "name": "Cool Cucumber",
+    "description": "Play a match with custom rules",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/dd2fdca7364e3647b552a5c1e7cf2c38e94dd637.jpg"
+  },
+  {
+    "achievementId": "ACH_BLINDSIGHT",
+    "name": "Blind Sighted",
+    "description": "Win a match with no aiming aid",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/b5ef6d11b3fe25493773b5bc05d6429a64e1637d.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_NOVICE",
+    "name": "Zen Novice",
+    "description": "Achieve a time of 3 mintues in endurance.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/2045164e93b5e39f507eff9fc7212b7beff7a900.jpg"
+  },
+  {
+    "achievementId": "ACH_POOL_PRO",
+    "name": "Pool Pro",
+    "description": "Reach level 50",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/7ae680adc67c3757f6343d1e4b01c0abf6bcfe30.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_MASTER",
+    "name": "Zen Master",
+    "description": "Achieve a time of 12 minutes in endurance.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/ede0788325a76261f1e8c69786263f81cc22cbc9.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_ROOKIE",
+    "name": "Zen Rookie",
+    "description": "Achieve a time of 6 minutes in endurance.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/8c36ecc8e484a54eda6761d2a805808039a34899.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_EXPERT",
+    "name": "Zen Expert",
+    "description": "Achieve a time of 9 minutes in endurance.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/b27674cc13f237a5ac2fd90bbe4d1a4052f90475.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_NOVICE_NOAIM",
+    "name": "Zen Novice - No Aim",
+    "description": "Achieve a time of 3 minutes in endurance without an aiming aid.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/263e0bd912a9bbcf1fa8f68ae0b9a42eb1d59f83.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_ROOKIE_NOAIM",
+    "name": "Zen Rookie - No Aim",
+    "description": "Achieve a time of 6 minutes in endurance wihtout an aiming aid.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/cd63499a7ac8069161f452e0af398b707035ee17.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_EXPERT_NOAIM",
+    "name": "Zen Expert - No Aim",
+    "description": "Achieve a time of 9 minutes in endurance without an aiming aid.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/33090e17849c925bf19c92c4016b1e6ab691d78c.jpg"
+  },
+  {
+    "achievementId": "ACH_ZEN_MASTER_NOAIM",
+    "name": "Zen Master - No Aim",
+    "description": "Achieve a time of 12 minutes in endurance wihtout an aiming aid.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/d7be1b09546bbc2503c13142afbb2ff6217fb849.jpg"
+  },
+  {
+    "achievementId": "ACH_HAWAII",
+    "name": "Aloha!",
+    "description": "Play a match in Hawaii",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/1818861e1228ad4383bd1ec7c7140fd4a149a46f.jpg"
+  },
+  {
+    "achievementId": "ACH_SWEDEN",
+    "name": "How About Those Meatballs?",
+    "description": "Play a match in Sweden",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/a2c8c9b59acd7bda996ff403e1fb0d6cefb53353.jpg"
+  },
+  {
+    "achievementId": "ACH_SANFRAN",
+    "name": "That Bridge Isn\u0027t Gold!",
+    "description": "Play a match in San Francisco",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/d46ac7946494810cb44ed7844013e09acbacac39.jpg"
+  },
+  {
+    "achievementId": "ACH_MANCHESTER",
+    "name": "Champagne Supernova",
+    "description": "Play a match in Manchester",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/864bd5f71a4f537ddbe959641a6014c9e74d3dbb.jpg"
+  },
+  {
+    "achievementId": "ACH_NEWYORK",
+    "name": "The Big Apple",
+    "description": "Play a match in New York",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/9eaf9e7e4085cb53a54205232a6087d26a3a1fe5.jpg"
+  },
+  {
+    "achievementId": "ACH_JAPAN",
+    "name": "Tokyo Drift",
+    "description": "Play a match in Japan",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/37e0a61abc891a6e15d38c8a096cda2300ff4804.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE10",
+    "name": "First Promotion!",
+    "description": "Promotion from League 10",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/1a808ed9909d80e0f5c313d7e1a165f1cd8d181a.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE9",
+    "name": "Leaving The Rookies Behind!",
+    "description": "Promotion from League 9",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/9567cd7afee8f0ff42de94182c667457961591d3.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE8",
+    "name": "It\u0027s Not The Cue, It\u0027s You!",
+    "description": "Promotion from League 8",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/bc1af02d7cdddd0e98f2d8e822166eb155eea695.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE7",
+    "name": "Winning is a Habit",
+    "description": "Promotion from League 7",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/b9ce11dfee99b1b2476087f765ce80846995d156.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE6",
+    "name": "Getting Good With Those Balls!",
+    "description": "Promotion from League 6",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/83dd688ec93b424cea5dd4d4693b5c7e5f541b46.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE5",
+    "name": "Half Way There!",
+    "description": "Promotion from League 5",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/65559da9ea7de7c11377d7b0ea3bfe4a026920a4.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE4",
+    "name": "Stroke It, Don\u0027t Poke It",
+    "description": "Promotion from League 4",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/9420c78cb025b86d4b585a77e2ffa04094354c93.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE3",
+    "name": "Well On Your Way Now!",
+    "description": "Promotion from League 3",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/d7bf732409f64f9a1aa8c0d00d819d4df572335d.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE2",
+    "name": "Playing With The Big Leagues!",
+    "description": "Promotion from League 2",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/ec7f7b2cafea2e0674968b8baf0ff4beadbf82ed.jpg"
+  },
+  {
+    "achievementId": "ACH_LEAGUE1",
+    "name": "Stay Modest...",
+    "description": "Win All Leagues",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/314000/da7140a2c62b7db8d2c1ff5694e8761f2b327e78.jpg"
+  }
+]
