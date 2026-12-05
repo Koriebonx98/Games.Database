@@ -1,0 +1,302 @@
+[
+  {
+    "achievementId": "EARN_A_WINGED_DAGGER",
+    "name": "Earn a Winged Dagger",
+    "description": "Complete \u0027F.N.G.\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/a2e756f9ac1d56e3500197525f5463a8e725b80e.jpg"
+  },
+  {
+    "achievementId": "MAKE_THE_JUMP",
+    "name": "Make the Jump",
+    "description": "Infiltrate a cargo ship.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/75eb0b3c4e49855f77d90e66f17f1e6dc509e23d.jpg"
+  },
+  {
+    "achievementId": "DANCING_IN_THE_DARK",
+    "name": "Dancing in the Dark",
+    "description": "Kill the power.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/6bf1a5f6da0d08a5aef7403f61907ffec50e9f52.jpg"
+  },
+  {
+    "achievementId": "SAVE_THE_BACON",
+    "name": "Save the Bacon",
+    "description": "Protect \u0027War Pig\u0027, the Abrams tank.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/f8779bf1240472d6c0376db98a2068bf33d566cf.jpg"
+  },
+  {
+    "achievementId": "DEATH_FROM_ABOVE",
+    "name": "Death From Above",
+    "description": "Operate an AC-130 gun ship.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/7ad946be6b3e061275adb2010aa6b3451dbe6fd4.jpg"
+  },
+  {
+    "achievementId": "WRONG_NUMBER",
+    "name": "Wrong Number",
+    "description": "Find Al-Asad\u0027s safehouse.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/29ce6dea0d94a6d10757c245f541ba1f0083a09d.jpg"
+  },
+  {
+    "achievementId": "PIGGYBACK_RIDE",
+    "name": "Piggyback Ride",
+    "description": "Carry Cpt. MacMillan to safety.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/6c77878249c94e8eca2c21720933b5c6e931efa8.jpg"
+  },
+  {
+    "achievementId": "DESPERATE_MEASURES",
+    "name": "Desperate Measures",
+    "description": "Corner Zakhaev\u0027s Son.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/addc374e549549c49537b108bde193c40a9da347.jpg"
+  },
+  {
+    "achievementId": "CAMPAIGN_COMPLETE",
+    "name": "Win the War",
+    "description": "Complete the game on any difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/06689357a50c79b65874caba07b7c67a09fe7e94.jpg"
+  },
+  {
+    "achievementId": "LOOK_SHARP_ACH",
+    "name": "Look Sharp",
+    "description": "Find 15 enemy intel items.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/ed5a9cec134f7ea709cbba6811ac74090c1ca56f.jpg"
+  },
+  {
+    "achievementId": "EYES_AND_EARS_ACH",
+    "name": "Eyes and Ears",
+    "description": "Find 30 enemy intel items.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/d89cf6e4de9a0e15c03cb66fede836d6b051ffab.jpg"
+  },
+  {
+    "achievementId": "DOWN_BOY_DOWN",
+    "name": "Down Boy Down",
+    "description": "Survive a dog attack.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/f4ff73e74b76a7e68530825d7aea4886441c166f.jpg"
+  },
+  {
+    "achievementId": "NEW_SQUADRON_RECORD",
+    "name": "New Squadron Record",
+    "description": "Complete the cargo ship mockup in less than 19 seconds.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/fd0101cbaf96aac0f6832dcb76323f2b459cf5e8.jpg"
+  },
+  {
+    "achievementId": "RESCUE_ROYCEWICZ",
+    "name": "Rescue Roycewicz",
+    "description": "Save Pvt. Roycewicz on the stairs.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/3fe5144fb572f6947bdafecaf5ec10e9e022d28a.jpg"
+  },
+  {
+    "achievementId": "YOUR_SHOW_SUCKS",
+    "name": "Your Show Sucks",
+    "description": "Destroy all the TVs showing Al-Asad\u0027s speech.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/59c90e31751f008725b2f1c8801e5cb5b59bf011.jpg"
+  },
+  {
+    "achievementId": "MAN_OF_THE_PEOPLE",
+    "name": "Man of the People",
+    "description": "Save the farmer.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/e3c4f8aabacc0fccfbc2a2a8139f1f9efeee2002.jpg"
+  },
+  {
+    "achievementId": "STRAIGHT_FLUSH",
+    "name": "Straight Flush",
+    "description": "Kill 5 enemies with one shot while in the AC-130 gunship.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/fd3cfc462cb0acf32146f9c4dfc1b71bca10d577.jpg"
+  },
+  {
+    "achievementId": "GHILLIES_IN_THE_MIST",
+    "name": "Ghillies In The Mist",
+    "description": "Complete \u0027All Ghillied Up\u0027 without alerting any enemies.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/04b375ddcd58ea5b2a8e0d05aa035b10eb7c99c9.jpg"
+  },
+  {
+    "achievementId": "MILE_HIGH_CLUB",
+    "name": "Mile High Club",
+    "description": "Sky dive to safety on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/27e59aba60bae4a7eef6975357efcdcf32387dab.jpg"
+  },
+  {
+    "achievementId": "NO_REST_FOR_THE_WEARY",
+    "name": "No Rest for the Weary",
+    "description": "Stab an injured crawling enemy.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/a68d1dbba5ce0bfaca1f6f0d029f91541e194535.jpg"
+  },
+  {
+    "achievementId": "DEEP_AND_HARD",
+    "name": "Deep and Hard",
+    "description": "Complete the game on Hardened or Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/cdb1c93b18551461f35651091b622053b7a64f6e.jpg"
+  },
+  {
+    "achievementId": "THE_PACKAGE",
+    "name": "The Package",
+    "description": "Complete \u0027Crew Expendable\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/8902b9cc2ae99a6cf257c6be47cc48b0bbb1ac83.jpg"
+  },
+  {
+    "achievementId": "THE_RESCUE",
+    "name": "The Rescue",
+    "description": "Complete \u0027Blackout\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/8f10b895decd9faf19094240100aa40fc6cc83fd.jpg"
+  },
+  {
+    "achievementId": "THE_SEARCH",
+    "name": "The Search",
+    "description": "Complete \u0027Charlie Don\u0027t Surf\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/7b4f2211d7d0e3126d1273e2f149c15bb1af7ece.jpg"
+  },
+  {
+    "achievementId": "THE_BOG",
+    "name": "The Bog",
+    "description": "Complete \u0027The Bog\u0027 and \u0027War Pig\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/23097aa9c0091437747d6ec9c4d4c91aef2c88b4.jpg"
+  },
+  {
+    "achievementId": "THE_ESCAPE",
+    "name": "The Escape",
+    "description": "Complete \u0027Hunted\u0027 and \u0027Death From Above\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/7d281212b276602912dd12163a7ff215cf8d3542.jpg"
+  },
+  {
+    "achievementId": "THE_FIRST_HORSEMAN",
+    "name": "The First Horseman",
+    "description": "Complete \u0027Shock and Awe\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/517fd6cb6dc8fb792f4b46c95b42496c2828d2a7.jpg"
+  },
+  {
+    "achievementId": "THE_SECOND_HORSEMAN",
+    "name": "The Second Horseman",
+    "description": "Complete \u0027Safehouse\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/200f9abd0749a53fc9ea1b5d1bb853def5627cf4.jpg"
+  },
+  {
+    "achievementId": "THE_SHOT",
+    "name": "The Shot",
+    "description": "Complete \u0027All Ghillied Up\u0027 and \u0027One Shot, One Kill\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/c1f87ae5bb32f63602f3d427334ef8b4fa6cb51f.jpg"
+  },
+  {
+    "achievementId": "THE_THIRD_HORSEMAN",
+    "name": "The Third Horseman",
+    "description": "Complete \u0027Heat\u0027 and \u0027The Sins of the Father\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/3dd2268cdd8e93d4aab0b6c13f0512618082bf01.jpg"
+  },
+  {
+    "achievementId": "THE_ULTIMATUM",
+    "name": "The Ultimatum",
+    "description": "Complete \u0027Ultimatum\u0027, \u0027All In\u0027, and \u0027No Fighting in the War Room\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/4f89b206b33c280cb0edaca6cf3ae71bd2df92de.jpg"
+  },
+  {
+    "achievementId": "THE_FOURTH_HORSEMAN",
+    "name": "The Fourth Horseman",
+    "description": "Complete \u0027Game Over\u0027 on Veteran difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/e921adb9ce324bef74066c9670da7e802d482f2b.jpg"
+  },
+  {
+    "achievementId": "DAREDEVIL",
+    "name": "Daredevil",
+    "description": "Kill an enemy while blinded by a flashbang in the single player campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/417092255f6bea61371e5cc9ed8d53cf91aa9482.jpg"
+  },
+  {
+    "achievementId": "ROADKILL",
+    "name": "Roadkill",
+    "description": "Kill 2 enemies by blowing up a car in the single player campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/ca021c9428d50882b553987feda7ba37861e810e.jpg"
+  },
+  {
+    "achievementId": "BIRD_ON_THE_GROUND",
+    "name": "Bird on the Ground",
+    "description": "Shoot down an enemy helicopter with an RPG in the single player campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/f6830661dbae8dfb94dcb2de7f7318ed78258dab.jpg"
+  },
+  {
+    "achievementId": "FOUR_OF_A_KIND",
+    "name": "Four of a Kind",
+    "description": "Kill 4 enemies in a row with headshots in the single player campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/2130d359656f43d4a41b39033a064eaa4fdc0fe2.jpg"
+  },
+  {
+    "achievementId": "THREE_OF_A_KIND",
+    "name": "Three of a Kind",
+    "description": "Kill 3 enemies in a row with your knife in the single player campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/4007e8da14723aed13d49208cbb01d70710fae46.jpg"
+  },
+  {
+    "achievementId": "TIME_PARADOX",
+    "name": "Time Paradox",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/c51059caa3cb50737397bd1583a5a3e97083d688.jpg"
+  },
+  {
+    "achievementId": "WEAPON_MASTER_ACH",
+    "name": "Weapon Master",
+    "description": "Get a kill with each type of handheld gun, explosive and launcher in the single player campaign.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/99b6dfadf1cb85395e1f8cd4a749bad4f3026b1c.jpg"
+  },
+  {
+    "achievementId": "FLYSWATTER",
+    "name": "Flyswatter",
+    "description": "Destroy 8 enemy helicopters in\u00A0\u0027Heat\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/992b9932773fef09cc53dcba2a0c9f09457dc68a.jpg"
+  },
+  {
+    "achievementId": "DESERT_STORM",
+    "name": "Desert Storm",
+    "description": "Find the Desert Eagle in\u00A0\u0027Crew Expendable\u0027\u00A0and kill 5 enemies with it.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/a0f180a45d8f044d454a670e051d64ccc29d11ea.jpg"
+  },
+  {
+    "achievementId": "MASTER_NINJA",
+    "name": "Master Ninja",
+    "description": "Complete any level using only the knife to kill enemies.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/53d7cd698db36a3ce672dcde2106c0b441208f18.jpg"
+  },
+  {
+    "achievementId": "DOGS_I_HATE_DOGS_ACH",
+    "name": "Dogs. I Hate Dogs.",
+    "description": "Kill 20 attack dogs with a knife.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/cf04a74f454f7726b0a380e613dd9264418af51d.jpg"
+  },
+  {
+    "achievementId": "THE_MAN_IN_THE_HIGH_TOWER",
+    "name": "The Man in the High Tower",
+    "description": "Find and use the hidden cache in\u00A0\u0027Heat\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/6551154ee5d26c9239733c01eba1ec3e44839798.jpg"
+  },
+  {
+    "achievementId": "FEEL_THE_HEAT",
+    "name": "Feel the Heat",
+    "description": "Kill all 4 tanks on the overpass with the Javelin missile in\u00A0\u0027The Bog\u0027.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/90f2a797eaa19de4f34ae2377d6b245eb795b067.jpg"
+  },
+  {
+    "achievementId": "RETRO_SHOOTER",
+    "name": "Retro Shooter",
+    "description": "Complete any level without reloading your weapon (excluding\u00A0\u0027The Coup\u0027\u00A0and\u00A0\u0027Aftermath\u0027).",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/7edc2a627d7edefdd8f05e79246823e8f7e9b0a4.jpg"
+  },
+  {
+    "achievementId": "BEST_OF_THE_BEST",
+    "name": "Best of the Best",
+    "description": "Beat IW best time on the Ship Training course in\u00A0\u0027F.N.G.\u0027\u00A0(15.1 sec).",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/174932a7179d5e6c77394cdc459deef6a91a2867.jpg"
+  },
+  {
+    "achievementId": "MAN_VERSUS_MACHINE",
+    "name": "Man versus Machine",
+    "description": "Alert the enemy helicopter in\u00A0\u0027All Ghillied Up\u0027\u00A0and take it down.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/2d15d21c9d3273b52e040bf37e9dac5e5dd21278.jpg"
+  },
+  {
+    "achievementId": "REINFORCEMENT_DENIED",
+    "name": "Reinforcement Denied",
+    "description": "Kill at least 3 rappelling enemies in a single rope.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/a49445c38a11ad1886918ee70394703ab7573849.jpg"
+  },
+  {
+    "achievementId": "EXPLOSION_MAN",
+    "name": "Explosion Man",
+    "description": "Kill 20 enemies with explosives in a single level.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/393080/b61929726ead00c3e2138ace525bc6429a32c2c9.jpg"
+  }
+]
