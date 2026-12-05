@@ -1,0 +1,32 @@
+[
+  {
+    "achievementId": "ACH_WIN_ONE_GAME",
+    "name": "Winner",
+    "description": "Win one game.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/480/winner.jpg"
+  },
+  {
+    "achievementId": "ACH_WIN_100_GAMES",
+    "name": "Champion",
+    "description": "Win 100 games.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/480/champion.jpg"
+  },
+  {
+    "achievementId": "ACH_TRAVEL_FAR_ACCUM",
+    "name": "Interstellar",
+    "description": "Accumulate one mile of distance.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/480/interstellar.jpg"
+  },
+  {
+    "achievementId": "ACH_TRAVEL_FAR_SINGLE",
+    "name": "Orbiter",
+    "description": "Travel 500 feet in one life.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/480/orbiter.jpg"
+  },
+  {
+    "achievementId": "NEW_ACHIEVEMENT_0_4",
+    "name": "NEW_ACHIEVEMENT_NAME_0_4",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/480/bb6aa45b43bcb6ad1babe9fd5308d20203a975eb.jpg"
+  }
+]
