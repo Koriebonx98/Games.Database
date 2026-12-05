@@ -1,0 +1,22 @@
+{
+  "Platform": "PC",
+  "Title": "Trees Hate You",
+  "TitleID": "4171850",
+  "Description": null,
+  "StorePageUrl": "https://store.steampowered.com/app/4171850/",
+  "Store": "Steam",
+  "StoreId": "4171850",
+  "AppId": 4171850,
+  "Meta": {
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4171850/library_600x900.jpg",
+    "background_images": [
+      "https://cdn.cloudflare.steamstatic.com/steam/apps/4171850/library_hero.jpg"
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "release_date": "2026"
+  },
+  "SubmittedUtc": "2026-12-05T22:40:47.5259845Z"
+}
