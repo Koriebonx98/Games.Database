@@ -1,0 +1,452 @@
+[
+  {
+    "achievementId": "COMPLETE_STORYEVENT1",
+    "name": "404: Xandar Not Found",
+    "description": "Complete \u0027\u0027No Eson of Mine\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/300294c31e640ce1c0c4442d6919f87028ffc40b.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT2",
+    "name": "No More Tomorrows",
+    "description": "Complete \u0027\u0027Avenger\u0027s World Tour\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/2116900877f9769222f3c412667f7f43b8f309b3.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT3",
+    "name": "None Shall Pass",
+    "description": "Complete \u0027\u0027Castle Hassle\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/1e0c48d0e1fdd0588bc582404be0467d2b290b29.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT4",
+    "name": "The Klaws Are Out",
+    "description": "Complete \u0027\u0027What\u0027s Klaw\u0027s is Mined\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/03ee2384250c04fd488de6cf498090bcf68fcd6c.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT5",
+    "name": "Live and Let Fly",
+    "description": "Complete \u0027\u0027Hydra Hijinks\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/00b2c7a6595814fb0f7b23ec2358570d40a3c4a1.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT6",
+    "name": "Circus of Crime, Doesn\u0027t Pay!",
+    "description": "Complete \u0027\u0027High-Noon Saloon\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/bfa7e8b441806c503de5a3e937db25a1ac14ebd6.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT7",
+    "name": "Ash-gard",
+    "description": "Complete \u0027\u0027Surtur-n Doom\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/4ce038ed6244947e9dd579428bf7981ddfb066ba.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT8",
+    "name": "Searching the Sanctum",
+    "description": "Complete \u0027\u0027Rune to Manoeuvre\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/9aa67b59aec0f3b51b39ccd14af9bb3296507425.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT9",
+    "name": "A Bridge too Noir",
+    "description": "Complete \u0027\u0027Noir Night-Mayor\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/5b0325deb04b4905a96119bbac1e53a0c9a7a593.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT10",
+    "name": "How Now Shou-Lao",
+    "description": "Complete \u0027\u0027K\u0027un-Lun Konundrum\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/560f19b1c741c7cc10413c6d026ab1fd29f0e7ce.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT11",
+    "name": "Carnom-Nom-Nom-Nom",
+    "description": "Complete \u0027\u0027Symbiote Surprise\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/bbace1ab201efadcecc11b94dd5b41ca7711b446.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT12",
+    "name": "Once, Twice, Kree Times a Sentry",
+    "description": "Complete \u0027\u0027Kree-search and Development\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/0b6cc572981a3d1271ba3650b3c782aef98aad12.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT13",
+    "name": "A Family Feud",
+    "description": "Complete \u0027\u0027Inhuman Nature\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/7625c0e66eb4918ffb61ca74e7cb5298deecb32d.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT14",
+    "name": "Hala from the other side",
+    "description": "Complete \u0027\u0027Hala, is it Kree You\u0027re Looking For?\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/de5d0c700aa347adda38795b1d7e45c82209d73b.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT15",
+    "name": "He\u0027s a friend from work",
+    "description": "Complete \u0027\u0027Red King Revelation\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/17838f4435ac65b1a61da9e706d062e3f8958e5f.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT16",
+    "name": "Commotion in the Ocean",
+    "description": "Complete \u0027\u0027Torg-nado\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/ea969bd2fd0b0300e6bd5dabc647e0c50326f840.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT17",
+    "name": "I want my Mummy",
+    "description": "Complete \u0027\u0027I Sphinx We Have A Problem\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/17106363201f165150583bb39bf828b1d7d1dee9.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT18",
+    "name": "EGO the LEGO Planet",
+    "description": "Complete \u0027\u0027The Road to Knowhere\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/6a48a5f6434ecb641f1bf4320cbde21d8457960c.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT19",
+    "name": "By A Horse\u0027s Hair...",
+    "description": "Complete \u0027\u0027On Board The Sword\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/867deb9d101c85cbeee9b36ac12c71cafcb71d05.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORYEVENT20",
+    "name": "Kang\u0027s for the Memories",
+    "description": "Complete \u0027\u0027Out of Time\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/74e645a1e1daded0006ad84d0665308fc8aacf39.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_STORY",
+    "name": "Kang, the Conquered",
+    "description": "Complete the story",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/7108ecf3dff5d12138ec1faa2132e1f6c952796a.jpg"
+  },
+  {
+    "achievementId": "RESCUE_ALL_PERIL",
+    "name": "A Hero\u0027s Job Is Never Easy",
+    "description": "Rescue all Peril Characters",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/7865261f701c247a9d060b02b812a4906f422763.jpg"
+  },
+  {
+    "achievementId": "TRUEHERO_EVERY_LEVEL",
+    "name": "Don\u0027t Stop, Believer!",
+    "description": "Obtain \u0027True Believer\u0027 in every level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/3dbff04be4baa61ab5091cfd6c73a969c0a90689.jpg"
+  },
+  {
+    "achievementId": "UNLOCK_ALL_MINIKIT_COMICS",
+    "name": "Comic Book Collector",
+    "description": "Unlock and view all Minikit comics",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/543eb29038a79dc7c8f1551930533154e5c8e047.jpg"
+  },
+  {
+    "achievementId": "COLLECT_ALL_GOLDBRICKS",
+    "name": "Another Gold Brick in the Wall",
+    "description": "Collect all Gold Bricks",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/2226f7dd3491dc3a4f8fdb27df63bcf35ffccce9.jpg"
+  },
+  {
+    "achievementId": "UNLOCK_ALL_CHARACTERS",
+    "name": "The Inhabitants of Chronopolis",
+    "description": "Purchase all characters",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/47bf9f2fbba0a56a2614acccf61f2cbabace3c56.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ALL_QUESTS",
+    "name": "Journey through time and space",
+    "description": "Complete all quests in Chronopolis",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/d3651313d503d1a16d8fd142195714b48b9ee708.jpg"
+  },
+  {
+    "achievementId": "ACHIEVE_100_PERCENT",
+    "name": "\u0027Nuff Said",
+    "description": "Witness the 100% LEGO Stud Fountain",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/10917db8008e32ff690d22e41d833e451df8cc90.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ALL_RACES_CHRONOPOLIS",
+    "name": "Time Waits For No Kang",
+    "description": "Complete all races in Chronopolis",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/06f8f87e2579cc95e7b113e4a569e49657192cdd.jpg"
+  },
+  {
+    "achievementId": "UNLOCK_GWENPOOL",
+    "name": "Hello World!",
+    "description": "Collect Gwenpool",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/edb28fcf8d5f60c05c70886845fad0d004ba99e9.jpg"
+  },
+  {
+    "achievementId": "DEFEAT_30_ENEMIES_WITH_BLACKNIGHT",
+    "name": "\u0027Tis but a scratch!",
+    "description": "Defeat 30 enemies using The Black Knight (Nathan Garrett)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/9a882049f84706b9d29e41bb3d51e37657868e72.jpg"
+  },
+  {
+    "achievementId": "HAVE_CAPTAINAMERICAS_IN_PARTY",
+    "name": "Bicentennial Battles",
+    "description": "Have various Captain America characters join forces in a single party",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/4f5a50981fc091de1032d353ef4c00d5dcc891ee.jpg"
+  },
+  {
+    "achievementId": "SMASH_200_VEHICLES",
+    "name": "Road Rage 2",
+    "description": "Smash 100 vehicles",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/b3bc27706e985e9d3a2108857746ad3c016d1b98.jpg"
+  },
+  {
+    "achievementId": "GROOT_AND_BABY_GROOT",
+    "name": "We are Groot",
+    "description": "Have Groot and Groot (Small) in a party",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/654f1e59147c421412dfe56577ef184676469205.jpg"
+  },
+  {
+    "achievementId": "MORBIUS_CAPWOLF_TRITON_LIVINGMUMMY",
+    "name": "Monster Squad",
+    "description": "Have Morbius, Cap-Wolf, Triton and The Living Mummy in a party",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/bece90c79fe9dc21186c20e813d926fdec94949c.jpg"
+  },
+  {
+    "achievementId": "100_WITH_HULKGLADIATOR",
+    "name": "Are You Not Entertained?",
+    "description": "Destroy 100 enemies as Hulk (Thor: Ragnarok)",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/71103bd49e3b2043bf6aaff01691557eec556b58.jpg"
+  },
+  {
+    "achievementId": "FINGFANG_IN_CHRONOCON",
+    "name": "Fin Fang Fanboy",
+    "description": "Play as Fin Fang Foom in \u0027\u0027Defying Conventions\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/aff528dfb69215012b51fa123c6536f6b1abfe08.jpg"
+  },
+  {
+    "achievementId": "PLAY_CAPTURE_INFINITY_STONES_GRANDMASTER",
+    "name": "Grandmaster Greetings",
+    "description": "Play \u0027\u0027Capture the Infinity Stone\u0027\u0027 in \u0027Grandmaster Mode\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/bfa189d5b55e14166cf989b81dd1ef4a5c25c505.jpg"
+  },
+  {
+    "achievementId": "CREATE_CUSTOM_SUPERHERO",
+    "name": "Operation: Rebirth",
+    "description": "Create a custom superhero",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/bc4ae3de8e11f10b553442e905b86af1594c2deb.jpg"
+  },
+  {
+    "achievementId": "MULTIPLE_KANGS_IN_PARTY",
+    "name": "The Council of Kangs",
+    "description": "Have multiple Kangs in a party",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/1a317c112b3a767a8ad2a83ff6c9bf4f02d4e23d.jpg"
+  },
+  {
+    "achievementId": "ANCIENT_EGYPT_AS_KANG",
+    "name": "Back to where it all began",
+    "description": "Explore Ancient Egypt as Kang",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/0ccc24b9d82595c37b29cd373de6258de51f2897.jpg"
+  },
+  {
+    "achievementId": "COSMO_AND_LOCKYAW",
+    "name": "Dog Meet Dog",
+    "description": "Have Cosmo and Lockjaw in a party",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/a810b34157f456b4b1276815655c00ed646a9bf5.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_10_CHALLENGES",
+    "name": "Challenge Accepted",
+    "description": "Complete 10 challenges in Chronopolis",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/c521b1f900476e649df4a7ea3505fc0580143949.jpg"
+  },
+  {
+    "achievementId": "SELFIE_WITH_ESON",
+    "name": "Celestial Selfie",
+    "description": "Take a selfie with Eson the Searcher in \u0027\u0027No Eson of Mine\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/5a9707cd78bfe9be15a86d3e072fc8d1e3d30ae6.jpg"
+  },
+  {
+    "achievementId": "MAKE_5_DANCE",
+    "name": "Dancing in the Moon Knight",
+    "description": "Activate dance mode and make 5 characters dance",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/d8414383d8d427a197bc0af73ba2d07f5e0b80a0.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_GOTG2",
+    "name": "The Galaxy Won\u0027t Save Itself",
+    "description": "Complete \u0027Awesome Mix Vol. 2\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/3feac859a96bed9cd1a04838d7cb0146989d32d3.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_GOTG2_MINIKITS",
+    "name": "You Wanna Buy Some Minikits?",
+    "description": "Complete the \u0027Awesome Mix Vol. 2\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/0a8dffa53fa010b674dde8532f90ae4a5df96231.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_GOTG2_TRUEBELIEVER",
+    "name": "I did it because I wanted to",
+    "description": "Complete the \u0027Awesome Mix Vol. 2\u0027 level after achieving True Believer status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/641856f36e52d92660bfc6ef3e028b5eb07d51bc.jpg"
+  },
+  {
+    "achievementId": "GOTG2_GROOT_MR_BLUE",
+    "name": "Happy Roots",
+    "description": "Play as Groot until Mr Blue Sky stops playing",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/beaaf3d2e53ec3a47a13a94a1d77cc210ae2de4f.jpg"
+  },
+  {
+    "achievementId": "GOTG2_BATTERY_HIT",
+    "name": "Thousands of units a piece",
+    "description": "Damage the Abilisk using the Anulax batteries",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/3fda52767d7aa7d49918311db021d44e28bd583e.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_BLACKPANTHER",
+    "name": "A Great Rescue, Or Only A Drill?",
+    "description": "Complete \u0027\u0027Welcome to the Jungle\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/1041641c257bd40ffbe8cfd09b0b377998625344.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_BLACKPANTHER_MINIKITS",
+    "name": "All Of Them? Are You Shur-i?",
+    "description": "Complete the \u0027Welcome to the Jungle\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/014d4d9a84e593c7eb0939cdea34ce664602a61b.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_BLACKPANTHER_TRUEBELIEVER",
+    "name": "Hero. Legend. King.",
+    "description": "Complete the \u0027Welcome to the Jungle\u0027 level after achieving True Believer status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/44c1ca64ad70c1b227daf9c34371ed4a07fe2350.jpg"
+  },
+  {
+    "achievementId": "BLACKPANTHER_MODOK_MODAM",
+    "name": "Me Tarleton, You Jayne",
+    "description": "Set both Free Play characters as M.O.D.O.K. and M.O.D.A.M. in the \u0027Welcome to the Jungle\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/a1d184b4fa28d4fb4000940b81525b8818550dbf.jpg"
+  },
+  {
+    "achievementId": "BLACKPANTHER_RHINO_HIT",
+    "name": "You Cannot Be Rhino-Serious!",
+    "description": "Get killed by the Rhino Mech",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/d959b88226ae7af1e7b2375a59ec7e27b54bcfcb.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_CLOAK_AND_DAGGER",
+    "name": "Only the Beginning...",
+    "description": "Complete \u0027\u0027Double Trouble\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/3e3d383a7180612ccb2c8838455b52ffbb043b4f.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_CLOAK_AND_DAGGER_MINIKITS",
+    "name": "Under the Cloak of Darkness",
+    "description": "Complete the \u0027Double Trouble\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/0a66f710bc301c1012ba956a87f3bc16bf434b99.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_CLOAK_AND_DAGGER_TRUEBELIEVER",
+    "name": "In the Light of Darkness",
+    "description": "Complete the \u0027Double Trouble\u0027 level after achieving True Believer status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/048723e1021099608ee3be2dfe9a5a23b1f2a89f.jpg"
+  },
+  {
+    "achievementId": "CLOAKANDDAGGER_DOUBLE_NEGATIVE",
+    "name": "A Double Negative",
+    "description": "Set both Free Play characters as Mister Negative in the \u0027Double Trouble\u0027 level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/d1a166cb7404a1ec04beff5c82b4aa49f0e0be94.jpg"
+  },
+  {
+    "achievementId": "CLOAKANDDAGGER_DOUBLE_EDGED_DAGGER",
+    "name": "Double Edged Dagger",
+    "description": "Defeat 20 enemies in the \u0027Double Trouble\u0027 level as Dagger",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/fc37cbc6a43a3bbb9786e78b12e34ef5013d9e52.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_RUNAWAYS",
+    "name": "How do you pilot this thing?",
+    "description": "Complete \u0027\u0027The Great Escape\u0027\u0027",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/46d42ade4dc5349aeb4a12724f7ed31b55c27b46.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_RUNAWAYS_MINIKITS",
+    "name": "Pride and Joy",
+    "description": "Complete the \u0027The Great Escape\u0027 level with all Minikits unlocked",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/95ec328e41932884e961ac6f8e582ce18ea4922d.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_RUNAWAYS_TRUEBELIEVER",
+    "name": "Beats working for Val Rhymin",
+    "description": "Complete the \u0027The Great Escape\u0027 level after achieving True Believer status",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/47072569d6e20e9be8a079c1da8f12a15e05edde.jpg"
+  },
+  {
+    "achievementId": "RUNAWAYS_SENTRIES_KILLED",
+    "name": "Tougher Than She Looks...",
+    "description": "Defeat both enemies in the \u0027The Great Escape\u0027 level with Molly Hayes",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/21cb88183f36971100b8241793b704d8c517fb1f.jpg"
+  },
+  {
+    "achievementId": "RUNAWAYS_DESTROY_SHADES",
+    "name": "Shades of The Gibborim",
+    "description": "Destroy both sets of sunglasses positioned on the Magic Trap Masks.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/c80c8064c3c9a068a25f8f03160674a5daafc4e1.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_INFINITY_WAR",
+    "name": "The King Awaits",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/4f82315086034985b5f62ab7e7d915174d000e54.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_INFINITY_WAR_MINIKITS",
+    "name": "Fine. I\u0027ll do it myself.",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/169ab6e9331a9afec4341d5735efb6222a118cf3.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_INFINITY_WAR_TRUEBELIEVER",
+    "name": "A Fitting Tribute",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/ae6bc4c83e60c2206ecf3db197eaff17b5a3066b.jpg"
+  },
+  {
+    "achievementId": "INFINITY_WAR_THANOS_DO_US_PART",
+    "name": "Until Thanos Do Us Part",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/cb23296654656f288ca02749e7ade392844d2d11.jpg"
+  },
+  {
+    "achievementId": "INFINITY_WAR_MAD_TITAN",
+    "name": "The Mad Titan",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/e848e5ec470ce374f90031ed330533a264eeb7b9.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ANTMAN",
+    "name": "A Giant-Man Among Insects",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/67947addd59f91b01c1c48f45b963a6549a9b5d6.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ANTMAN_MINIKITS",
+    "name": "Eggs-traordinary Eggs-ploration",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/8d39d014e122e1701565c6b5f3816f7bfcc1a86a.jpg"
+  },
+  {
+    "achievementId": "COMPLETE_ANTMAN_TRUEBELIEVER",
+    "name": "Ain\u0027t Just Chicken Feed",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/6aa906121a1b3a6f867d0a1a191771a44c5c0f5e.jpg"
+  },
+  {
+    "achievementId": "ANTMAN_WASPS_NEST",
+    "name": "Stirring Up A Wasps\u0027 Nest",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/621d50790d04d6c8dbe95f9493defb8fe9c7fc9d.jpg"
+  },
+  {
+    "achievementId": "ANTMAN_EGGMEN",
+    "name": "Fried Eggmen, Sunny Side Singed",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/647830/a81845a1cd2b7027c98ad041b44283d96bfbf057.jpg"
+  }
+]
