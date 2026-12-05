@@ -1,0 +1,731 @@
+[
+  {
+    "achievementId": "Achievement_1",
+    "name": "You Got Skills",
+    "description": "Reach level 2.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c1e128a95fc3ac46b2eeb5e749b6f6e8a91041cc.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_2",
+    "name": "Star Bound",
+    "description": "Reach level 10.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cc5264fcbfc184d1c2a74e0375ff9b63ae514429.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_3",
+    "name": "Vaulting Your Way To The Top",
+    "description": "Reach level 25.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/fe244de65cb6dd4762984afce5cfceabc200df69.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_4",
+    "name": "Biggest Badass In The Borderlands",
+    "description": "Reach level 50.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5448028b896d9a4360e0abc6471e6aac00ca4502.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_5",
+    "name": "Bolt-Ons",
+    "description": "Unlock 10 Character Heads or Skins.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4661a30faeb37bb53a6646d4bf1478f9327f3c56.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_6",
+    "name": "Mechani-Cool",
+    "description": "Unlock 10 Vehicle Parts via hijacking.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/688f13ba3d86a1b67fc3c03f34030f8150923ea1.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_7",
+    "name": "Tips Appreciated",
+    "description": "Tip Moxxi.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/4fa2f74efaef0c7541e2f8d9830b226f64b502e8.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_8",
+    "name": "I Hope You Didn\u0027t Tea-bag",
+    "description": "Win a duel.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f10c0f74b4b223f0cfe16d68d11c971a0b22b1f6.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_9",
+    "name": "Stay Away From The Light",
+    "description": "Revive another player.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2d9216e6324f3cae93a6fbcc275f7da178af0f78.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_10",
+    "name": "Gun Pals!",
+    "description": "Send an item to a friend.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b8de674ad4ccb2885ff173596c8b1768cac7458e.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_11",
+    "name": "Dropping Loads",
+    "description": "Win a live grenade at a Slot Machine.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/74644bb234de625b7fe80e521e900d8fc3d7d9cc.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_12",
+    "name": "Good Against Remotes Is One Thing",
+    "description": "Get a perfect score at the Firing Range on any difficulty.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5e2d9f1ed48a42479886370a867e1b8df0726e47.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_13",
+    "name": "My Name Is Earl",
+    "description": "Buy 20 cosmetic items from Crazy Earl.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cba8bb0ceb868eeaa74e7d6bcf17d0f48692c65f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_14",
+    "name": "Tales From The Eridian Slab",
+    "description": "Decipher all of the Eridian Slabs.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b99eef0fbed070279d89e3c4358bd3cd83c84559.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_15",
+    "name": "Slaughterhouse 3",
+    "description": "Complete all the Circles of Slaughter.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/d95dcdab2f99033b769175db94392a19d124aa39.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_16",
+    "name": "A Hundred Names For Sand",
+    "description": "Discover all named locations on Pandora.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/91c491962e4c1f3844150b524627e12e169e8ad8.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_17",
+    "name": "Swamped",
+    "description": "Discover all named locations on Eden-6.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5b00d96948b169d95846b242aade921c2755de84.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_18",
+    "name": "City Slicker",
+    "description": "Discover all named locations on Promethea.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f3fffe1e954909547a3b072ac1a60c4aac4815f7.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_19",
+    "name": "Exoarchaeolo\u2014You Get The Gist",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/06a93118c349d13328a1e40bf7b072be13bb63dd.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_20",
+    "name": "Master Of All You Survey",
+    "description": "Discover all named locations.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5babbe20a009073ea29d7c001a9589aa96d43358.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_21",
+    "name": "\u00C0 La Carte",
+    "description": "Complete 20 Side Missions.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a9746b6ab1402b5f6ef502d5dacb18cb1122641c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_22",
+    "name": "Getting A Little On The Side",
+    "description": "Complete all Side Missions.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6093cc3f69497239090da29be67d5c4a344ebf69.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_23",
+    "name": "100-Proof",
+    "description": "Clear all the Eridian Proving Grounds.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c82996b5526341200286a8954647c4e8df8d0613.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_24",
+    "name": "Got Big Game",
+    "description": "Defeat all of Hammerlock\u0027s Legendary Hunts.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/59b522503bd8a1e8693e020f15ff756079a0fbbb.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_25",
+    "name": "Zer0ed In",
+    "description": "Defeat all of Zer0\u0027s Targets of Opportunity.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8b651d0d3a3344b062b89cf7f2cb2c647ee44947.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_26",
+    "name": "Barreled Right Over Them",
+    "description": "Kill an enemy with an exploding barrel.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6305092460caa062c0b88d5395483deb46b4740b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_27",
+    "name": "Feelin\u0027 A Little Stabby",
+    "description": "Kill an enemy, knifing them with a gun blade.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/9ea2f20f50d0a21a6b2cdb8dd2d2240a1613cff4.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_28",
+    "name": "Stick It To \u0027Em",
+    "description": "Kill two or more enemies with a single sticky grenade.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/701189a9685d596cc4989baa12a2370d0665a851.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_29",
+    "name": "On Fleek",
+    "description": "Equip purple-rated gear or better in every slot.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/aaab8116d5605e85b3fad8d9a302f0df06a5c560.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_30",
+    "name": "Rewards Card",
+    "description": "Earn a Loyalty Package from each weapon manufacturer.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/7179fd0e9b5ca91bd5e865961ff6ddeb1f17249a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_31",
+    "name": "Welcome To The Crimson Raiders",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/17f5329016d2413b4529fa59691a5401aaa7d9d4.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_32",
+    "name": "So Long, Pandora!",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/fcabd1404abdae1e2e4f9f4dc15c502d7ce35a5f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_33",
+    "name": "NOG It Off",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/8f1e01ec1ad1f3c7fed94e085b5af9bf200c1e6d.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_34",
+    "name": "I Mustache You A Question",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/bf2005db5bfaf9ad639ad86d63052fbdb1d82323.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_35",
+    "name": "Gone From My Sight",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/599c554eafc2132609461040eb55aac633dd3b1a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_36",
+    "name": "That Was Cold",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/aef1624b2c8d613853bb0450fa19ba9c73f3f579.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_37",
+    "name": "Heir To An Empty Castle",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ae5fc1985199f7af045634d1c9f19fcb8f439a4e.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_38",
+    "name": "Cross The Streamers",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/544966677904670c1e3f008eff07c445468b88b3.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_39",
+    "name": "Apocalypso!",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a0a5679f54b702b82a0a2d81d1826eae66016042.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_40",
+    "name": "I Am A Goddess, A Glorious Female Warrior",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/9c8b7a0d223d3dad59d0f03930f43646dcdc4f1c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_41",
+    "name": "Bye, Felicia!",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/952d5e58d19ca2f1780fe011456d410f429fb4b7.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_42",
+    "name": "Florida Man",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/ef5e5994a5f289c27fc5d2e8ee88cdfcaca80fff.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_43",
+    "name": "Stay Golden",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f9c426c01b6fed8184ad35ef8baf170914c8f1c3.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_44",
+    "name": "Damn, Gina",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/b240a30e93e20ac89a6662dda5693ab6d05ad8e5.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_45",
+    "name": "Ultimate Vault Hunter",
+    "description": "Unlock all Borderlands\u00AE 3 Achievements!",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/983b1e50eab9344a77098e395f27eaf49276dc8b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_46",
+    "name": "A Proper Hand-Off",
+    "description": "Complete mission \u201CAll Bets Off\u201D.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/1f9d1aec84f40a513fa95e509595eeaf7102e9e5.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_47",
+    "name": "Firebug",
+    "description": "Sabotage all statues for Ember.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/900eca253336b33e887b0bc32b41eb0f9f19a3b5.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_48",
+    "name": "Killer Look",
+    "description": "Complete the Mayor\u0027s outfit.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/82fa77fef53472e2caf2202d0001640b22e914b9.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_49",
+    "name": "Scovillain",
+    "description": "Destroy all of Mr. Torgue\u0027s hot sauces.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/23391d4380dfccd36844d5752c5f68cba032303f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_50",
+    "name": "Shoe Money Tonight",
+    "description": "Get a 21 in the blackjack minigame.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/41dc56c51263bf0d9f09cf016e3b3443b20990e1.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_51",
+    "name": "Don\u0027t Be A Stranger",
+    "description": "Return for a chat with the Clapstructor.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/68e9258c0f0cb997bd884af741f411766d551e78.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_52",
+    "name": "Who Collects The Collector?",
+    "description": "Defeat the wandering Debt Collector.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f12dfd30c418b9f22ecbeaea88b7fb41947c5471.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_56",
+    "name": "Good One, Babe",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c63027b09e17ce6e561c77de4ec5a7636c468275.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_57",
+    "name": "Industrious In The Face Of Cosmic Terror",
+    "description": "Complete all Crew Challenges and Side Missions on Xylourgos.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/076f153b98f6eb10e736e20c8240c6c9f659949f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_58",
+    "name": "Whispers On The Wind",
+    "description": "Collect all ECHO logs on Xylourgos.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a1f7574580bb3dd0bfd77d02f3b01cf37b9c4df9.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_59",
+    "name": "A Hunter, Through And Through",
+    "description": "Find and kill all four rare spawns.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/18f134071bf0a7f338b97dfb330ce36099d41793.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_60",
+    "name": "I\u0027m Floudering Up Here",
+    "description": "Listen to 25 fish jokes.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/918640f0009f2d9060e9e27a8f86dc475311eb48.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_53_Fixed",
+    "name": "Party\u0027s Still On!",
+    "description": "Find the party.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/6a6600d5a0e4dfa411d1a0dd627203beb857c822.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_54_Fixed",
+    "name": "Love Is The Fifth Dimension",
+    "description": "Marry your friends.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/42d3929fcb2454e6785ed27a6fe9af8f8a966eaa.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_55_Fixed",
+    "name": "Older Than The Trees",
+    "description": "Kill the Wendigo.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a3afcaed76b47a3127ea78ef5362c1d14bd43765.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_61",
+    "name": "How The West Was Done",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/62db76e60a59f58f42a4b287cbb181b6b2ca062b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_62",
+    "name": "That\u0027s Quite Challenging",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a564d8629ad6d43354f5a6438f05c165382a5f6e.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_63",
+    "name": "Helpful Hunter",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/2018a181287d381a07c52f3680ab847beba17717.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_64",
+    "name": "Stone Cold Killer",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/e8514a5937752659d35232adc13f7ed011b7f2c2.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_65",
+    "name": "It\u0027s A Wash",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c6b0d535eb2179bfe5773dd3b67f8dc3e5ccb15b.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_66",
+    "name": "Getting Off Track",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a67620e7fba36d7152f154cf93bf65a4d2c971e1.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_67",
+    "name": "Ruin On The Horizon",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f1c1bbdd98fd6311f1f15c403e063be5b04242e5.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_68",
+    "name": "Bounty: Hunted",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/95dcdd86c3717971cff5e1dd3b86c0f585cf7175.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_69",
+    "name": "Meat and Greet",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5c4fb6f12a8051c6c28a2e822cc5b0bf3341967a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_70",
+    "name": "The Blast and the Furious",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/666b44cae089729a64d45b01ea48532d6aec5776.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_71",
+    "name": "Brain Pain Train Slain",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/43e5668527d4703969bfbe5e85e46b2ad3aeaf22.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_72",
+    "name": "Trauma Center",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/f53ed4f5029da28e14129f889b6b886aaca407f1.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_73",
+    "name": "Red Wrath and Beyond",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/d5076489c39195fbd694eb0d60c8116a50e0126f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_74",
+    "name": "Ye Who Enter",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/0243d0bec6a4ed99670b2cf5fc29de4b39d3b625.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "Achievement_75",
+    "name": "Fustercluck Off",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/a96fba3223a9dce726abea4e83e6adc276d1fcbd.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_76",
+    "name": "In the Eye of a Murdercane",
+    "description": "Win a round of Arms Race.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/35da8205c54e52ea915d1eff9666c47d4b5a61f7.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_77",
+    "name": "Treat Yo Self",
+    "description": "Extract 100 pieces of gear from Arms Race.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/879be8d99935d05411007d4a9068ce8a17fb22aa.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_78",
+    "name": "Complex Made Simple",
+    "description": "Explore the entire Stormblind Complex.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/90bae5373363a400fcffe70c90fe6287fa5d36fd.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_79",
+    "name": "Demysteriouslierified",
+    "description": "Solve all murder mysteries for Ava\u0027s podcast.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/c9d690aad564e14a00ba27a8d18872bf53ef6c1f.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_80",
+    "name": "Blood Sucking Freak",
+    "description": "Defeat Hemovorous the Invincible.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/cd713e3b908fb3e227035b2433f17359423e9d2a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "ACHIEVEMENT_81",
+    "name": "Might Beyond Sight",
+    "description": "Destroy 50 mysterious Eridium piles.",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/397540/5faea3758d7ea589c0ae31bb16a03c63f803bbd7.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  }
+]
