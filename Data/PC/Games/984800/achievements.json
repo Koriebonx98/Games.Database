@@ -1,0 +1,101 @@
+[
+  {
+    "achievementId": "achievement-ml",
+    "name": "Machine Learning",
+    "description": "Complete all 5 tutorial levels",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/3106d782ec91e078167f85936c026fd1224a4969.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-cc",
+    "name": "Code Complete",
+    "description": "Complete all campaign levels",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/efb3e723c4ab44de14d9651c064007839f293faa.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-ts",
+    "name": "Trusted Source",
+    "description": "Reach 100% reputation in Contracts Mode",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/14ef990a0367c732a8c5df1fc31094d26da1b50c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-ef",
+    "name": "Experimental Feature",
+    "description": "Create a Test Site kitchen",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/14ef990a0367c732a8c5df1fc31094d26da1b50c.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-nmc",
+    "name": "Native Machine Code",
+    "description": "Achieve 90% efficiency when successfully completing a campaign level",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/480a2469ca7ccdf0581551654552094feeb3c898.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-cap",
+    "name": "Commit and Push",
+    "description": "Publish a custom scenario to the Steam Workshop",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/c27b3c608693de4770263ae36d7153a6d8d57ff3.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-mas",
+    "name": "Making a Statement",
+    "description": "Complete 5 contracts on hard difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/a2bf31f4ef31cdcf558dc7a4a50de182d54fc8b0.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-oc",
+    "name": "Overclocked",
+    "description": "Have a machine on fire",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/0f0c19c3233951d034bbce1d7a482f4051d95049.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-bf",
+    "name": "Bug Fixing",
+    "description": "Eradicate an insect infestation",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/62a277abd929bc335c7f645c0e34e855ad33da9a.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-mw",
+    "name": "Malware",
+    "description": "Deliver a dish with salmonella",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/da8b062aecb761a19f61e4f7a26dd1cace24698d.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  },
+  {
+    "achievementId": "achievement-dc",
+    "name": "Data Centre",
+    "description": "Successfully complete a campaign level using at least one Order Reader, one Counting Machine and one Repeater",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/984800/83388d86aabca01db9fbe8885cbabfd495ac80c3.jpg",
+    "hidden": null,
+    "percent": null,
+    "source": "steam"
+  }
+]
