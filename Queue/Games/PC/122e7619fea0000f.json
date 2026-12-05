@@ -1,0 +1,23 @@
+{
+  "Platform": "PC",
+  "Title": "Starfall",
+  "TitleID": "4967630",
+  "Description": null,
+  "StorePageUrl": "https://store.steampowered.com/app/4967630/",
+  "Store": "Steam",
+  "StoreId": "4967630",
+  "AppId": 4967630,
+  "Meta": {
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4967630/library_600x900.jpg",
+    "background_images": [
+      "https://cdn.cloudflare.steamstatic.com/steam/apps/4967630/library_hero.jpg"
+    ],
+    "genres": [
+      "Action",
+      "Casual",
+      "Indie"
+    ],
+    "release_date": "2026"
+  },
+  "SubmittedUtc": "2026-12-05T22:40:44.7653697Z"
+}
