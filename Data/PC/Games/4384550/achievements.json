@@ -1,0 +1,266 @@
+[
+  {
+    "achievementId": "t10_sp_complete_any",
+    "name": "Case Closed",
+    "description": "Complete the Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/9a92e56f2caa6ef013844e0b804116e162045235.jpg"
+  },
+  {
+    "achievementId": "t10_zm_knowyourenemy",
+    "name": "To Know Your Enemy...",
+    "description": "Get 100 Kills while using Mutant Injections in Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/eaa27102238c34e7085897f47012f379d1b63d12.jpg"
+  },
+  {
+    "achievementId": "t10_sp_complete_veteran",
+    "name": "Case in Point",
+    "description": "Complete the Campaign on Veteran difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/e537dd1637999abdd858da9be69f91a47263d387.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_intro",
+    "name": "Unexpected Move",
+    "description": "Complete Bishop Takes Rook in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/517a0b76e4f87d6ff1d7ac8a9250824250816433.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_contract",
+    "name": "Talent Acquisition",
+    "description": "Complete Blood Feud in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/b5733a268c0629af8d62d05a5c34c47479f90009.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_union",
+    "name": "Breaking News",
+    "description": "Complete Most Wanted in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/f4302dd8e4e42c9f2518d21483b0998b51b02915.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_sandbox",
+    "name": "Bunker Busters",
+    "description": "Complete Hunting Season and The Cradle in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/01deeaf88927274346382a080d6a1476573de152.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_redacted",
+    "name": "Head Games",
+    "description": "Complete Emergence in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/3aac184725dacabaa831003994bdd31a76d103de.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_heist",
+    "name": "Jackpot",
+    "description": "Complete High Rollers in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/944cfb76880dddc7d05a06f3401314e32b22271d.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_storm",
+    "name": "Grounded",
+    "description": "Complete Ground Control in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/f692c154d1578ea3545ab529335764406a8f60f0.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_sabotage",
+    "name": "Consolation Prize",
+    "description": "Complete Under the Radar in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/de9275f1fc5722d176977d99e20096cafedbe111.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_interrogation",
+    "name": "Capitol Punishment",
+    "description": "Complete Separation Anxiety in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/c7ce7a4559dc739328531ab82090f6680a481311.jpg"
+  },
+  {
+    "achievementId": "t10_sp_mission_safehouse",
+    "name": "Buried at Sea",
+    "description": "Complete Checkmate in Campaign on any difficulty",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/6aa867e5cbe10e5083a04709f4efc86c653cfbd1.jpg"
+  },
+  {
+    "achievementId": "t10_sp_contract_covert",
+    "name": "Covert Agent",
+    "description": "In Blood Feud, reach the Guild meeting without ever breaking stealth",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/421b8e7063a915dbc5e70c18dd352b5519c50fe2.jpg"
+  },
+  {
+    "achievementId": "t10_sp_union_takedowns",
+    "name": "Party\u0027s Over",
+    "description": "In Most Wanted, perform 5 takedowns on guards in the gala without being spotted",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/496da9d118079bc5ea125bc778f67cc84d8d1973.jpg"
+  },
+  {
+    "achievementId": "t10_sp_sandbox_full",
+    "name": "Full Clear",
+    "description": "In Hunting Season, complete every POI on the Tac Map",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/4d4607f9ad77ad33bcdd16d268d5f1e86a7b151e.jpg"
+  },
+  {
+    "achievementId": "t10_sp_sabotage_target",
+    "name": "Skewer the Winged Beast",
+    "description": "In Under the Radar, have the SAM target itself and the helicopter",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/acab40bd5cd41c3100cc1b056d442a9b8cd8418c.jpg"
+  },
+  {
+    "achievementId": "t10_sp_storm_crush",
+    "name": "Bulldozed",
+    "description": "In Ground Control, crush 25 enemies while driving the tank",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/a4c83d9c7a7a0eddeb3c9ceba1e355dd0732f4eb.jpg"
+  },
+  {
+    "achievementId": "t10_sp_safehouse_apc",
+    "name": "David vs Goliath",
+    "description": "In Checkmate, destroy the APC using an RC-XD",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/fc910f27dda3a4de7a85817316eda81ec83332ef.jpg"
+  },
+  {
+    "achievementId": "t10_sp_safehouse_purchase",
+    "name": "Dipped in Gold",
+    "description": "Purchase all Safehouse and Player Upgrades in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/3fb5736b6c0f6567bfd1e7cc880c01fa4c33a7de.jpg"
+  },
+  {
+    "achievementId": "t10_sp_safehouse_puzzles",
+    "name": "The Puzzles, Mason",
+    "description": "Complete all Safehouse Puzzles in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/d08611d0d419f042f8b7f0e86de142cae5f2ca65.jpg"
+  },
+  {
+    "achievementId": "t10_sp_remote_knife",
+    "name": "Seek \u0026 Destroy",
+    "description": "Get 2 Kills with a single remote controlled Throwing Knife from at least 50 meters away in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/1c926b64b43d2a515e40468e94bbc64996912aba.jpg"
+  },
+  {
+    "achievementId": "t10_sp_adrenaline",
+    "name": "Rapid Reflexes",
+    "description": "Get 5 Headshot Kills during a single use of the Adrenaline Stim in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/2640c9a863a15710037a02bf821e6707a8a9f855.jpg"
+  },
+  {
+    "achievementId": "t10_sp_takedowns",
+    "name": "Close Combat Specialist",
+    "description": "Perform 10 takedowns in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/838551a437e7ccb3cf43d8aed3d0850b83993755.jpg"
+  },
+  {
+    "achievementId": "t10_sp_killstreak",
+    "name": "Destructive Wake",
+    "description": "Get 5 or more Kills with a single Scorestreak in Campaign",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/a26439d6b4c7b05b14e2ffa425c6deae9a6ca6ce.jpg"
+  },
+  {
+    "achievementId": "t10_global_return_king",
+    "name": "Return of the King",
+    "description": "Enter Prestige 1",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/b18a30c48453b0ef251bfde94be22f74f5e247ce.jpg"
+  },
+  {
+    "achievementId": "t10_global_showoff",
+    "name": "Show Off",
+    "description": "Earn a Mastery Badge for any weapon",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/e792b876e14ffeba6d1f292cb1d23ac8d5a994b8.jpg"
+  },
+  {
+    "achievementId": "t10_global_camosforever",
+    "name": "Camos Are Forever",
+    "description": "Unlock any Diamond or Opal Camo",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/08d0926457c402e33e18a65fadfab561101462b9.jpg"
+  },
+  {
+    "achievementId": "t10_mp_palehorse",
+    "name": "The Pale Horse Arrives",
+    "description": "Get 500 Eliminations in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/2b2f0b8d23195f3e6ba06b36bc628fd2575e5419.jpg"
+  },
+  {
+    "achievementId": "t10_mp_podiumfinish",
+    "name": "Podium Finish",
+    "description": "Win 25 Multiplayer Matches",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/4a56f738286f38ab435fa84d468b4e75cceaa880.jpg"
+  },
+  {
+    "achievementId": "t10_mp_rushhour",
+    "name": "Rush Hour",
+    "description": "Get a Double Kill with the RC-XD in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/b9d280d00bf14ab6504c62d549e40a90c9e91d61.jpg"
+  },
+  {
+    "achievementId": "t10_mp_redcarpet",
+    "name": "Red Carpet",
+    "description": "Get featured in the Best Play 3 times in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/b32c9df4c6288fee1726d9b05772838cfb515316.jpg"
+  },
+  {
+    "achievementId": "t10_mp_doingyourpart",
+    "name": "Doing Your Part",
+    "description": "Complete the Training Course in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/0af25ff0fffc4d0c9471cdf4ef486c64b7924172.jpg"
+  },
+  {
+    "achievementId": "t10_mp_betrayal",
+    "name": "Betrayal",
+    "description": "Kill an enemy from behind at close range while disguised by the Sleeper Agent",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/644d4f43cf51508410e211ae08bd187316ed692d.jpg"
+  },
+  {
+    "achievementId": "t10_mp_heavyordinance",
+    "name": "Heavy Ordinance Specialist",
+    "description": "Destroy 50 Aerial Scorestreaks with Launchers in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/e49176a60543b52b00fef4e9ef33b9c06292f162.jpg"
+  },
+  {
+    "achievementId": "t10_mp_stylishkill",
+    "name": "Stylish Kill",
+    "description": "Get 75 Eliminations while having an active Combat Speciality Perk in Multiplayer",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/64e1a8dbbaed71dec0e17205e770cc0ca88a2832.jpg"
+  },
+  {
+    "achievementId": "t10_zm_complete_quartz_mq",
+    "name": "No Mo\u0027 Modi",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/4a303f8fe617808225691e0e86d10b0bde00921e.jpg"
+  },
+  {
+    "achievementId": "t10_zm_culinary_delight",
+    "name": "Culinary Delight",
+    "description": "In Terminus, consume a fish cooked with a special ingredient",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/7445a3a5ec307afcb1b2aaeb75d4b29d5167411c.jpg"
+  },
+  {
+    "achievementId": "t10_zm_treasure_hunter",
+    "name": "Treasure Hunter",
+    "description": "In Terminus, find the final Talisman",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/77f490b8bb06f62fa8495faaa9d844f4ede12359.jpg"
+  },
+  {
+    "achievementId": "t10_zm_complete_garnet_mq",
+    "name": "Bye-Bye, Dark Aether",
+    "description": "",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/80169e30128f554dacdad9923db4c8244405f1c1.jpg"
+  },
+  {
+    "achievementId": "t10_zm_world_domination",
+    "name": "World Domination",
+    "description": "In Liberty Falls, tap into your Supervillain side",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/09b1a30bbc736c28df2b97b93aeca18e72114823.jpg"
+  },
+  {
+    "achievementId": "t10_zm_deadwood",
+    "name": "Deadwood",
+    "description": "In Liberty Falls, achieve a sporting high score",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/8cf8e88d80dead90f3118b929100a3c2e463c92b.jpg"
+  },
+  {
+    "achievementId": "t10_zm_cyberized",
+    "name": "Cyberized",
+    "description": "Research all Augments for 10 Items in Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/891cfb28d4c0fd10b39e4ad8eceac42e20826bb7.jpg"
+  },
+  {
+    "achievementId": "t10_zm_annihilation",
+    "name": "Annihilation",
+    "description": "Get 100 Elite Zombie Eliminations in Zombies",
+    "iconUrl": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/4384550/5995a38d1b78e0014b25b36b70ef86a3511458e6.jpg"
+  }
+]
